@@ -1,0 +1,50 @@
+# RCP127 - Plague of Defeat
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6244 Behemoth the King of All Animals
+6244 Behemoth the King of All Animals
+6380 Green Baboon, Defender of the Forest
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+5162 Creature Swap
+5162 Creature Swap
+4911 Painful Choice
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+4821 Card Destruction
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5838 Wild Nature's Release
+5838 Wild Nature's Release
+5114 Torrential Tribute
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+7010 The Transmigration Prophecy
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

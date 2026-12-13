@@ -1,0 +1,50 @@
+# RCP162 - Royal Fury
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+7002 Dark World Dealings
+7002 Dark World Dealings
+5540 Royal Tribute
+5540 Royal Tribute
+5540 Royal Tribute
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4343 Raigeki
+4821 Card Destruction
+4910 Giant Trunade
+5675 My Body as a Shield
+5548 Rite of Spirit
+5548 Rite of Spirit
+5548 Rite of Spirit
+4887 Mirror Force
+4862 Magic Jammer
+4862 Magic Jammer
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4898 Snatch Steal
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

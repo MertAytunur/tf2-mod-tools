@@ -1,0 +1,49 @@
+# RCP360 - The Storm 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6720 Simorgh, Bird of Divinity
+6720 Simorgh, Bird of Divinity
+6704 Swift Birdman Joe
+4980 Harpie's Brother
+4980 Harpie's Brother
+4980 Harpie's Brother
+5255 Garuda the Wind Spirit
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+7038 Hunter Owl
+7038 Hunter Owl
+7038 Hunter Owl
+6259 Whirlwind Prodigy
+6259 Whirlwind Prodigy
+5522 Winged Sage Falcos
+5522 Winged Sage Falcos
+5522 Winged Sage Falcos
+5643 Sonic Duck
+5643 Sonic Duck
+5643 Sonic Duck
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6999 Twister
+6999 Twister
+4935 Rising Air Current
+4935 Rising Air Current
+4935 Rising Air Current
+6511 Pot of Avarice
+4966 Premature Burial
+4354 Swords of Revealing Light
+4964 Nobleman of Extermination
+4963 Nobleman of Crossout
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

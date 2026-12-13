@@ -1,0 +1,49 @@
+# RCP252 - Goblin Kingdom 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Machine Beat, place 9 at SJCDC07 by Kam Ngai Ip (https://formatlibrary.com/decks/24218, Format Library)
+
+[main]  # 40 cards
+4749 Barrel Dragon
+5964 Blowback Dragon
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6387 Drillroid
+4758 Jinzo
+4434 Magician of Faith
+4597 Morphing Jar
+4054 Sangan
+6879 Snipe Hunter
+6256 The Light - Hex-Sealed Fusion
+6603 Treeborn Frog
+4803 Brain Control
+5505 Enemy Controller
+4835 Fissure
+6782 Future Fusion
+4910 Giant Trunade
+4891 Heavy Storm
+5129 Limiter Removal
+4663 Megamorph
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+5835 Black Luster Soldier - Envoy of the Beginning
+6783 Overload Fusion
+6511 Pot of Avarice
+6398 Power Bond
+4966 Premature Burial
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4887 Mirror Force
+5114 Torrential Tribute
+5446 Trap Dustshoot
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

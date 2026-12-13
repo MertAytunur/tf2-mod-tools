@@ -1,0 +1,49 @@
+# RCP326 - The Countdown 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5496 Lava Golem
+5361 Kelbek
+5361 Kelbek
+5361 Kelbek
+4880 Wall of Illusion
+4880 Wall of Illusion
+4880 Wall of Illusion
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+5767 Outstanding Dog Marron
+5120 Nightmare's Steelcage
+4965 The Shallow Grave
+5225 The Dark Door
+5225 The Dark Door
+5225 The Dark Door
+4909 Mystical Space Typhoon
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+5232 Judgment of Anubis
+5441 Curse of Royal
+5125 Solemn Wishes
+5134 Gravity Bind
+5994 Draining Shield
+5994 Draining Shield
+5990 Wall of Revealing Light
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

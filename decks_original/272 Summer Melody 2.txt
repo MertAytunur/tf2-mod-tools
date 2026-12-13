@@ -1,0 +1,53 @@
+# RCP272 - Summer Melody 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4723 Javelin Beetle
+4723 Javelin Beetle
+4723 Javelin Beetle
+6601 Saber Beetle
+6601 Saber Beetle
+6601 Saber Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+5136 Girochin Kuwagata
+5136 Girochin Kuwagata
+5136 Girochin Kuwagata
+4486 Kuwagata α
+4486 Kuwagata α
+4486 Kuwagata α
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6258 The Earth - Hex-Sealed Fusion
+4932 Gaia Power
+4932 Gaia Power
+4932 Gaia Power
+6272 Fulfillment of the Contract
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6273 Re-Fusion
+6511 Pot of Avarice
+4966 Premature Burial
+5131 Insect Imitation
+5131 Insect Imitation
+5131 Insect Imitation
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+5217 Lightning Vortex
+5217 Lightning Vortex
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+7013 Birthright
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP284 - Body Blast 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5943 Maximum Six
+5943 Maximum Six
+6893 Combo Master
+6329 Master Monk
+6329 Master Monk
+6892 Combo Fighter
+6892 Combo Fighter
+6892 Combo Fighter
+4919 Karate Man
+4919 Karate Man
+4919 Karate Man
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+7118 Seismic Crasher
+7118 Seismic Crasher
+6328 Monk Fighter
+6328 Monk Fighter
+6328 Monk Fighter
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+5350 Emergency Provisions
+5350 Emergency Provisions
+5669 Big Bang Shot
+6268 Swords of Concealing Light
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

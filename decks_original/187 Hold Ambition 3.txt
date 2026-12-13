@@ -1,0 +1,49 @@
+# RCP187 - Hold Ambition 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5880 Dark Magician of Chaos
+6689 Majestic Mech - Goryu
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+6390 Cyber Dragon
+5965 Zaborg the Thunder Monarch
+5831 Gigantes
+5810 Chiron the Mage
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+4054 Sangan
+5526 Spirit Reaper
+6654 Dandylion
+6770 Neo-Spacian Grand Mole
+6000 Marshmallon
+4597 Morphing Jar
+7208 Crystal Seer
+6603 Treeborn Frog
+5505 Enemy Controller
+4891 Heavy Storm
+5099 Soul Exchange
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6759 Mausoleum of the Emperor
+4803 Brain Control
+6999 Twister
+7219 Double Summon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5350 Emergency Provisions
+6161 Gold Sarcophagus
+4963 Nobleman of Crossout
+4866 Royal Decree
+4866 Royal Decree
+4861 Solemn Judgment
+5686 Metal Reflect Slime
+4989 Call of the Haunted
+4886 Waboku
+4343 Raigeki
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

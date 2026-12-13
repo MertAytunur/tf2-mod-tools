@@ -1,0 +1,48 @@
+# RCP309 - Flying Fairies 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7046 Neo-Parshath, the Sky Paladin
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+5023 Airknight Parshath
+5023 Airknight Parshath
+5023 Airknight Parshath
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+5954 The Agent of Force - Mars
+5954 The Agent of Force - Mars
+5954 The Agent of Force - Mars
+6000 Marshmallon
+4891 Heavy Storm
+6705 Celestial Transformation
+6705 Celestial Transformation
+4909 Mystical Space Typhoon
+6542 Inferno Reckless Summon
+5978 Mystik Wok
+5978 Mystik Wok
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4887 Mirror Force
+5685 The Spell Absorbing Life
+5685 The Spell Absorbing Life
+5685 The Spell Absorbing Life
+5994 Draining Shield
+5994 Draining Shield
+5994 Draining Shield
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

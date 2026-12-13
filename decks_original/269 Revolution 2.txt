@@ -1,0 +1,48 @@
+# RCP269 - Revolution 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5580 United Resistance
+5580 United Resistance
+5580 United Resistance
+6035 Elephant Statue of Blessing
+6035 Elephant Statue of Blessing
+6035 Elephant Statue of Blessing
+6036 Elephant Statue of Disaster
+6036 Elephant Statue of Disaster
+6036 Elephant Statue of Disaster
+5578 People Running About
+5578 People Running About
+5578 People Running About
+5579 Oppressed People
+5579 Oppressed People
+5579 Oppressed People
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4900 Confiscation
+4891 Heavy Storm
+4967 Inspection
+6214 Ballista of Rampart Smashing
+5212 United We Stand
+4896 Toll
+6209 Necklace of Command
+6362 Rock Bombardment
+6362 Rock Bombardment
+6366 Royal Surrender
+6813 Royal Writ of Taxation
+5399 Royal Oppression
+5399 Royal Oppression
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5615 Huge Revolution
+5615 Huge Revolution
+4851 Ultimate Offering
+4953 Backup Soldier
+5918 Begone, Knave!
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

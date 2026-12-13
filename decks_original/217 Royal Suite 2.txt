@@ -1,0 +1,51 @@
+# RCP217 - Royal Suite 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6456 Gilford the Legend
+6251 Gearfried the Swordmaster
+6251 Gearfried the Swordmaster
+5559 Jack's Knight
+5559 Jack's Knight
+5503 Queen's Knight
+5503 Queen's Knight
+5503 Queen's Knight
+5558 King's Knight
+5558 King's Knight
+5558 King's Knight
+5059 Gearfried the Iron Knight
+5059 Gearfried the Iron Knight
+5059 Gearfried the Iron Knight
+5244 Obnoxious Celtic Guard
+5244 Obnoxious Celtic Guard
+5244 Obnoxious Celtic Guard
+6083 Familiar Knight
+6083 Familiar Knight
+6083 Familiar Knight
+5110 Lightning Blade
+5110 Lightning Blade
+5110 Lightning Blade
+6270 Release Restraint
+6270 Release Restraint
+6270 Release Restraint
+5906 Dimension Fusion
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+5276 Fusion Gate
+5276 Fusion Gate
+5128 Fairy Meteor Crush
+5128 Fairy Meteor Crush
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 3 cards
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+
+[side]  # 0 cards

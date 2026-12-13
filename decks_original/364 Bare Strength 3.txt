@@ -1,0 +1,48 @@
+# RCP364 - Bare Strength 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4758 Jinzo
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+5719 D.D. Warrior Lady
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5017 Command Knight
+5017 Command Knight
+5017 Command Knight
+5323 Exiled Force
+5323 Exiled Force
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+5898 Mataza the Zapper
+5898 Mataza the Zapper
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4844 Pot of Greed
+4909 Mystical Space Typhoon
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+6511 Pot of Avarice
+4966 Premature Burial
+4963 Nobleman of Crossout
+5327 The A. Forces
+5327 The A. Forces
+5327 The A. Forces
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

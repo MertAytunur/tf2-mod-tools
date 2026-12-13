@@ -1,0 +1,64 @@
+# RCP259 - Six Samurai 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Six Samurai, place 1 at YFZ20 by GMYFS (https://formatlibrary.com/decks/46386, Format Library)
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+6969 Great Shogun Shien
+6969 Great Shogun Shien
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4898 Snatch Steal
+4989 Call of the Haunted
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5448 Reckless Greed
+5448 Reckless Greed
+5005 Ring of Destruction
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+6856 Cyber Ogre 2
+4514 Cyber Saurus
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+4174 Darkfire Dragon
+4300 Dragoness the Wicked Knight
+5338 Fiend Skull Dragon
+6264 Gatling Dragon
+6265 King Dragun
+6126 Ojama King
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+6394 Steam Gyroid
+4785 The Last Warrior from Another Planet
+
+[side]  # 0 cards

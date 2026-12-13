@@ -1,0 +1,48 @@
+# RCP241 - The Criosphinx 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6322 Criosphinx
+6322 Criosphinx
+6322 Criosphinx
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+6330 Guardian Statue
+6330 Guardian Statue
+6330 Guardian Statue
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+6331 Medusa Worm
+6331 Medusa Worm
+6331 Medusa Worm
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+5441 Curse of Royal
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5134 Gravity Bind
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5005 Ring of Destruction
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

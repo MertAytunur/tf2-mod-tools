@@ -1,0 +1,49 @@
+# RCP130 - C'mon, Master!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4041 Dark Magician
+4041 Dark Magician
+4766 Dark Magician Girl
+4766 Dark Magician Girl
+4766 Dark Magician Girl
+7116 Mei-Kou, Master of Barriers
+7116 Mei-Kou, Master of Barriers
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5650 Apprentice Magician
+4891 Heavy Storm
+5758 Sage's Stone
+5758 Sage's Stone
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5432 Book of Moon
+5752 Magical Dimension
+4966 Premature Burial
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+4988 Dust Tornado
+4667 Crush Card Virus
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+6168 Magician's Circle
+6168 Magician's Circle
+4989 Call of the Haunted
+5650 Apprentice Magician
+5752 Magical Dimension
+
+[extra]  # 1 cards
+5628 Dark Paladin
+
+[side]  # 0 cards

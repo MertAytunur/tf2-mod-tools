@@ -1,0 +1,48 @@
+# RCP120 - Harpie Deck
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4069 Harpie Lady Sisters
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5021 Birdface
+5021 Birdface
+7111 Harpie Queen
+7111 Harpie Queen
+7111 Harpie Queen
+6686 Harpie's Pet Baby Dragon
+6686 Harpie's Pet Baby Dragon
+6186 Harpie Lady 1
+6186 Harpie Lady 1
+6186 Harpie Lady 1
+7038 Hunter Owl
+7038 Hunter Owl
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6207 Harpies' Hunting Ground
+6207 Harpies' Hunting Ground
+6207 Harpies' Hunting Ground
+4966 Premature Burial
+4324 Elegant Egotist
+4324 Elegant Egotist
+5217 Lightning Vortex
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+6722 Hysteric Party
+6722 Hysteric Party
+4989 Call of the Haunted
+7038 Hunter Owl
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

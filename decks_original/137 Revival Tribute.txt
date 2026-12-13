@@ -1,0 +1,48 @@
+# RCP137 - Revival Tribute
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+4758 Jinzo
+7202 Doom Shaman
+7149 Mist Archfiend
+7149 Mist Archfiend
+7149 Mist Archfiend
+6110 Malice Doll of Demise
+6110 Malice Doll of Demise
+6110 Malice Doll of Demise
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+4828 Ectoplasmer
+4828 Ectoplasmer
+4828 Ectoplasmer
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+7152 Sword of Dark Rites
+7152 Sword of Dark Rites
+6003 Shield Crush
+6003 Shield Crush
+4803 Brain Control
+4803 Brain Control
+4819 Amplifier
+4819 Amplifier
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+4989 Call of the Haunted
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

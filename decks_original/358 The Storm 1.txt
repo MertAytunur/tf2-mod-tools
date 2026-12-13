@@ -1,0 +1,48 @@
+# RCP358 - The Storm 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6704 Swift Birdman Joe
+6704 Swift Birdman Joe
+6704 Swift Birdman Joe
+6150 The Tricky
+6150 The Tricky
+4980 Harpie's Brother
+4980 Harpie's Brother
+4980 Harpie's Brother
+5924 Winged Rhynos
+5924 Winged Rhynos
+5255 Garuda the Wind Spirit
+5255 Garuda the Wind Spirit
+6892 Combo Fighter
+6721 Sonic Shooter
+7038 Hunter Owl
+7038 Hunter Owl
+7038 Hunter Owl
+5522 Winged Sage Falcos
+5522 Winged Sage Falcos
+6980 D.D. Crow
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4935 Rising Air Current
+4935 Rising Air Current
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4964 Nobleman of Extermination
+4964 Nobleman of Extermination
+4963 Nobleman of Crossout
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+6583 Treasure Map
+6583 Treasure Map
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

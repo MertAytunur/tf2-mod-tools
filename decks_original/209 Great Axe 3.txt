@@ -1,0 +1,49 @@
+# RCP209 - Great Axe 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5024 Fairy King Truesdale
+5024 Fairy King Truesdale
+4631 Fairy of the Fountain
+5891 Prickle Fairy
+5891 Prickle Fairy
+5891 Prickle Fairy
+5254 The Rock Spirit
+5255 Garuda the Wind Spirit
+5255 Garuda the Wind Spirit
+5255 Garuda the Wind Spirit
+7198 Lucky Pied Piper
+5201 Dancing Fairy
+5201 Dancing Fairy
+5201 Dancing Fairy
+5252 Spirit of Flames
+5253 Aqua Spirit
+6189 Raging Flame Sprite
+6189 Raging Flame Sprite
+6189 Raging Flame Sprite
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+5258 Dreamsprite
+5732 Fairy of the Spring
+7125 Lucky Iron Axe
+4899 Chorus of Sanctuary
+4899 Chorus of Sanctuary
+4899 Chorus of Sanctuary
+5212 United We Stand
+4966 Premature Burial
+5213 Mage Power
+6546 Mist Body
+6546 Mist Body
+6546 Mist Body
+5725 Shooting Star Bow - Ceal
+4951 DNA Surgery
+4951 DNA Surgery
+4951 DNA Surgery
+4886 Waboku
+4886 Waboku
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

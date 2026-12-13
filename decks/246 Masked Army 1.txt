@@ -1,0 +1,52 @@
+# RCP246 - Masked Army 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Baboon Burn, place 5 at YFZ22 by Gyomberman (https://formatlibrary.com/decks/48190, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+5323 Exiled Force
+5323 Exiled Force
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6380 Green Baboon, Defender of the Forest
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5031 Injection Fairy Lily
+4434 Magician of Faith
+6000 Marshmallon
+6770 Neo-Spacian Grand Mole
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+6262 Rescue Cat
+4054 Sangan
+5526 Spirit Reaper
+4891 Heavy Storm
+6054 Level Limit - Area B
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4989 Call of the Haunted
+4956 Ceasefire
+5134 Gravity Bind
+5433 Mirage of Nightmare
+4887 Mirror Force
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+5114 Torrential Tribute
+7010 The Transmigration Prophecy
+
+[extra]  # 3 cards
+6485 Cyber Blader
+6485 Cyber Blader
+6485 Cyber Blader
+
+[side]  # 0 cards

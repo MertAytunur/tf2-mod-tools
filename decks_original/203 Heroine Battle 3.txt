@@ -1,0 +1,49 @@
+# RCP203 - Heroine Battle 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+7035 Angel 07
+7035 Angel 07
+7035 Angel 07
+7114 Sky Scourge Invicil
+7114 Sky Scourge Invicil
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+5381 Asura Priest
+5381 Asura Priest
+5381 Asura Priest
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6000 Marshmallon
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+4936 Luminous Spark
+5355 Shrink
+4803 Brain Control
+4803 Brain Control
+5212 United We Stand
+4821 Card Destruction
+4966 Premature Burial
+4354 Swords of Revealing Light
+5675 My Body as a Shield
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4887 Mirror Force
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

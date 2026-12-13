@@ -1,0 +1,50 @@
+# RCP102 - Advanced Level
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7210 Frost and Flame Dragon
+7210 Frost and Flame Dragon
+6480 Oxygeddon
+6480 Oxygeddon
+6480 Oxygeddon
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5485 Lord Poison
+5485 Lord Poison
+5485 Lord Poison
+5044 Rigras Leever
+5044 Rigras Leever
+5044 Rigras Leever
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5212 United We Stand
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+5213 Mage Power
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+6440 Spiritual Water Art - Aoi
+4887 Mirror Force
+5005 Ring of Destruction
+6442 Spiritual Wind Art - Miyabi
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,64 @@
+# RCP261 - Six Samurai 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Six Samurai, place 2 at YFZ22 by Heliostrider (https://formatlibrary.com/decks/48185, Format Library)
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+6969 Great Shogun Shien
+6969 Great Shogun Shien
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+5432 Book of Moon
+4803 Brain Control
+4910 Giant Trunade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4988 Dust Tornado
+4844 Pot of Greed
+4887 Mirror Force
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+6989 Elemental Hero Air Neos
+6989 Elemental Hero Air Neos
+6989 Elemental Hero Air Neos
+6344 Elemental Hero Flame Wingman
+6344 Elemental Hero Flame Wingman
+6344 Elemental Hero Flame Wingman
+6655 Elemental Hero Phoenix Enforcer
+6655 Elemental Hero Phoenix Enforcer
+6655 Elemental Hero Phoenix Enforcer
+6486 Elemental Hero Rampart Blaster
+6486 Elemental Hero Rampart Blaster
+6486 Elemental Hero Rampart Blaster
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+
+[side]  # 0 cards

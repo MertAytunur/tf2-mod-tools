@@ -1,0 +1,49 @@
+# RCP181 - Duel Lesson 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+4761 The Fiend Megacyber
+5284 Amazoness Swords Woman
+5284 Amazoness Swords Woman
+5719 D.D. Warrior Lady
+6332 D.D. Survivor
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5145 Goblin Attack Force
+5017 Command Knight
+5017 Command Knight
+5017 Command Knight
+6252 Armed Samurai - Ben Kei
+5932 D.D. Assailant
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+5323 Exiled Force
+5318 Marauding Captain
+5318 Marauding Captain
+5898 Mataza the Zapper
+5898 Mataza the Zapper
+5898 Mataza the Zapper
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4835 Fissure
+6458 Divine Sword - Phoenix Blade
+5330 The Warrior Returning Alive
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4310 Axe of Despair
+4310 Axe of Despair
+4310 Axe of Despair
+4966 Premature Burial
+5217 Lightning Vortex
+4988 Dust Tornado
+4988 Dust Tornado
+4956 Ceasefire
+5124 Magic Cylinder
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

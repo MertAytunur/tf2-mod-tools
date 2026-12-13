@@ -1,0 +1,48 @@
+# RCP311 - Down the Hall 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5353 Kaiser Glider
+5422 Guardian Sphinx
+5300 Byser Shock
+6124 Hade-Hane
+5361 Kelbek
+5361 Kelbek
+5361 Kelbek
+4880 Wall of Illusion
+4880 Wall of Illusion
+4880 Wall of Illusion
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5818 Gale Lizard
+5818 Gale Lizard
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5321 Mysterious Guard
+5321 Mysterious Guard
+4547 Hane-Hane
+4547 Hane-Hane
+4608 Penguin Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+6908 Degenerate Circuit
+5850 Soul Absorption
+5125 Solemn Wishes
+5125 Solemn Wishes
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

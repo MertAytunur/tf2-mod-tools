@@ -1,0 +1,66 @@
+# RCP275 - Tightrope 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Hero, place 3 at SJCDET07 by Andre Borges (https://formatlibrary.com/decks/24182, Format Library)
+
+[main]  # 42 cards
+6939 Card Trooper
+6939 Card Trooper
+7095 Destiny Hero - Disk Commander
+6756 Destiny Hero - Fear Monger
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+4758 Jinzo
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+6879 Snipe Hunter
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+5328 Reinforcement of the Army
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 15 cards
+4448 Aqua Dragon
+4448 Aqua Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+5338 Fiend Skull Dragon
+5338 Fiend Skull Dragon
+4221 Flame Ghost
+6264 Gatling Dragon
+6126 Ojama King
+
+[side]  # 0 cards

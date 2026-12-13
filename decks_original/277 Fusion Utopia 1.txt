@@ -1,0 +1,70 @@
+# RCP277 - Fusion Utopia 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4632 Amazon of the Seas
+4038 Two-Headed King Rex
+4609 Fairy Dragon
+4042 The Snake Hair
+4115 Goddess with the Third Eye
+4264 Beastking of the Swamps
+5259 Supply
+4010 Baby Dragon
+4648 Mystical Sheep #1
+4054 Sangan
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4275 Versago the Destroyer
+6258 The Earth - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4597 Morphing Jar
+4030 Skull Servant
+4408 Monster Eye
+6271 Centrifugal Field
+6271 Centrifugal Field
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6273 Re-Fusion
+6273 Re-Fusion
+5537 Terraforming
+6511 Pot of Avarice
+4966 Premature Burial
+6138 Fusion Weapon
+6431 Fusion Recovery
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 22 cards
+4433 Kaiser Dragon
+4433 Kaiser Dragon
+4075 Thousand Dragon
+4075 Thousand Dragon
+4448 Aqua Dragon
+4448 Aqua Dragon
+4570 Great Mammoth of Goldfine
+4570 Great Mammoth of Goldfine
+6128 Sanwitch
+6128 Sanwitch
+4551 Skelgon
+4551 Skelgon
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+5003 Alligator's Sword Dragon
+5003 Alligator's Sword Dragon
+4514 Cyber Saurus
+4514 Cyber Saurus
+4036 Zombie Warrior
+4036 Zombie Warrior
+4221 Flame Ghost
+4221 Flame Ghost
+
+[side]  # 0 cards

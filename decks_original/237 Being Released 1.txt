@@ -1,0 +1,48 @@
+# RCP237 - Being Released 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4073 Perfectly Ultimate Great Moth
+4073 Perfectly Ultimate Great Moth
+4063 Great Moth
+4063 Great Moth
+4373 Jirai Gumo
+4373 Jirai Gumo
+4373 Jirai Gumo
+4078 Cocoon of Evolution
+4078 Cocoon of Evolution
+4078 Cocoon of Evolution
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+6597 Gokipon
+6597 Gokipon
+6597 Gokipon
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4062 Larvae Moth
+4284 Petit Moth
+4284 Petit Moth
+4284 Petit Moth
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+6213 Monster Reincarnation
+6161 Gold Sarcophagus
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4804 Negate Attack
+4804 Negate Attack
+4804 Negate Attack
+4957 Light of Intervention
+4957 Light of Intervention
+4957 Light of Intervention
+7137 Radiant Mirror Force
+7137 Radiant Mirror Force
+7137 Radiant Mirror Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

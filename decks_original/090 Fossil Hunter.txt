@@ -1,0 +1,62 @@
+# RCP090 - Fossil Hunter
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+6330 Guardian Statue
+6330 Guardian Statue
+6330 Guardian Statue
+6641 Great Spirit
+6641 Great Spirit
+6641 Great Spirit
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+6323 Moai Interceptor Cannons
+6323 Moai Interceptor Cannons
+6323 Moai Interceptor Cannons
+4597 Morphing Jar
+6331 Medusa Worm
+6331 Medusa Worm
+6331 Medusa Worm
+4891 Heavy Storm
+3748 Fossil Fusion
+3748 Fossil Fusion
+3748 Fossil Fusion
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+3747 Time Stream
+3747 Time Stream
+6642 Canyon
+6642 Canyon
+6642 Canyon
+4966 Premature Burial
+4354 Swords of Revealing Light
+6362 Rock Bombardment
+6362 Rock Bombardment
+4988 Dust Tornado
+4988 Dust Tornado
+5005 Ring of Destruction
+4989 Call of the Haunted
+5737 Staunch Defender
+5737 Staunch Defender
+5432 Book of Moon
+
+[extra]  # 12 cards
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP111 - Blizzard Boy
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4709 Sengenjin
+4709 Sengenjin
+4709 Sengenjin
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6095 Skull Dog Marron
+6095 Skull Dog Marron
+6095 Skull Dog Marron
+5704 Nin-Ken Dog
+5704 Nin-Ken Dog
+5704 Nin-Ken Dog
+5004 Vorse Raider
+5004 Vorse Raider
+5004 Vorse Raider
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5810 Chiron the Mage
+5810 Chiron the Mage
+6995 Ancient Rules
+6995 Ancient Rules
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5212 United We Stand
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+7013 Birthright
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+4966 Premature Burial
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5213 Mage Power
+5838 Wild Nature's Release
+5838 Wild Nature's Release
+6511 Pot of Avarice
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

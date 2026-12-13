@@ -1,0 +1,48 @@
+# RCP403 - Go My Angel 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6869 Greed Quasar
+6794 Zeta Reticulant
+6794 Zeta Reticulant
+6794 Zeta Reticulant
+6374 Holy Knight Ishzark
+6374 Holy Knight Ishzark
+6550 White-Horned Dragon
+6550 White-Horned Dragon
+5719 D.D. Warrior Lady
+4262 D.D. Warrior
+4262 D.D. Warrior
+4262 D.D. Warrior
+5932 D.D. Assailant
+5932 D.D. Assailant
+4054 Sangan
+5526 Spirit Reaper
+4597 Morphing Jar
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+5236 Foolish Burial
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4966 Premature Burial
+4354 Swords of Revealing Light
+5609 Dark Core
+5609 Dark Core
+5609 Dark Core
+4963 Nobleman of Crossout
+6619 Karma Cut
+4667 Crush Card Virus
+6283 D.D. Dynamite
+6283 D.D. Dynamite
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

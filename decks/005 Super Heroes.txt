@@ -1,0 +1,49 @@
+# RCP005 - Super Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Burn, place 2 at YRS20 by AJTBLS (https://formatlibrary.com/decks/2381, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4758 Jinzo
+4597 Morphing Jar
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4821 Card Destruction
+6512 Dark World Lightning
+6512 Dark World Lightning
+6512 Dark World Lightning
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+4898 Snatch Steal
+4989 Call of the Haunted
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

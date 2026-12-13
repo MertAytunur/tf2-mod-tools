@@ -1,0 +1,64 @@
+# RCP037 - Awesome Dinos
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 2 at YRS68 by Brownie99 (https://formatlibrary.com/decks/38483, Format Library)
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+4758 Jinzo
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+5526 Spirit Reaper
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+5498 Machine Duplication
+5498 Machine Duplication
+5129 Limiter Removal
+4898 Snatch Steal
+4900 Confiscation
+6511 Pot of Avarice
+4966 Premature Burial
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+4887 Mirror Force
+5114 Torrential Tribute
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+4221 Flame Ghost
+4221 Flame Ghost
+4221 Flame Ghost
+4229 Roaring Ocean Snake
+4229 Roaring Ocean Snake
+4229 Roaring Ocean Snake
+
+[side]  # 0 cards

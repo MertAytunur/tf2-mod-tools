@@ -1,0 +1,57 @@
+# RCP097 - Snake Impaction
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Gadget, place 9 at SJCDC07 by Wayne Trader (https://formatlibrary.com/decks/24217, Format Library)
+
+[main]  # 43 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6387 Drillroid
+6151 Green Gadget
+6151 Green Gadget
+4758 Jinzo
+4434 Magician of Faith
+4597 Morphing Jar
+6155 Red Gadget
+6155 Red Gadget
+6879 Snipe Hunter
+5526 Spirit Reaper
+6156 Yellow Gadget
+6156 Yellow Gadget
+5505 Enemy Controller
+5505 Enemy Controller
+6782 Future Fusion
+6130 Hammer Shot
+6130 Hammer Shot
+6130 Hammer Shot
+4891 Heavy Storm
+5217 Lightning Vortex
+5129 Limiter Removal
+4909 Mystical Space Typhoon
+6783 Overload Fusion
+6783 Overload Fusion
+6511 Pot of Avarice
+6511 Pot of Avarice
+5355 Shrink
+5355 Shrink
+5433 Mirage of Nightmare
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+4887 Mirror Force
+4866 Royal Decree
+4866 Royal Decree
+5114 Torrential Tribute
+
+[extra]  # 5 cards
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

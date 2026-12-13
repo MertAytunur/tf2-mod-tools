@@ -1,0 +1,51 @@
+# RCP199 - Mushroom Man 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+7149 Mist Archfiend
+7149 Mist Archfiend
+7149 Mist Archfiend
+5719 D.D. Warrior Lady
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+3743 Scab Scar Knight
+3743 Scab Scar Knight
+3743 Scab Scar Knight
+4054 Sangan
+5526 Spirit Reaper
+4108 Mask of Darkness
+4108 Mask of Darkness
+7151 Recurring Nightmare
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4966 Premature Burial
+4667 Crush Card Virus
+6142 Spirit Barrier
+6142 Spirit Barrier
+6142 Spirit Barrier
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5005 Ring of Destruction
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

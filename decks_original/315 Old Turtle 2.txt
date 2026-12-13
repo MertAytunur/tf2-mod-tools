@@ -1,0 +1,50 @@
+# RCP315 - Old Turtle 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4716 Crab Turtle
+4716 Crab Turtle
+4455 30,000-Year White Turtle
+4599 Giant Turtle Who Feeds on Flames
+5146 Island Turtle
+5146 Island Turtle
+5146 Island Turtle
+4199 Turtle Tiger
+6039 Grave Protector
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+6289 Blood Sucker
+5900 Manju of the Ten Thousand Hands
+4509 Turtle Raccoon
+4183 Monsturtle
+5957 The Kick Man
+5957 The Kick Man
+4230 Trap Master
+4698 Turtle Oath
+6996 Advanced Ritual Art
+5315 Double Snare
+5212 United We Stand
+4890 Stim-Pack
+4890 Stim-Pack
+4890 Stim-Pack
+6511 Pot of Avarice
+4966 Premature Burial
+6130 Hammer Shot
+6130 Hammer Shot
+6130 Hammer Shot
+5669 Big Bang Shot
+5669 Big Bang Shot
+5669 Big Bang Shot
+4836 Trap Hole
+4836 Trap Hole
+6712 Forced Back
+5446 Trap Dustshoot
+5921 Trap Jammer
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4691 Acid Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

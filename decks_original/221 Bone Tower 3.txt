@@ -1,0 +1,56 @@
+# RCP221 - Bone Tower 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5526 Spirit Reaper
+6037 Spirit Caller
+6037 Spirit Caller
+4160 Fire Reaper
+4160 Fire Reaper
+4160 Fire Reaper
+4015 Shadow Specter
+4015 Shadow Specter
+4015 Shadow Specter
+4554 Bone Mouse
+4554 Bone Mouse
+4554 Bone Mouse
+4030 Skull Servant
+4030 Skull Servant
+4030 Skull Servant
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+6941 Burial from a Different Dimension
+6941 Burial from a Different Dimension
+6901 Instant Fusion
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+7223 Symbols of Duty
+7223 Symbols of Duty
+7223 Symbols of Duty
+4966 Premature Burial
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 6 cards
+4036 Zombie Warrior
+4036 Zombie Warrior
+4036 Zombie Warrior
+4221 Flame Ghost
+4221 Flame Ghost
+4221 Flame Ghost
+
+[side]  # 0 cards

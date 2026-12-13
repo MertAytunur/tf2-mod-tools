@@ -1,0 +1,49 @@
+# RCP423 - The Chaos 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Monarch, place 3 at SJCCOL07 by Shane Scurry (https://formatlibrary.com/decks/23885, Format Library)
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+4054 Sangan
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4891 Heavy Storm
+6511 Pot of Avarice
+4966 Premature Burial
+4898 Snatch Steal
+5099 Soul Exchange
+5099 Soul Exchange
+5099 Soul Exchange
+5400 Bottomless Trap Hole
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

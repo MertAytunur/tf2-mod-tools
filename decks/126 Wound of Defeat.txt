@@ -1,0 +1,50 @@
+# RCP126 - Wound of Defeat
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Baboon Burn, place 1 at TROOP01 by splevin (https://formatlibrary.com/decks/60964, Format Library)
+
+[main]  # 40 cards
+5034 Kinetic Soldier
+5661 Des Koala
+5661 Des Koala
+5323 Exiled Force
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6380 Green Baboon, Defender of the Forest
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5031 Injection Fairy Lily
+4597 Morphing Jar
+6770 Neo-Spacian Grand Mole
+4054 Sangan
+5526 Spirit Reaper
+4910 Giant Trunade
+4891 Heavy Storm
+6054 Level Limit - Area B
+4938 Messenger of Peace
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4898 Snatch Steal
+4354 Swords of Revealing Light
+4989 Call of the Haunted
+4956 Ceasefire
+5134 Gravity Bind
+5124 Magic Cylinder
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+5005 Ring of Destruction
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+
+[extra]  # 1 cards
+5528 Reaper on the Nightmare
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP294 - Legendary Town 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5875 Terrorking Salmon
+5875 Terrorking Salmon
+5896 Orca Mega-Fortress of Darkness
+5896 Orca Mega-Fortress of Darkness
+5896 Orca Mega-Fortress of Darkness
+4776 Deepsea Warrior
+5069 The Legendary Fisherman
+5069 The Legendary Fisherman
+5874 Sea Serpent Warrior of Darkness
+5874 Sea Serpent Warrior of Darkness
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5894 Torpedo Fish
+5894 Torpedo Fish
+5897 Cannonball Spear Shellfish
+5897 Cannonball Spear Shellfish
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5908 Salvage
+5168 Mystic Box
+5168 Mystic Box
+5168 Mystic Box
+4803 Brain Control
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4966 Premature Burial
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+5114 Torrential Tribute
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

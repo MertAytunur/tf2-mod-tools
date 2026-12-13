@@ -1,0 +1,62 @@
+# RCP002 - Neo Spacians
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+7209 Neo Space Pathfinder
+7209 Neo Space Pathfinder
+6769 Neo-Spacian Air Hummingbird
+6769 Neo-Spacian Air Hummingbird
+6769 Neo-Spacian Air Hummingbird
+6770 Neo-Spacian Grand Mole
+6773 Neo-Spacian Flare Scarab
+6773 Neo-Spacian Flare Scarab
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+6674 O - Oversoul
+6674 O - Oversoul
+5236 Foolish Burial
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4821 Card Destruction
+7219 Double Summon
+7219 Double Summon
+6775 Neo Space
+6775 Neo Space
+6775 Neo Space
+4966 Premature Burial
+6278 Threatening Roar
+6278 Threatening Roar
+4887 Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+7177 Elemental Hero Magma Neos
+7177 Elemental Hero Magma Neos
+7177 Elemental Hero Magma Neos
+6989 Elemental Hero Air Neos
+6989 Elemental Hero Air Neos
+6989 Elemental Hero Air Neos
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
+6990 Elemental Hero Grand Neos
+6767 Elemental Hero Flare Neos
+6767 Elemental Hero Flare Neos
+6767 Elemental Hero Flare Neos
+
+[side]  # 0 cards

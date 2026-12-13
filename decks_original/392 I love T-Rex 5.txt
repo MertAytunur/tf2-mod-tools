@@ -1,0 +1,48 @@
+# RCP392 - I love T-Rex 5
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6796 Sabersaurus
+6796 Sabersaurus
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+7108 Destroyersaurus
+7108 Destroyersaurus
+6427 Tyranno Infinity
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+6776 Black Stego
+6776 Black Stego
+6776 Black Stego
+5256 Gilasaurus
+5256 Gilasaurus
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+6823 Jurassic World
+6823 Jurassic World
+4835 Fissure
+4835 Fissure
+5432 Book of Moon
+6511 Pot of Avarice
+4966 Premature Burial
+4963 Nobleman of Crossout
+6811 Fossil Excavation
+6811 Fossil Excavation
+6818 Survival Instinct
+6818 Survival Instinct
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+4862 Magic Jammer
+4862 Magic Jammer
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

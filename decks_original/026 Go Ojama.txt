@@ -1,0 +1,56 @@
+# RCP026 - Go, Ojama!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6262 Rescue Cat
+6262 Rescue Cat
+5526 Spirit Reaper
+6000 Marshmallon
+5811 Ojama Yellow
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+5812 Ojama Black
+6541 Magical Mallet
+4891 Heavy Storm
+6470 Ojamagic
+6470 Ojamagic
+5839 Ojama Delta Hurricane!!
+7001 Card Trader
+7001 Card Trader
+4909 Mystical Space Typhoon
+6273 Re-Fusion
+5170 Ground Collapse
+5170 Ground Collapse
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4354 Swords of Revealing Light
+5276 Fusion Gate
+5276 Fusion Gate
+6212 Back to Square One
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5217 Lightning Vortex
+6054 Level Limit - Area B
+5125 Solemn Wishes
+5134 Gravity Bind
+5544 Raigeki Break
+5544 Raigeki Break
+4862 Magic Jammer
+4862 Magic Jammer
+
+[extra]  # 6 cards
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+
+[side]  # 0 cards

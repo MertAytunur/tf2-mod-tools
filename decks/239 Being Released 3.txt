@@ -1,0 +1,64 @@
+# RCP239 - Being Released 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Relinquished, place 8 at YFZ20 by Hoy (https://formatlibrary.com/decks/46374, Format Library)
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+4054 Sangan
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+5760 D.D. Trainer
+5760 D.D. Trainer
+5760 D.D. Trainer
+4737 Relinquished
+4737 Relinquished
+4737 Relinquished
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4802 Black Illusion Ritual
+4802 Black Illusion Ritual
+5432 Book of Moon
+4900 Confiscation
+5162 Creature Swap
+5162 Creature Swap
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4667 Crush Card Virus
+4887 Mirror Force
+5005 Ring of Destruction
+4861 Solemn Judgment
+4861 Solemn Judgment
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+4386 Blue-Eyes Ultimate Dragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6856 Cyber Ogre 2
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+4300 Dragoness the Wicked Knight
+5338 Fiend Skull Dragon
+6264 Gatling Dragon
+6265 King Dragun
+6126 Ojama King
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+4785 The Last Warrior from Another Planet
+
+[side]  # 0 cards

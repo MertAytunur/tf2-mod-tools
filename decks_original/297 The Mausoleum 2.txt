@@ -1,0 +1,48 @@
+# RCP297 - The Mausoleum 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5380 Hino-Kagu-Tsuchi
+5380 Hino-Kagu-Tsuchi
+6558 Gorz the Emissary of Darkness
+5377 Yamata Dragon
+5414 Dark Dust Spirit
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+6595 Tenkabito Shien
+6595 Tenkabito Shien
+6595 Tenkabito Shien
+6197 Gaia Soul the Combustible Collective
+6197 Gaia Soul the Combustible Collective
+6197 Gaia Soul the Combustible Collective
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4054 Sangan
+5526 Spirit Reaper
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+6759 Mausoleum of the Emperor
+4818 Scapegoat
+6511 Pot of Avarice
+5350 Emergency Provisions
+5114 Torrential Tribute
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5918 Begone, Knave!
+5918 Begone, Knave!
+5918 Begone, Knave!
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

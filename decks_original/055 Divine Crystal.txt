@@ -1,0 +1,50 @@
+# RCP055 - Divine Crystal
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7171 Rainbow Dragon
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7077 Crystal Beast Cobalt Eagle
+7077 Crystal Beast Cobalt Eagle
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7078 Crystal Beast Sapphire Pegasus
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7076 Crystal Beast Topaz Tiger
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+4909 Mystical Space Typhoon
+5212 United We Stand
+6999 Twister
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+4966 Premature Burial
+4354 Swords of Revealing Light
+7124 Crystal Promise
+7123 Crystal Abundance
+7073 Crystal Beacon
+7073 Crystal Beacon
+7073 Crystal Beacon
+7122 Crystal Blessing
+7122 Crystal Blessing
+7122 Crystal Blessing
+5213 Mage Power
+7080 Rare Value
+7080 Rare Value
+6281 Beast Soul Swap
+5114 Torrential Tribute
+4988 Dust Tornado
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

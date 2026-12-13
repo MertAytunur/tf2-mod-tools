@@ -1,0 +1,53 @@
+# RCP205 - Always Vanilla 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5641 Great Angus
+5641 Great Angus
+4097 Mystic Horseman
+4097 Mystic Horseman
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6095 Skull Dog Marron
+6095 Skull Dog Marron
+5704 Nin-Ken Dog
+5704 Nin-Ken Dog
+5004 Vorse Raider
+5004 Vorse Raider
+4032 Battle Ox
+4032 Battle Ox
+4032 Battle Ox
+6992 Cú Chulainn the Awakened
+6992 Cú Chulainn the Awakened
+6992 Cú Chulainn the Awakened
+5643 Sonic Duck
+5643 Sonic Duck
+6998 Emblem of the Awakening
+6998 Emblem of the Awakening
+6998 Emblem of the Awakening
+4898 Snatch Steal
+6136 Two-Man Cell Battle
+6136 Two-Man Cell Battle
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+4837 Polymerization
+4837 Polymerization
+6912 Justi-Break
+6912 Justi-Break
+4958 Respect Play
+4958 Respect Play
+7228 Common Charity
+7228 Common Charity
+
+[extra]  # 3 cards
+4098 Rabid Horseman
+4098 Rabid Horseman
+4098 Rabid Horseman
+
+[side]  # 0 cards

@@ -1,0 +1,49 @@
+# RCP375 - Raging Wind 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6984 Destruction Cyclone
+7117 Raiza the Storm Monarch
+6150 The Tricky
+5828 Chaosrider Gustaph
+7198 Lucky Pied Piper
+6593 Chain Thrasher
+6593 Chain Thrasher
+6593 Chain Thrasher
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+6510 Familiar-Possessed - Wynn
+6510 Familiar-Possessed - Wynn
+6510 Familiar-Possessed - Wynn
+6259 Whirlwind Prodigy
+6885 Barrier Statue of the Stormwinds
+5706 Guardian Elma
+4891 Heavy Storm
+5162 Creature Swap
+7125 Lucky Iron Axe
+7125 Lucky Iron Axe
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+7222 Phalanx Pike
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6999 Twister
+6999 Twister
+4935 Rising Air Current
+4935 Rising Air Current
+4935 Rising Air Current
+4966 Premature Burial
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,54 @@
+# RCP050 - Maiden Touch
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6550 White-Horned Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+4262 D.D. Warrior
+4262 D.D. Warrior
+4262 D.D. Warrior
+5932 D.D. Assailant
+5932 D.D. Assailant
+5655 Breaker the Magical Warrior
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+6000 Marshmallon
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5850 Soul Absorption
+5850 Soul Absorption
+6999 Twister
+6999 Twister
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+4887 Mirror Force
+6283 D.D. Dynamite
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 6 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

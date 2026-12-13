@@ -1,0 +1,54 @@
+# RCP418 - Super Kaiba 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6110 Malice Doll of Demise
+6110 Malice Doll of Demise
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+5957 The Kick Man
+5882 Stealth Bird
+5882 Stealth Bird
+7094 Exploder Dragon
+7094 Exploder Dragon
+7094 Exploder Dragon
+6541 Magical Mallet
+6541 Magical Mallet
+4828 Ectoplasmer
+4828 Ectoplasmer
+4828 Ectoplasmer
+4891 Heavy Storm
+4663 Megamorph
+4909 Mystical Space Typhoon
+5978 Mystik Wok
+5978 Mystik Wok
+6511 Pot of Avarice
+4910 Giant Trunade
+4963 Nobleman of Crossout
+6782 Future Fusion
+4667 Crush Card Virus
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+
+[extra]  # 3 cards
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+
+[side]  # 0 cards

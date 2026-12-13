@@ -1,0 +1,53 @@
+# RCP175 - Dox: Gate 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4379 Suijin
+4379 Suijin
+4377 Sanga of the Thunder
+4377 Sanga of the Thunder
+5409 Kaiser Sea Horse
+5409 Kaiser Sea Horse
+4518 Cannon Soldier
+4518 Cannon Soldier
+4930 Mystic Tomato
+4930 Mystic Tomato
+6120 Unshaven Angler
+6120 Unshaven Angler
+6257 The Dark - Hex-Sealed Fusion
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+5613 Tribute Doll
+5613 Tribute Doll
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+5236 Foolish Burial
+7001 Card Trader
+7001 Card Trader
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4861 Solemn Judgment
+5125 Solemn Wishes
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+4692 Widespread Ruin
+4692 Widespread Ruin
+4989 Call of the Haunted
+5005 Ring of Destruction
+5099 Soul Exchange
+5099 Soul Exchange
+
+[extra]  # 3 cards
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+
+[side]  # 0 cards

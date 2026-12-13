@@ -1,0 +1,64 @@
+# RCP324 - The Countdown 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Six Samurai, place 3 at YFZ21 by MildlyUpsetGerbil (https://formatlibrary.com/decks/47273, Format Library)
+
+[main]  # 40 cards
+6969 Great Shogun Shien
+6969 Great Shogun Shien
+4758 Jinzo
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+7145 Grandmaster of the Six Samurai
+5323 Exiled Force
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+4354 Swords of Revealing Light
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4910 Giant Trunade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5124 Magic Cylinder
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+
+[extra]  # 15 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+5628 Dark Paladin
+5338 Fiend Skull Dragon
+4221 Flame Ghost
+6264 Gatling Dragon
+4049 Karbonala Warrior
+6265 King Dragun
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+
+[side]  # 0 cards

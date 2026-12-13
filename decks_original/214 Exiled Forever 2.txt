@@ -1,0 +1,48 @@
+# RCP214 - Exiled Forever 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6122 Nobleman-Eater Bug
+5022 Kryuel
+5022 Kryuel
+4742 Blast Sphere
+4742 Blast Sphere
+5323 Exiled Force
+5323 Exiled Force
+5323 Exiled Force
+5484 Newdoria
+5484 Newdoria
+5484 Newdoria
+6589 Adhesive Explosive
+5247 Jowgen the Spiritualist
+6042 Night Assailant
+5521 Yomi Ship
+5521 Yomi Ship
+5521 Yomi Ship
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+6331 Medusa Worm
+6331 Medusa Worm
+4869 Exile of the Wicked
+4666 Acid Rain
+5905 Smashing Ground
+4835 Fissure
+6046 Special Hurricane
+4659 Warrior Elimination
+6130 Hammer Shot
+4868 Last Day of Witch
+5741 Really Eternal Rest
+6494 Chthonian Blast
+6494 Chthonian Blast
+6494 Chthonian Blast
+4939 Michizure
+4939 Michizure
+4939 Michizure
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

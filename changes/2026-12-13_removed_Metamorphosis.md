@@ -1,0 +1,71 @@
+# Metamorphosis removed from every NPC deck
+
+- 006 Awesome Heroes: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 011 Me and My Roids: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 017 Cyber Angel: -1x Metamorphosis, +1x Widespread Ruin
+- 024 Cyber Fraulein: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 029 White Chazz: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 038 Garrr: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 049 Maiden Lipstick: -1x Metamorphosis, +1x Widespread Ruin
+- 058 Crystal Ally: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 065 Controlling Fate: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Machine Duplication
+- 080 Toy Troop 3: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Machine Duplication
+- 081 Toy Troop 4: -1x Metamorphosis, +1x Phoenix Wing Wind Blast
+- 085 Drifting Cloud: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 088 Mesozoic Dragon: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Enemy Controller
+- 099 The Final Battle: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 106 Middle Ages: -2x Metamorphosis, +1x Machine Duplication, 1x Destiny Hero - Dasher
+- 107 Dark Ages: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 115 Darkness: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Machine Duplication
+- 116 Draw: -2x Metamorphosis, +1x Raiza the Storm Monarch, 1x Thestalos the Firestorm Monarch
+- 127 Plague of Defeat: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 131 Please Master: -1x Metamorphosis, +1x Jar of Greed
+- 134 Energy Shock: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 135 Energy Impact: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 145 Lords Edict AA: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 146 Lords Edict AAA: -2x Metamorphosis, +1x Destiny Hero - Fear Monger, 1x Destiny Hero - Dasher
+- 153 Fairy Treatment: -2x Metamorphosis, +1x Destiny Hero - Fear Monger, 1x Destiny Hero - Dasher
+- 157 Sink or Swim: -1x Metamorphosis, +1x Phoenix Wing Wind Blast
+- 172 Dox Gate 1: -2x Metamorphosis, +1x Machine Duplication, 1x Destiny Hero - Dasher
+- 173 Dox Gate 2: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 180 Duel Lesson 2: -1x Metamorphosis, +1x Raiza the Storm Monarch
+- 181 Duel Lesson 3: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 184 The Legends 3: -1x Metamorphosis, +1x Cyber Dragon
+- 189 Voltanis 2: -2x Metamorphosis, +1x Machine Duplication, 1x Sakuretsu Armor
+- 197 Mushroom Man 1: -1x Metamorphosis, +1x Raiza the Storm Monarch
+- 201 Heroine Battle 1: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 206 Always Vanilla 3: -2x Metamorphosis, +1x Machine Duplication, 1x Sakuretsu Armor
+- 211 Queen Perfume 2: -2x Metamorphosis, +1x Destiny Hero - Fear Monger, 1x Thestalos the Firestorm Monarch
+- 215 Exiled Forever 3: -1x Metamorphosis, +1x Cyber Dragon
+- 216 Royal Suite 1: -2x Metamorphosis, +1x Machine Duplication, 1x Destiny Hero - Dasher
+- 224 Unknown Chaos 3: -1x Metamorphosis, +1x Mystic Tomato
+- 230 Machine King 3: -2x Metamorphosis, +1x Destiny Hero - Fear Monger, 1x Raiza the Storm Monarch
+- 232 Royal Purple 2: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 242 The Criosphinx 3: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 244 The Labyrinth 2: -2x Metamorphosis, +1x Zaborg the Thunder Monarch, 1x Destiny Hero - Diamond Dude
+- 262 Queens Era 1: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 268 Revolution 1: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 275 Tightrope 2: -1x Metamorphosis, +1x Widespread Ruin
+- 284 Body Blast 1: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 291 Burning Away 2: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 301 Brute Power 3: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 309 Flying Fairies 2: -1x Metamorphosis, +1x Widespread Ruin
+- 318 Defiant Ones 2: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 326 The Countdown 3: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Machine Duplication
+- 342 Empty Darkness 1: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Machine Duplication
+- 343 Empty Darkness 2: -1x Metamorphosis, +1x Phoenix Wing Wind Blast
+- 347 Ruling Light 3: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 350 Vanity Deck 3: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Enemy Controller
+- 358 The Storm 1: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 368 A Bugs World 4: -2x Metamorphosis, +1x Machine Duplication, 1x Destiny Hero - Dasher
+- 369 Merry Go Round 1: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 380 Black Flame 1: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Machine Duplication
+- 381 Black Flame 2: -2x Metamorphosis, +1x Raiza the Storm Monarch, 1x Thestalos the Firestorm Monarch
+- 392 I love T-Rex 5: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 396 Dark Shogun 1: -1x Metamorphosis, +1x Jar of Greed
+- 402 Go My Angel 1: -1x Metamorphosis, +1x Destiny Hero - Dasher
+- 403 Go My Angel 2: -2x Metamorphosis, +1x Destiny Hero - Dasher, 1x Destiny Hero - Fear Monger
+- 411 Undersea Jewel 1: -2x Metamorphosis, +2x Destiny Hero - Dasher
+- 412 Undersea Jewel 2: -2x Metamorphosis, +1x Destiny Hero - Fear Monger, 1x Destiny Hero - Dasher
+- 419 Super Kaiba 3: -2x Metamorphosis, +1x Destiny Hero - Fear Monger, 1x Destiny Hero - Dasher
+- 422 Dark World 3: -1x Metamorphosis, +1x Phoenix Wing Wind Blast

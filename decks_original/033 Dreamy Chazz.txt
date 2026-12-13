@@ -1,0 +1,48 @@
+# RCP033 - Dreamy Chazz
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6790 Dragonic Knight
+6790 Dragonic Knight
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5484 Newdoria
+5484 Newdoria
+5484 Newdoria
+5323 Exiled Force
+5323 Exiled Force
+5323 Exiled Force
+5521 Yomi Ship
+5521 Yomi Ship
+5521 Yomi Ship
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+6511 Pot of Avarice
+4898 Snatch Steal
+5212 United We Stand
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+5905 Smashing Ground
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4956 Ceasefire
+5544 Raigeki Break
+5544 Raigeki Break
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

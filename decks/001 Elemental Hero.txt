@@ -1,0 +1,49 @@
+# RCP001 - Elemental Hero
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Apprentice Monarch, place 5 at SJCDUR07 by Vinny Lister (https://formatlibrary.com/decks/24283, Format Library)
+
+[main]  # 40 cards
+5650 Apprentice Magician
+5655 Breaker the Magical Warrior
+7208 Crystal Seer
+7208 Crystal Seer
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+4758 Jinzo
+4758 Jinzo
+4434 Magician of Faith
+4930 Mystic Tomato
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4803 Brain Control
+4891 Heavy Storm
+5217 Lightning Vortex
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+5099 Soul Exchange
+5099 Soul Exchange
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4887 Mirror Force
+5799 Sakuretsu Armor
+4913 Cyber Jar
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

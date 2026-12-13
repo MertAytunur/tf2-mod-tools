@@ -1,0 +1,48 @@
+# RCP287 - Magic Essence 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4766 Dark Magician Girl
+6971 Sage of Silence
+6507 Familiar-Possessed - Aussa
+6510 Familiar-Possessed - Wynn
+6508 Familiar-Possessed - Eria
+6509 Familiar-Possessed - Hiita
+6606 Princess Curran
+6605 Princess Pikeru
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+5031 Injection Fairy Lily
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+5955 The Unhappy Girl
+4875 The Unhappy Maiden
+6616 Trial of the Princesses
+6616 Trial of the Princesses
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5752 Magical Dimension
+5752 Magical Dimension
+5752 Magical Dimension
+6169 Magicians Unite
+5213 Mage Power
+5904 Stray Lambs
+5904 Stray Lambs
+5904 Stray Lambs
+6357 Pikeru's Second Sight
+6224 Pikeru's Circle of Enchantment
+6224 Pikeru's Circle of Enchantment
+6168 Magician's Circle
+6168 Magician's Circle
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

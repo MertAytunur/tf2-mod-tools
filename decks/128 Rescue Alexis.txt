@@ -1,0 +1,50 @@
+# RCP128 - Rescue Alexis
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 9 at SJCDET07 by Miguel Albarran (https://formatlibrary.com/decks/24197, Format Library)
+
+[main]  # 41 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6977 Electric Virus
+6977 Electric Virus
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4891 Heavy Storm
+4966 Premature Burial
+4818 Scapegoat
+4898 Snatch Steal
+5099 Soul Exchange
+5099 Soul Exchange
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

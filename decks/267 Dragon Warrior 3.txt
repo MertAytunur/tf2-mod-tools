@@ -1,0 +1,58 @@
+# RCP267 - Dragon Warrior 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 1 at YRS68 by splevin (https://formatlibrary.com/decks/38471, Format Library)
+
+[main]  # 40 cards
+4758 Jinzo
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+4054 Sangan
+5526 Spirit Reaper
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4597 Morphing Jar
+5432 Book of Moon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4900 Confiscation
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5498 Machine Duplication
+5129 Limiter Removal
+4803 Brain Control
+4803 Brain Control
+4818 Scapegoat
+4898 Snatch Steal
+4966 Premature Burial
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 9 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+
+[side]  # 0 cards

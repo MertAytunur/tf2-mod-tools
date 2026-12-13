@@ -1,0 +1,59 @@
+# RCP011 - Me and My Roids
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6745 Rescueroid
+6745 Rescueroid
+6745 Rescueroid
+6738 Submarineroid
+6738 Submarineroid
+6389 Jetroid
+6389 Jetroid
+6389 Jetroid
+6386 Steamroid
+6386 Steamroid
+6386 Steamroid
+6387 Drillroid
+6387 Drillroid
+6387 Drillroid
+6736 Ambulanceroid
+6736 Ambulanceroid
+6736 Ambulanceroid
+6385 Gyroid
+6385 Gyroid
+6742 Decoyroid
+6742 Decoyroid
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4966 Premature Burial
+6398 Power Bond
+4354 Swords of Revealing Light
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+6737 Cyber Summon Blaster
+6737 Cyber Summon Blaster
+6747 Supercharge
+6747 Supercharge
+6747 Supercharge
+4692 Widespread Ruin
+5124 Magic Cylinder
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+6749 Wonder Garage
+6749 Wonder Garage
+
+[extra]  # 9 cards
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+6744 Ambulance Rescueroid
+6744 Ambulance Rescueroid
+6744 Ambulance Rescueroid
+
+[side]  # 0 cards

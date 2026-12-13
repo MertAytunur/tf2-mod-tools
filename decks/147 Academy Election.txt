@@ -1,0 +1,54 @@
+# RCP147 - Academy Election
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Gadget, place 5 at SJCPHX07 by Josh Fuzy (https://formatlibrary.com/decks/24168, Format Library)
+
+[main]  # 45 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+4900 Confiscation
+4835 Fissure
+4835 Fissure
+4835 Fissure
+4891 Heavy Storm
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

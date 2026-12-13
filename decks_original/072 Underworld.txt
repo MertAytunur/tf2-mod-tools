@@ -1,0 +1,59 @@
+# RCP072 - Underworld
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+4762 Reflect Bounder
+4762 Reflect Bounder
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6588 Proto-Cyber Dragon
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5532 Different Dimension Capsule
+6999 Twister
+4966 Premature Burial
+4910 Giant Trunade
+6398 Power Bond
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4963 Nobleman of Crossout
+6782 Future Fusion
+4837 Polymerization
+5118 De-Fusion
+5129 Limiter Removal
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+6947 Damage Polarizer
+5005 Ring of Destruction
+6946 Return Soul
+4989 Call of the Haunted
+6783 Overload Fusion
+6834 Power Wall
+6834 Power Wall
+
+[extra]  # 9 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+
+[side]  # 0 cards

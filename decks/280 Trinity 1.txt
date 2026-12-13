@@ -1,0 +1,49 @@
+# RCP280 - Trinity 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Drain Burn, place 2 at SJCDC07 by Hugo Adame (https://formatlibrary.com/decks/24206, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6102 Dark Mimic LV3
+6102 Dark Mimic LV3
+6102 Dark Mimic LV3
+4597 Morphing Jar
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+6161 Gold Sarcophagus
+6130 Hammer Shot
+5433 Mirage of Nightmare
+6054 Level Limit - Area B
+4938 Messenger of Peace
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5905 Smashing Ground
+4354 Swords of Revealing Light
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+4667 Crush Card Virus
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5134 Gravity Bind
+5232 Judgment of Anubis
+5124 Magic Cylinder
+4887 Mirror Force
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

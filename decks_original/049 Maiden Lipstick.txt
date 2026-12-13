@@ -1,0 +1,50 @@
+# RCP049 - Maiden Lipstick
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5719 D.D. Warrior Lady
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6000 Marshmallon
+5177 Maiden in Love
+5177 Maiden in Love
+5177 Maiden in Love
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+5650 Apprentice Magician
+5650 Apprentice Magician
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+5178 Cupid Kiss
+5178 Cupid Kiss
+5178 Cupid Kiss
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+5180 Happy Marriage
+4966 Premature Burial
+4354 Swords of Revealing Light
+5106 Mask of Restrict
+5106 Mask of Restrict
+5125 Solemn Wishes
+5125 Solemn Wishes
+4887 Mirror Force
+5179 Defense Maiden
+5179 Defense Maiden
+5179 Defense Maiden
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+4992 Enchanted Javelin
+4992 Enchanted Javelin
+4989 Call of the Haunted
+5213 Mage Power
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

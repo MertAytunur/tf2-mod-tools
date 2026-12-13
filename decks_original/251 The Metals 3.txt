@@ -1,0 +1,63 @@
+# RCP251 - The Metals 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5950 Metal Armored Bug
+5950 Metal Armored Bug
+4398 Metalzoa
+4397 Zoa
+4397 Zoa
+4397 Zoa
+5779 Metallizing Parasite - Lunatite
+5779 Metallizing Parasite - Lunatite
+5779 Metallizing Parasite - Lunatite
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+4054 Sangan
+4597 Morphing Jar
+4434 Magician of Faith
+6995 Ancient Rules
+6995 Ancient Rules
+6995 Ancient Rules
+4891 Heavy Storm
+7001 Card Trader
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+7220 Summoner's Art
+7220 Summoner's Art
+7220 Summoner's Art
+5632 Fiend's Sanctuary
+4966 Premature Burial
+4354 Swords of Revealing Light
+5539 Metamorphosis
+5539 Metamorphosis
+6521 Roll Out!
+4887 Mirror Force
+5005 Ring of Destruction
+4664 Metalmorph
+4664 Metalmorph
+4664 Metalmorph
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+6397 Cyber End Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+6396 Cyber Twin Dragon
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+4415 Metal Dragon
+4415 Metal Dragon
+4415 Metal Dragon
+5384 Super Roboyarou
+5384 Super Roboyarou
+5384 Super Roboyarou
+5383 Super Robolady
+5383 Super Robolady
+5383 Super Robolady
+
+[side]  # 0 cards

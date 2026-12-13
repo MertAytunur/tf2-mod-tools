@@ -1,0 +1,48 @@
+# RCP066 - See the Light
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7344 Arcana Force Extra - The Light Ruler
+7344 Arcana Force Extra - The Light Ruler
+3727 Arcana Force VIII - The Strength
+3727 Arcana Force VIII - The Strength
+3727 Arcana Force VIII - The Strength
+3728 Arcana Force III - The Empress
+3728 Arcana Force III - The Empress
+3728 Arcana Force III - The Empress
+3726 Arcana Force VII - The Chariot
+3726 Arcana Force VII - The Chariot
+3726 Arcana Force VII - The Chariot
+3729 Arcana Force IV - The Emperor
+3729 Arcana Force IV - The Emperor
+3729 Arcana Force IV - The Emperor
+6042 Night Assailant
+6000 Marshmallon
+4597 Morphing Jar
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+3736 Cup of Ace
+3736 Cup of Ace
+3736 Cup of Ace
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+3730 The Sky Lord
+3734 Suit of Sword X
+3734 Suit of Sword X
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+6280 Good Goblin Housekeeping
+3732 The Spiritual Lord
+3732 The Spiritual Lord
+3731 The Material Lord
+3731 The Material Lord
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

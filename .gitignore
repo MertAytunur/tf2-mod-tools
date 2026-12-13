@@ -1,0 +1,10 @@
+# game data and build output - never committed
+*.iso
+extracted/
+build/
+card_art/
+__pycache__/
+*.pyc
+edison_com/
+formatlibrary/
+research/runtime/

@@ -1,0 +1,50 @@
+# RCP161 - Royal Axe
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5422 Guardian Sphinx
+5515 Gravekeeper's Chief
+5515 Gravekeeper's Chief
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5512 Gravekeeper's Spear Soldier
+5512 Gravekeeper's Spear Soldier
+5512 Gravekeeper's Spear Soldier
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5511 Gravekeeper's Guard
+5429 Cobraman Sakuzy
+5540 Royal Tribute
+5540 Royal Tribute
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5432 Book of Moon
+5752 Magical Dimension
+4966 Premature Burial
+4910 Giant Trunade
+5213 Mage Power
+5232 Judgment of Anubis
+5331 Ready for Intercepting
+5548 Rite of Spirit
+5548 Rite of Spirit
+5548 Rite of Spirit
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+6168 Magician's Circle
+4862 Magic Jammer
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

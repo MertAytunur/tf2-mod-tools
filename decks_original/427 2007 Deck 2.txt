@@ -1,0 +1,51 @@
+# RCP427 - 2007 Deck 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6540 Armed Dragon LV10
+6100 Horus the Black Flame Dragon LV8
+6107 Armed Dragon LV7
+6099 Horus the Black Flame Dragon LV6
+6550 White-Horned Dragon
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+6547 Axe Dragonute
+6098 Horus the Black Flame Dragon LV4
+6098 Horus the Black Flame Dragon LV4
+6196 Mirage Dragon
+6196 Mirage Dragon
+6196 Mirage Dragon
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+4054 Sangan
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6541 Magical Mallet
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4354 Swords of Revealing Light
+6782 Future Fusion
+5217 Lightning Vortex
+6133 Level Up!
+6468 Level Modulation
+5560 Interdimensional Matter Transporter
+6712 Forced Back
+4956 Ceasefire
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+4963 Nobleman of Crossout
+
+[extra]  # 3 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+
+[side]  # 0 cards

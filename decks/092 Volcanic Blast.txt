@@ -1,0 +1,64 @@
+# RCP092 - Volcanic Blast
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Volcanic Monarch, place 5 at YFZ22 by GBO (https://formatlibrary.com/decks/48188, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+5511 Gravekeeper's Guard
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4434 Magician of Faith
+6000 Marshmallon
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+7086 Blaze Accelerator
+4898 Snatch Steal
+4803 Brain Control
+6161 Gold Sarcophagus
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+6511 Pot of Avarice
+5099 Soul Exchange
+7089 Wild Fire
+4667 Crush Card Virus
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+4139 Charubin the Fire Knight
+4139 Charubin the Fire Knight
+4139 Charubin the Fire Knight
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+4221 Flame Ghost
+4221 Flame Ghost
+4221 Flame Ghost
+4021 Flame Swordsman
+4021 Flame Swordsman
+4021 Flame Swordsman
+4075 Thousand Dragon
+4075 Thousand Dragon
+4075 Thousand Dragon
+
+[side]  # 0 cards

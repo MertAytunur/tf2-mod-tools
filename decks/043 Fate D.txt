@@ -1,0 +1,55 @@
+# RCP043 - Fate D
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Perfect Circle Monarch, place 5 at YFZ22 by GMYFS (https://formatlibrary.com/decks/48192, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6980 D.D. Crow
+5719 D.D. Warrior Lady
+7095 Destiny Hero - Disk Commander
+6756 Destiny Hero - Fear Monger
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+7093 Spell Striker
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+4803 Brain Control
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4891 Heavy Storm
+5433 Mirage of Nightmare
+6511 Pot of Avarice
+4966 Premature Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5099 Soul Exchange
+4989 Call of the Haunted
+4667 Crush Card Virus
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 6 cards
+4043 Gaia the Dragon Champion
+4043 Gaia the Dragon Champion
+4043 Gaia the Dragon Champion
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+
+[side]  # 0 cards

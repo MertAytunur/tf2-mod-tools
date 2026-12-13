@@ -1,0 +1,49 @@
+# RCP215 - Exiled Forever 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5022 Kryuel
+5022 Kryuel
+4742 Blast Sphere
+5323 Exiled Force
+5323 Exiled Force
+5323 Exiled Force
+5484 Newdoria
+5484 Newdoria
+5484 Newdoria
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+6042 Night Assailant
+5521 Yomi Ship
+5521 Yomi Ship
+5521 Yomi Ship
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4869 Exile of the Wicked
+4666 Acid Rain
+5905 Smashing Ground
+4835 Fissure
+6046 Special Hurricane
+4659 Warrior Elimination
+6999 Twister
+6999 Twister
+6130 Hammer Shot
+4938 Messenger of Peace
+4938 Messenger of Peace
+4868 Last Day of Witch
+5114 Torrential Tribute
+4667 Crush Card Virus
+4887 Mirror Force
+4939 Michizure
+4939 Michizure
+4939 Michizure
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

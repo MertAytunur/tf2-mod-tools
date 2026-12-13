@@ -1,0 +1,64 @@
+# RCP031 - Love Chazz
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 2 at DUMP09 by WagaMuffin (https://formatlibrary.com/decks/75068, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4758 Jinzo
+4054 Sangan
+4917 UFO Turtle
+4917 UFO Turtle
+5432 Book of Moon
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+6782 Future Fusion
+4910 Giant Trunade
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+6783 Overload Fusion
+6511 Pot of Avarice
+4966 Premature Burial
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+4223 B. Skull Dragon
+4223 B. Skull Dragon
+4223 B. Skull Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+
+[side]  # 0 cards

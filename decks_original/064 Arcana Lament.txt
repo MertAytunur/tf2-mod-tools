@@ -1,0 +1,78 @@
+# RCP064 - Arcana Lament
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7344 Arcana Force Extra - The Light Ruler
+7344 Arcana Force Extra - The Light Ruler
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+5526 Spirit Reaper
+6654 Dandylion
+7093 Spell Striker
+7093 Spell Striker
+7093 Spell Striker
+6000 Marshmallon
+4597 Morphing Jar
+4891 Heavy Storm
+3736 Cup of Ace
+3736 Cup of Ace
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4812 Graceful Charity
+4966 Premature Burial
+4354 Swords of Revealing Light
+5539 Metamorphosis
+5539 Metamorphosis
+5675 My Body as a Shield
+5675 My Body as a Shield
+4887 Mirror Force
+5005 Ring of Destruction
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+4989 Call of the Haunted
+
+[extra]  # 30 cards
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+6264 Gatling Dragon
+6264 Gatling Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+4785 The Last Warrior from Another Planet
+4785 The Last Warrior from Another Planet
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+6485 Cyber Blader
+6485 Cyber Blader
+6126 Ojama King
+6126 Ojama King
+5319 Ryu Senshi
+5319 Ryu Senshi
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+5338 Fiend Skull Dragon
+5338 Fiend Skull Dragon
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+
+[side]  # 0 cards

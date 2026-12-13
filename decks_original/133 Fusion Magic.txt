@@ -1,0 +1,65 @@
+# RCP133 - Fusion Magic!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4041 Dark Magician
+4041 Dark Magician
+4766 Dark Magician Girl
+4766 Dark Magician Girl
+4766 Dark Magician Girl
+4008 Mystical Elf
+4008 Mystical Elf
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+5869 Magician's Valkyria
+4618 Lady of Faith
+4618 Lady of Faith
+4054 Sangan
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4891 Heavy Storm
+5758 Sage's Stone
+5758 Sage's Stone
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+5850 Soul Absorption
+5752 Magical Dimension
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4354 Swords of Revealing Light
+5276 Fusion Gate
+5276 Fusion Gate
+5213 Mage Power
+5630 Spell Absorption
+5539 Metamorphosis
+5539 Metamorphosis
+4887 Mirror Force
+6168 Magician's Circle
+6168 Magician's Circle
+4989 Call of the Haunted
+6057 Dark Magic Attack
+
+[extra]  # 15 cards
+5628 Dark Paladin
+5628 Dark Paladin
+5628 Dark Paladin
+4713 Skull Knight
+4713 Skull Knight
+4713 Skull Knight
+6128 Sanwitch
+6128 Sanwitch
+6128 Sanwitch
+4501 Musician King
+4501 Musician King
+4501 Musician King
+4121 Kamionwizard
+4121 Kamionwizard
+4121 Kamionwizard
+
+[side]  # 0 cards

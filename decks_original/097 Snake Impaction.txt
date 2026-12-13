@@ -1,0 +1,50 @@
+# RCP097 - Snake Impaction
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7184 Vennominaga the Deity of Poisonous Snakes
+7184 Vennominaga the Deity of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7183 Vennominon the King of Poisonous Snakes
+7181 Venom Boa
+7181 Venom Boa
+7194 Venom Cobra
+7194 Venom Cobra
+7194 Venom Cobra
+5025 Serpentine Princess
+5025 Serpentine Princess
+5025 Serpentine Princess
+7182 Venom Serpent
+7182 Venom Serpent
+7182 Venom Serpent
+7180 Venom Snake
+7180 Venom Snake
+7180 Venom Snake
+5525 Cobra Jar
+5525 Cobra Jar
+6941 Burial from a Different Dimension
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+7166 Snake Rain
+7166 Snake Rain
+4966 Premature Burial
+7189 Venom Shot
+7189 Venom Shot
+7164 Venom Swamp
+7164 Venom Swamp
+7164 Venom Swamp
+7169 Rise of the Snake Deity
+7169 Rise of the Snake Deity
+7168 Snake Deity's Command
+7168 Snake Deity's Command
+7165 Snake Whistle
+7165 Snake Whistle
+7167 Damage = Reptile
+7167 Damage = Reptile
+7226 Ambush Fangs
+7227 Venom Burn
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

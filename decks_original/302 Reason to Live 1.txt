@@ -1,0 +1,48 @@
+# RCP302 - Reason to Live 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4222 Dryad
+6699 Avalanching Aussa
+6700 Raging Eria
+6507 Familiar-Possessed - Aussa
+6510 Familiar-Possessed - Wynn
+6508 Familiar-Possessed - Eria
+6509 Familiar-Possessed - Hiita
+6702 Storming Wynn
+6701 Blazing Hiita
+4618 Lady of Faith
+5031 Injection Fairy Lily
+6337 Hiita the Fire Charmer
+6336 Eria the Water Charmer
+6335 Aussa the Earth Charmer
+6338 Wynn the Wind Charmer
+6343 Elemental Mistress Doriado
+6343 Elemental Mistress Doriado
+6343 Elemental Mistress Doriado
+4208 Archfiend Marmot of Nefariousness
+4206 Petit Dragon
+6198 Fox Fire
+6019 Gigobyte
+6996 Advanced Ritual Art
+4899 Chorus of Sanctuary
+6350 Doriado's Blessing
+6350 Doriado's Blessing
+6441 Spiritual Fire Art - Kurenai
+6440 Spiritual Water Art - Aoi
+6439 Spiritual Earth Art - Kurogane
+6222 Fuh-Rin-Ka-Zan
+6222 Fuh-Rin-Ka-Zan
+6222 Fuh-Rin-Ka-Zan
+6442 Spiritual Wind Art - Miyabi
+6519 Weed Out
+6149 Hallowed Life Barrier
+6149 Hallowed Life Barrier
+6149 Hallowed Life Barrier
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

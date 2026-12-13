@@ -1,0 +1,50 @@
+# RCP208 - Great Axe 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5024 Fairy King Truesdale
+5024 Fairy King Truesdale
+4112 Spirit of the Winds
+4625 Rock Spirit
+4531 Spirit of the Mountain
+4631 Fairy of the Fountain
+4123 Spirit of the Books
+4369 Fairy's Gift
+5891 Prickle Fairy
+5254 The Rock Spirit
+5254 The Rock Spirit
+5255 Garuda the Wind Spirit
+5255 Garuda the Wind Spirit
+5201 Dancing Fairy
+5201 Dancing Fairy
+5201 Dancing Fairy
+5252 Spirit of Flames
+5252 Spirit of Flames
+5253 Aqua Spirit
+6189 Raging Flame Sprite
+6189 Raging Flame Sprite
+6189 Raging Flame Sprite
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+5032 Woodland Sprite
+5032 Woodland Sprite
+5258 Dreamsprite
+5258 Dreamsprite
+5819 Spirit of the Pot of Greed
+5732 Fairy of the Spring
+5732 Fairy of the Spring
+7125 Lucky Iron Axe
+7125 Lucky Iron Axe
+4899 Chorus of Sanctuary
+4966 Premature Burial
+6546 Mist Body
+6546 Mist Body
+6546 Mist Body
+5213 Mage Power
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

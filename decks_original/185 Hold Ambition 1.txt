@@ -1,0 +1,48 @@
+# RCP185 - Hold Ambition 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4988 Dust Tornado
+4887 Mirror Force
+4909 Mystical Space Typhoon
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+6511 Pot of Avarice
+4027 Exodia the Forbidden One
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5702 Battle Footballer
+5702 Battle Footballer
+5702 Battle Footballer
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+5813 Soul Tiger
+5813 Soul Tiger
+5813 Soul Tiger
+6094 Neo Aqua Madoor
+6094 Neo Aqua Madoor
+4054 Sangan
+6000 Marshmallon
+5422 Guardian Sphinx
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+4851 Ultimate Offering
+5134 Gravity Bind
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

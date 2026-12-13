@@ -1,0 +1,68 @@
+# RCP074 - Underworld Forb
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6831 Cyberdark Edge
+6831 Cyberdark Edge
+6832 Cyberdark Keel
+6832 Cyberdark Keel
+6830 Cyberdark Horn
+6830 Cyberdark Horn
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+5030 Twin-Headed Behemoth
+7094 Exploder Dragon
+7094 Exploder Dragon
+7094 Exploder Dragon
+6256 The Light - Hex-Sealed Fusion
+6256 The Light - Hex-Sealed Fusion
+4891 Heavy Storm
+6783 Overload Fusion
+4911 Painful Choice
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+7217 Cyberdark Impact!
+7217 Cyberdark Impact!
+5906 Dimension Fusion
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6782 Future Fusion
+5129 Limiter Removal
+4988 Dust Tornado
+4988 Dust Tornado
+4667 Crush Card Virus
+6834 Power Wall
+6834 Power Wall
+6948 Fusion Guard
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+4007 Blue-Eyes White Dragon
+
+[extra]  # 18 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+6833 Cyberdark Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+
+[side]  # 0 cards

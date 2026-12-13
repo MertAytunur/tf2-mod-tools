@@ -1,0 +1,63 @@
+# RCP341 - Surging Waves 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Burn, place 3 at USNC07 by Justin Womack (https://formatlibrary.com/decks/24055, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4758 Jinzo
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4821 Card Destruction
+6512 Dark World Lightning
+6512 Dark World Lightning
+6512 Dark World Lightning
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4964 Nobleman of Extermination
+4966 Premature Burial
+4898 Snatch Steal
+4989 Call of the Haunted
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+5005 Ring of Destruction
+
+[extra]  # 14 cards
+4386 Blue-Eyes Ultimate Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5338 Fiend Skull Dragon
+5338 Fiend Skull Dragon
+6264 Gatling Dragon
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+5319 Ryu Senshi
+
+[side]  # 0 cards

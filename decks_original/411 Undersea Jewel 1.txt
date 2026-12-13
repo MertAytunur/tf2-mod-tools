@@ -1,0 +1,50 @@
+# RCP411 - Undersea Jewel 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4724 Fortress Whale
+4137 Octoberser
+4776 Deepsea Warrior
+5069 The Legendary Fisherman
+4552 Wow Warrior
+4077 Jellyfish
+4513 Crazy Fish
+4066 Great White
+4549 Tongyo
+4076 Fiend Kraken
+4525 Fire Kraken
+5065 Flying Fish
+4529 The Bistro Butcher
+6120 Unshaven Angler
+4457 Kanikabuto
+6412 Mad Lobster
+6412 Mad Lobster
+6412 Mad Lobster
+5897 Cannonball Spear Shellfish
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+5908 Salvage
+5978 Mystik Wok
+5978 Mystik Wok
+5978 Mystik Wok
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4966 Premature Burial
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5111 Tornado Wall
+5111 Tornado Wall
+5111 Tornado Wall
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

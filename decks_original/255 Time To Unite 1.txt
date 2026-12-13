@@ -1,0 +1,51 @@
+# RCP255 - Time To Unite 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5583 Kiryu
+5583 Kiryu
+5583 Kiryu
+5581 Dark Blade
+5581 Dark Blade
+5581 Dark Blade
+5590 Burning Beast
+5590 Burning Beast
+5590 Burning Beast
+5591 Freezing Beast
+5591 Freezing Beast
+5591 Freezing Beast
+5582 Pitch-Dark Dragon
+5582 Pitch-Dark Dragon
+5582 Pitch-Dark Dragon
+5592 Union Rider
+5592 Union Rider
+5592 Union Rider
+5604 Combination Attack
+5604 Combination Attack
+5604 Combination Attack
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5602 Frontline Base
+5602 Frontline Base
+5602 Frontline Base
+4910 Giant Trunade
+6521 Roll Out!
+6521 Roll Out!
+6521 Roll Out!
+4957 Light of Intervention
+4957 Light of Intervention
+5623 Formation Union
+5623 Formation Union
+5623 Formation Union
+4837 Polymerization
+4837 Polymerization
+6288 Union Attack
+
+[extra]  # 3 cards
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+
+[side]  # 0 cards

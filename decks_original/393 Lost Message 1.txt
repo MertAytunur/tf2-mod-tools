@@ -1,0 +1,48 @@
+# RCP393 - Lost Message 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5023 Airknight Parshath
+5023 Airknight Parshath
+5361 Kelbek
+5361 Kelbek
+5361 Kelbek
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6000 Marshmallon
+6693 Herald of Green Light
+6693 Herald of Green Light
+6693 Herald of Green Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5271 Spirit Message "I"
+5271 Spirit Message "I"
+5274 Spirit Message "L"
+5272 Spirit Message "N"
+5272 Spirit Message "N"
+5273 Spirit Message "A"
+5273 Spirit Message "A"
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4354 Swords of Revealing Light
+5224 Destiny Board
+5224 Destiny Board
+5224 Destiny Board
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

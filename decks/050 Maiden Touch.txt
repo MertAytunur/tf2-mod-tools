@@ -1,0 +1,52 @@
+# RCP050 - Maiden Touch
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Bazoo Return, place 9 at SJCDUR07 by Nathan Balcombe (https://formatlibrary.com/decks/24289, Format Library)
+
+[main]  # 40 cards
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5932 D.D. Assailant
+5932 D.D. Assailant
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+5323 Exiled Force
+4434 Magician of Faith
+4054 Sangan
+6879 Snipe Hunter
+4803 Brain Control
+4835 Fissure
+6782 Future Fusion
+4891 Heavy Storm
+5217 Lightning Vortex
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4818 Scapegoat
+5355 Shrink
+5660 Tribe-Infecting Virus
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4988 Dust Tornado
+4887 Mirror Force
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+
+[extra]  # 3 cards
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

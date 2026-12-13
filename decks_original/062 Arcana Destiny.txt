@@ -1,0 +1,48 @@
+# RCP062 - Arcana Destiny
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3725 Arcana Force XXI - The World
+3724 Arcana Force XII - The Hanged Man
+3724 Arcana Force XII - The Hanged Man
+3727 Arcana Force VIII - The Strength
+3727 Arcana Force VIII - The Strength
+3728 Arcana Force III - The Empress
+3728 Arcana Force III - The Empress
+3728 Arcana Force III - The Empress
+3726 Arcana Force VII - The Chariot
+3726 Arcana Force VII - The Chariot
+3726 Arcana Force VII - The Chariot
+3729 Arcana Force IV - The Emperor
+3729 Arcana Force IV - The Emperor
+3729 Arcana Force IV - The Emperor
+3736 Cup of Ace
+3736 Cup of Ace
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+3734 Suit of Sword X
+3734 Suit of Sword X
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+3733 Light Barrier
+3733 Light Barrier
+4354 Swords of Revealing Light
+4861 Solemn Judgment
+5125 Solemn Wishes
+5125 Solemn Wishes
+3735 Reversal of Fate
+3735 Reversal of Fate
+5114 Torrential Tribute
+4887 Mirror Force
+5005 Ring of Destruction
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+5990 Wall of Revealing Light
+5993 Beckoning Light
+5124 Magic Cylinder
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

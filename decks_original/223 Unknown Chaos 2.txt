@@ -1,0 +1,48 @@
+# RCP223 - Unknown Chaos 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6805 Alien Mother
+6805 Alien Mother
+6805 Alien Mother
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+6802 Alien Skull
+6802 Alien Skull
+6802 Alien Skull
+6800 Alien Grey
+6800 Alien Grey
+6800 Alien Grey
+6897 Alien Infiltrator
+6897 Alien Infiltrator
+6897 Alien Infiltrator
+6987 Alien Psychic
+6987 Alien Psychic
+6987 Alien Psychic
+6994 "A" Cell Scatter Burst
+6994 "A" Cell Scatter Burst
+6994 "A" Cell Scatter Burst
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5213 Mage Power
+5134 Gravity Bind
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+4957 Light of Intervention
+4957 Light of Intervention
+4957 Light of Intervention
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+6808 Crop Circles
+6808 Crop Circles
+6808 Crop Circles
+4355 Spellbinding Circle
+4355 Spellbinding Circle
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

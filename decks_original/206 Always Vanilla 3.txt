@@ -1,0 +1,50 @@
+# RCP206 - Always Vanilla 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6991 Lycanthrope
+6991 Lycanthrope
+6991 Lycanthrope
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+6235 Insect Knight
+6235 Insect Knight
+6235 Insect Knight
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6413 Jerry Beans Man
+6413 Jerry Beans Man
+6413 Jerry Beans Man
+4104 Clown Zombie
+4104 Clown Zombie
+4104 Clown Zombie
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+6093 Charcoal Inpachi
+4911 Painful Choice
+4898 Snatch Steal
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+4989 Call of the Haunted
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4910 Giant Trunade
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

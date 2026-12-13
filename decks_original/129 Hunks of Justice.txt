@@ -1,0 +1,53 @@
+# RCP129 - Hunks of Justice
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6166 Silent Swordsman LV7
+6890 Lightning Punisher
+6287 Curse of Vampire
+6374 Holy Knight Ishzark
+6179 Mystic Swordsman LV6
+5023 Airknight Parshath
+6164 Silent Swordsman LV5
+5410 Vampire Lord
+6332 D.D. Survivor
+7116 Mei-Kou, Master of Barriers
+5901 Getsu Fuhma
+6499 Nanobreaker
+5244 Obnoxious Celtic Guard
+6104 Mystic Swordsman LV4
+6333 Mid Shield Gardna
+6500 Rapid-Fire Magician
+6192 Tactical Espionage Expert
+6162 Silent Swordsman LV3
+5898 Mataza the Zapper
+6103 Mystic Swordsman LV2
+5608 Ante
+5608 Ante
+5608 Ante
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+6511 Pot of Avarice
+4966 Premature Burial
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+6546 Mist Body
+6546 Mist Body
+5913 Fiend's Hand Mirror
+4993 Mirror Wall
+4993 Mirror Wall
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4903 Fairy's Hand Mirror
+7084 Triggered Summon
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+6454 Alkana Knight Joker
+5628 Dark Paladin
+4479 Vermillion Sparrow
+
+[side]  # 0 cards

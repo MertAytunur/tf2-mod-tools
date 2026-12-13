@@ -1,0 +1,49 @@
+# RCP335 - Rough Lands 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6324 Megarock Dragon
+6981 Raging Earth
+6239 Granmarg the Rock Monarch
+5708 Guardian Grarl
+5422 Guardian Sphinx
+5254 The Rock Spirit
+5254 The Rock Spirit
+5831 Gigantes
+5831 Gigantes
+7200 Goggle Golem
+7200 Goggle Golem
+7200 Goggle Golem
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6610 Sand Moth
+6320 Lost Guardian
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+4597 Morphing Jar
+6331 Medusa Worm
+6331 Medusa Worm
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4932 Gaia Power
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5905 Smashing Ground
+5906 Dimension Fusion
+5726 Gravity Axe - Grarl
+5726 Gravity Axe - Grarl
+6999 Twister
+6439 Spiritual Earth Art - Kurogane
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4692 Widespread Ruin
+4692 Widespread Ruin
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

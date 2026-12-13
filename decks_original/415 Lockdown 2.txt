@@ -1,0 +1,48 @@
+# RCP415 - Lockdown 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6640 Exxod, Master of The Guard
+6324 Megarock Dragon
+6324 Megarock Dragon
+6239 Granmarg the Rock Monarch
+6321 Hieracosphinx
+5422 Guardian Sphinx
+5831 Gigantes
+5831 Gigantes
+6641 Great Spirit
+6641 Great Spirit
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+4054 Sangan
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+6327 Mine Golem
+6327 Mine Golem
+4597 Morphing Jar
+5663 Magical Merchant
+5663 Magical Merchant
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4856 Tribute to The Doomed
+4856 Tribute to The Doomed
+4821 Card Destruction
+4966 Premature Burial
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+6362 Rock Bombardment
+6362 Rock Bombardment
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+7349 Dark Bribe
+5124 Magic Cylinder
+4989 Call of the Haunted
+6003 Shield Crush
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

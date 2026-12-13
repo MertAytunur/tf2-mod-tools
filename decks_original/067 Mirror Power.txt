@@ -1,0 +1,48 @@
+# RCP067 - Mirror Power
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3722 The Dark Creator
+3722 The Dark Creator
+3722 The Dark Creator
+7202 Doom Shaman
+7116 Mei-Kou, Master of Barriers
+7116 Mei-Kou, Master of Barriers
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+4762 Reflect Bounder
+4762 Reflect Bounder
+4762 Reflect Bounder
+5526 Spirit Reaper
+4597 Morphing Jar
+4795 Copycat
+4795 Copycat
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4803 Brain Control
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5669 Big Bang Shot
+5669 Big Bang Shot
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+4993 Mirror Wall
+4993 Mirror Wall
+5574 Cloning
+4887 Mirror Force
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+5621 Physical Double
+5618 Meteorain
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

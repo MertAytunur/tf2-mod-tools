@@ -1,0 +1,49 @@
+# RCP091 - Magnet Hunter
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 9 at SJCIND07 by Kasey Krick (https://formatlibrary.com/decks/3426, Format Library)
+
+[main]  # 40 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4758 Jinzo
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+6879 Snipe Hunter
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5030 Twin-Headed Behemoth
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+6147 Mind Crush
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

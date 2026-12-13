@@ -1,0 +1,56 @@
+# RCP244 - The Labyrinth 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+4101 Crass Clown
+4101 Crass Clown
+4237 Wood Clown
+4040 Saggi the Dark Clown
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5249 Summoner of Illusions
+5249 Summoner of Illusions
+4126 Dream Clown
+4126 Dream Clown
+4126 Dream Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4188 Masked Clown
+4104 Clown Zombie
+5307 Ryu-Kishin Clown
+4795 Copycat
+4795 Copycat
+6070 Labyrinth of Nightmare
+6070 Labyrinth of Nightmare
+6070 Labyrinth of Nightmare
+6067 Curse of Anubis
+6067 Curse of Anubis
+5114 Torrential Tribute
+4667 Crush Card Virus
+5264 Skull Lair
+5264 Skull Lair
+4823 Tragedy
+4823 Tragedy
+4823 Tragedy
+5405 Fiend Comedian
+5405 Fiend Comedian
+5405 Fiend Comedian
+5005 Ring of Destruction
+4939 Michizure
+4939 Michizure
+
+[extra]  # 6 cards
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+4391 Bickuribox
+4391 Bickuribox
+4391 Bickuribox
+
+[side]  # 0 cards

@@ -1,0 +1,51 @@
+# RCP271 - Summer Melody 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4723 Javelin Beetle
+4723 Javelin Beetle
+4723 Javelin Beetle
+6601 Saber Beetle
+6601 Saber Beetle
+6601 Saber Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+5136 Girochin Kuwagata
+5136 Girochin Kuwagata
+5136 Girochin Kuwagata
+4486 Kuwagata α
+4486 Kuwagata α
+4486 Kuwagata α
+4646 Acid Crawler
+4646 Acid Crawler
+4646 Acid Crawler
+4483 Alinsection
+4483 Alinsection
+4483 Alinsection
+4932 Gaia Power
+4932 Gaia Power
+4932 Gaia Power
+4702 Javelin Beetle Pact
+4702 Javelin Beetle Pact
+4702 Javelin Beetle Pact
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+5131 Insect Imitation
+5131 Insect Imitation
+5131 Insect Imitation
+4837 Polymerization
+4837 Polymerization
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+7013 Birthright
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+
+[side]  # 0 cards

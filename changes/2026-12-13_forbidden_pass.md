@@ -1,0 +1,119 @@
+# One September 2007 forbidden card per NPC deck
+
+
+## Run 14:56: 15 Graceful Charity, 13 Pot of Greed, 11 Ring of Destruction, 8 Snatch Steal, 8 Monster Reborn, 7 Mirage of Nightmare, 6 Delinquent Duo, 6 Dark Hole, 6 Tribe-Infecting Virus, 6 Raigeki, 4 Harpie's Feather Duster, 4 Change of Heart, 4 The Forceful Sentry, 4 Painful Choice, 4 Black Luster Soldier - Envoy of the Beginning, 3 Cyber Jar, 2 Chaos Emperor Dragon - Envoy of the End, 2 Confiscation, 1 Sinister Serpent
+
+- 001 Elemental Hero: +Cyber Jar, -Sakuretsu Armor
+- 003 Kings Omen: +Snatch Steal, -Sakuretsu Armor
+- 009 Great Heroes: +Harpie's Feather Duster, -Nobleman of Crossout
+- 012 Awesome Roids: +Delinquent Duo, -Lightning Vortex
+- 015 Two-Seater: +Pot of Greed, -Dust Tornado
+- 016 Riding Together: +Dark Hole, -Enemy Controller
+- 019 Queens Ritual: +Graceful Charity, -Mystical Space Typhoon
+- 021 White Prima Rev: +Change of Heart, -Sakuretsu Armor
+- 023 Cyber Princess: +Graceful Charity, -Lightning Vortex
+- 025 Go VWXYZ: +Delinquent Duo, -Dust Tornado
+- 026 Go Ojama: +Chaos Emperor Dragon - Envoy of the End, -Dust Tornado
+- 030 White Chazz Rev: +Snatch Steal, -Dust Tornado
+- 032 Angry Chazz: +Tribe-Infecting Virus, -Sakuretsu Armor
+- 033 Dreamy Chazz: +Change of Heart, -Creature Swap
+- 034 Sad Chazz: +Snatch Steal, -Enemy Controller
+- 036 Super Dinos: +Ring of Destruction, -Hammer Shot
+- 039 Check This Out: +Dark Hole, -Creature Swap
+- 040 Dino Pair: +Confiscation, -Mystical Space Typhoon
+- 041 Shine on Dino: +Graceful Charity, -Sakuretsu Armor
+- 043 Fate D: +Mirage of Nightmare, -Mystical Space Typhoon
+- 044 Lament D: +Raigeki, -Lightning Vortex
+- 045 True Heroes: +Graceful Charity, -Enemy Controller
+- 046 Fear Heroes: +Harpie's Feather Duster, -Lightning Vortex
+- 050 Maiden Touch: +Tribe-Infecting Virus, -Shrink
+- 051 Maiden Strike: +Monster Reborn, -Dust Tornado
+- 053 Maiden Sadness: +The Forceful Sentry, -Sakuretsu Armor
+- 054 Crystal Beasts: +Snatch Steal, -Sakuretsu Armor
+- 056 Crystal Miracle: +Graceful Charity, -Dust Tornado
+- 057 Wild Crystal: +Chaos Emperor Dragon - Envoy of the End, -Lightning Vortex
+- 062 Arcana Destiny: +Pot of Greed, -Hammer Shot
+- 063 Arcana Fate: +Painful Choice, -Nobleman of Crossout
+- 066 See the Light: +Confiscation, -Lightning Vortex
+- 067 Mirror Power: +Harpie's Feather Duster, -Sakuretsu Armor
+- 071 Mirror Festival: +Painful Choice, -Dust Tornado
+- 075 Message to All: +Pot of Greed, -Magic Cylinder
+- 086 Eye of the Cloud: +Ring of Destruction, -Hammer Shot
+- 089 Cenozoic Dragon: +Graceful Charity, -Dust Tornado
+- 092 Volcanic Blast: +Snatch Steal, -Book of Moon
+- 093 Volcanic Cannon: +Graceful Charity, -Bottomless Trap Hole
+- 096 Volcanic Burst: +Cyber Jar, -Book of Moon
+- 097 Snake Impaction: +Mirage of Nightmare, -Shrink
+- 102 Advanced Level: +The Forceful Sentry, -Dust Tornado
+- 105 Enlightenment: +Pot of Greed, -Dust Tornado
+- 110 Teacher Loyalty: +Ring of Destruction, -Hammer Shot
+- 117 Draw Again: +Delinquent Duo, -Sakuretsu Armor
+- 122 Harpie Deck: +Tribe-Infecting Virus, -Nobleman of Crossout
+- 124 Justice Harpies: +Change of Heart, -Nobleman of Crossout
+- 132 Sorry Master: +Graceful Charity, -Hammer Shot
+- 136 Energy Strike: +Cyber Jar, -Creature Swap
+- 152 Fairy Exam: +Graceful Charity, -Widespread Ruin
+- 154 Fairy Operation: +Ring of Destruction, -Dust Tornado
+- 156 Risk it All: +Pot of Greed, -Hammer Shot
+- 160 Royal Guard: +Snatch Steal, -Upstart Goblin
+- 161 Royal Axe: +Monster Reborn, -Upstart Goblin
+- 162 Royal Fury: +Ring of Destruction, -Upstart Goblin
+- 163 Royal Trial: +Tribe-Infecting Virus, -Upstart Goblin
+- 175 Dox Gate 4: +Dark Hole, -Dust Tornado
+- 185 Hold Ambition 1: +Monster Reborn, -Hammer Shot
+- 195 Back to Basics 2: +Snatch Steal, -Dust Tornado
+- 205 Always Vanilla 2: +Ring of Destruction, -Dust Tornado
+- 208 Great Axe 2: +Ring of Destruction, -Hammer Shot
+- 222 Unknown Chaos 1: +Delinquent Duo, -Dust Tornado
+- 234 Solar Assault 1: +Graceful Charity, -Dust Tornado
+- 245 The Labyrinth 3: +Raigeki, -Sakuretsu Armor
+- 246 Masked Army 1: +Mirage of Nightmare, -Magic Cylinder
+- 247 Masked Army 2: +Black Luster Soldier - Envoy of the Beginning, -Sakuretsu Armor
+- 248 Masked Army 3: +Raigeki, -Lightning Vortex
+- 249 The Metals 1: +Mirage of Nightmare, -Hammer Shot
+- 251 The Metals 3: +Pot of Greed, -Sakuretsu Armor
+- 252 Goblin Kingdom 1: +Black Luster Soldier - Envoy of the Beginning, -Nobleman of Crossout
+- 253 Goblin Kingdom 2: +Pot of Greed, -Sakuretsu Armor
+- 255 Time To Unite 1: +Monster Reborn, -Lightning Vortex
+- 261 Six Samurai 3: +Pot of Greed, -Dust Tornado
+- 265 Dragon Warrior 1: +Graceful Charity, -Dust Tornado
+- 266 Dragon Warrior 2: +Black Luster Soldier - Envoy of the Beginning, -Enemy Controller
+- 269 Revolution 2: +Ring of Destruction, -Mystical Space Typhoon
+- 273 Summer Melody 3: +Monster Reborn, -Dust Tornado
+- 274 Tightrope 1: +Raigeki, -Lightning Vortex
+- 277 Fusion Utopia 1: +Mirage of Nightmare, -Dust Tornado
+- 280 Trinity 1: +Mirage of Nightmare, -Hammer Shot
+- 281 Trinity 2: +Pot of Greed, -Sakuretsu Armor
+- 283 Trinity 4: +Black Luster Soldier - Envoy of the Beginning, -Dust Tornado
+- 285 Body Blast 2: +Delinquent Duo, -Creature Swap
+- 286 Body Blast 3: +Graceful Charity, -Creature Swap
+- 287 Magic Essence 1: +Dark Hole, -Enemy Controller
+- 292 Burning Away 3: +Graceful Charity, -Mystical Space Typhoon
+- 294 Legendary Town 2: +Harpie's Feather Duster, -Shrink
+- 296 The Mausoleum 1: +Ring of Destruction, -Mystical Space Typhoon
+- 299 Brute Power 1: +Ring of Destruction, -Hammer Shot
+- 302 Reason to Live 1: +Monster Reborn, -Dust Tornado
+- 303 Reason to Live 2: +The Forceful Sentry, -Enemy Controller
+- 304 Reason to Live 3: +Sinister Serpent, -Sakuretsu Armor
+- 306 Cycle of Life 2: +Delinquent Duo, -Lightning Vortex
+- 310 Flying Fairies 3: +Snatch Steal, -Dust Tornado
+- 312 Down the Hall 2: +Dark Hole, -Sakuretsu Armor
+- 313 Down the Hall 3: +Raigeki, -Sakuretsu Armor
+- 316 Old Turtle 3: +Graceful Charity, -Dust Tornado
+- 317 Defiant Ones 1: +Raigeki, -Lightning Vortex
+- 322 Pure Offense 3: +Pot of Greed, -Hammer Shot
+- 323 Pure Offense 4: +Tribe-Infecting Virus, -Nobleman of Crossout
+- 327 Limited Fun 1: +Monster Reborn, -Lightning Vortex
+- 328 Limited Fun 2: +The Forceful Sentry, -Shrink
+- 333 Rough Lands 1: +Monster Reborn, -Dust Tornado
+- 348 Vanity Deck 1: +Ring of Destruction, -Hammer Shot
+- 351 Super Strength 1: +Dark Hole, -Dust Tornado
+- 367 A Bugs World 3: +Graceful Charity, -Nobleman of Crossout
+- 371 Merry Go Round 3: +Pot of Greed, -Hammer Shot
+- 382 Black Flame 3: +Change of Heart, -Sakuretsu Armor
+- 387 Recovery Waltz 4: +Tribe-Infecting Virus, -Nobleman of Crossout
+- 390 I love T-Rex 3: +Painful Choice, -Creature Swap
+- 397 Dark Shogun 2: +Pot of Greed, -Hammer Shot
+- 404 Go My Angel 3: +Mirage of Nightmare, -Widespread Ruin
+- 418 Super Kaiba 2: +Painful Choice, -Dust Tornado
+- 421 Dark World 2: +Pot of Greed, -Hammer Shot

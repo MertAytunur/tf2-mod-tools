@@ -1,0 +1,50 @@
+# RCP263 - Queen's Era 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4768 Insect Queen
+5892 Insect Princess
+5892 Insect Princess
+5892 Insect Princess
+4061 Giant Flea
+4060 Gokibore
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+4491 Korogashi
+4769 Parasite Paracide
+6597 Gokipon
+6597 Gokipon
+6597 Gokipon
+5138 Bombardment Beetle
+6596 Parasitic Ticky
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+5116 Multiplication of Ants
+5431 Book of Taiyou
+5431 Book of Taiyou
+4668 Eradicating Aerosol
+4966 Premature Burial
+4354 Swords of Revealing Light
+5911 Jade Insect Whistle
+4832 Insect Barrier
+4832 Insect Barrier
+4832 Insect Barrier
+4336 Forest
+4336 Forest
+6068 Desert Sunlight
+6068 Desert Sunlight
+4951 DNA Surgery
+4951 DNA Surgery
+4951 DNA Surgery
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

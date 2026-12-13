@@ -1,0 +1,61 @@
+# RCP231 - Royal Purple 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 9 at SJCMIN07 by Jens Erickson (https://formatlibrary.com/decks/23998, Format Library)
+
+[main]  # 44 cards
+5964 Blowback Dragon
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5301 Dark Ruler Ha Des
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4758 Jinzo
+6114 Mobius the Frost Monarch
+6770 Neo-Spacian Grand Mole
+4054 Sangan
+4917 UFO Turtle
+4917 UFO Turtle
+5432 Book of Moon
+4803 Brain Control
+4900 Confiscation
+6782 Future Fusion
+4910 Giant Trunade
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6783 Overload Fusion
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+5905 Smashing Ground
+4898 Snatch Steal
+4989 Call of the Haunted
+6147 Mind Crush
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 8 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

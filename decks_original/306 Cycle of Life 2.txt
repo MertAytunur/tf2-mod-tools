@@ -1,0 +1,48 @@
+# RCP306 - Cycle of Life 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+5831 Gigantes
+5831 Gigantes
+5831 Gigantes
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4317 Black Pendant
+4317 Black Pendant
+4317 Black Pendant
+5443 Statue of the Wicked
+5443 Statue of the Wicked
+5443 Statue of the Wicked
+5396 Blast with Chain
+5396 Blast with Chain
+5396 Blast with Chain
+5114 Torrential Tribute
+5493 Malevolent Catastrophe
+5493 Malevolent Catastrophe
+5493 Malevolent Catastrophe
+5444 Dark Coffin
+5444 Dark Coffin
+5444 Dark Coffin
+4989 Call of the Haunted
+4898 Snatch Steal
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

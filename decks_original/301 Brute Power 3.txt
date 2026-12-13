@@ -1,0 +1,48 @@
+# RCP301 - Brute Power 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5946 Gogiga Gagagigo
+5871 Giga Gagagigo
+5871 Giga Gagagigo
+5871 Giga Gagagigo
+5759 Gagagigo
+5759 Gagagigo
+5759 Gagagigo
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5927 Abyss Soldier
+5927 Abyss Soldier
+5927 Abyss Soldier
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+4608 Penguin Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+4597 Morphing Jar
+4481 Sinister Serpent
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5908 Salvage
+4803 Brain Control
+5212 United We Stand
+4310 Axe of Despair
+4310 Axe of Despair
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4966 Premature Burial
+4963 Nobleman of Crossout
+6129 Dark Factory of Mass Production
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

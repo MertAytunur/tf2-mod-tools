@@ -1,0 +1,49 @@
+# RCP185 - Hold Ambition 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Drain Burn, place 9 at SJCCHI07 by Kenny So (https://formatlibrary.com/decks/24272, Format Library)
+
+[main]  # 40 cards
+4764 Big Shield Gardna
+4764 Big Shield Gardna
+4764 Big Shield Gardna
+5655 Breaker the Magical Warrior
+6102 Dark Mimic LV3
+6102 Dark Mimic LV3
+6102 Dark Mimic LV3
+4597 Morphing Jar
+4054 Sangan
+5532 Different Dimension Capsule
+6130 Hammer Shot
+4842 Monster Reborn
+6054 Level Limit - Area B
+5120 Nightmare's Steelcage
+4818 Scapegoat
+4354 Swords of Revealing Light
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+4667 Crush Card Virus
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5134 Gravity Bind
+5232 Judgment of Anubis
+5124 Magic Cylinder
+4887 Mirror Force
+7016 Pulling the Rug
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

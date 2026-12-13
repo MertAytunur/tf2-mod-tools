@@ -1,0 +1,48 @@
+# RCP142 - Toon D.D.G.
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4710 Skull Guardian
+4710 Skull Guardian
+4710 Skull Guardian
+4766 Dark Magician Girl
+4725 Dokurorider
+4725 Dokurorider
+4725 Dokurorider
+4707 Performance of Sword
+4707 Performance of Sword
+4707 Performance of Sword
+4371 Fiend's Mirror
+4371 Fiend's Mirror
+4371 Fiend's Mirror
+4708 Hungry Burger
+4708 Hungry Burger
+4708 Hungry Burger
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4929 Sonic Bird
+4929 Sonic Bird
+4929 Sonic Bird
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4680 Beastly Mirror Ritual
+4680 Beastly Mirror Ritual
+4682 Commencement Dance
+4682 Commencement Dance
+6272 Fulfillment of the Contract
+6272 Fulfillment of the Contract
+4705 Revival of Dokurorider
+4705 Revival of Dokurorider
+4683 Hamburger Recipe
+4683 Hamburger Recipe
+5350 Emergency Provisions
+6139 Ritual Weapon
+6618 Samsara
+4685 Novox's Prayer
+4685 Novox's Prayer
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

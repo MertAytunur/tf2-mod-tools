@@ -1,0 +1,57 @@
+# RCP115 - Darkness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6292 Red-Eyes Darkness Dragon
+4088 Red-Eyes B. Dragon
+4088 Red-Eyes B. Dragon
+4088 Red-Eyes B. Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+6196 Mirage Dragon
+6196 Mirage Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+7247 Decoy Dragon
+7247 Decoy Dragon
+6109 Red-Eyes B. Chick
+6109 Red-Eyes B. Chick
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+4898 Snatch Steal
+6134 Inferno Fire Blast
+6134 Inferno Fire Blast
+4909 Mystical Space Typhoon
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4966 Premature Burial
+4910 Giant Trunade
+4963 Nobleman of Crossout
+7013 Birthright
+7013 Birthright
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+4989 Call of the Haunted
+5347 Dragon's Rage
+
+[extra]  # 9 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+4223 B. Skull Dragon
+4223 B. Skull Dragon
+4223 B. Skull Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+
+[side]  # 0 cards

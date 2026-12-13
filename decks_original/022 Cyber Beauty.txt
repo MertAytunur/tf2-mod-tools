@@ -1,0 +1,51 @@
+# RCP022 - Cyber Beauty
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6472 Blade Skater
+6472 Blade Skater
+6472 Blade Skater
+6482 Etoile Cyber
+6482 Etoile Cyber
+6482 Etoile Cyber
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+5539 Metamorphosis
+5539 Metamorphosis
+4910 Giant Trunade
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4837 Polymerization
+4837 Polymerization
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+6712 Forced Back
+6712 Forced Back
+6712 Forced Back
+6217 Divine Wrath
+6217 Divine Wrath
+6217 Divine Wrath
+
+[extra]  # 3 cards
+6485 Cyber Blader
+6485 Cyber Blader
+6485 Cyber Blader
+
+[side]  # 0 cards

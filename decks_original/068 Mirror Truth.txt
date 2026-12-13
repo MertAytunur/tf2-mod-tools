@@ -1,0 +1,50 @@
+# RCP068 - Mirror Truth
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+3722 The Dark Creator
+3722 The Dark Creator
+3722 The Dark Creator
+6190 Thestalos the Firestorm Monarch
+6239 Granmarg the Rock Monarch
+6114 Mobius the Frost Monarch
+5965 Zaborg the Thunder Monarch
+4762 Reflect Bounder
+4762 Reflect Bounder
+4762 Reflect Bounder
+4054 Sangan
+5526 Spirit Reaper
+5030 Twin-Headed Behemoth
+6042 Night Assailant
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+5537 Terraforming
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+5675 My Body as a Shield
+4993 Mirror Wall
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+5618 Meteorain
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

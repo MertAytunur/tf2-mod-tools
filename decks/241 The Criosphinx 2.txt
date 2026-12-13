@@ -1,0 +1,64 @@
+# RCP241 - The Criosphinx 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Drain Burn, place 3 at ETC10 by lezhuendfox (https://formatlibrary.com/decks/25306, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+4915 Giant Rat
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4597 Morphing Jar
+4054 Sangan
+5432 Book of Moon
+4900 Confiscation
+6054 Level Limit - Area B
+4818 Scapegoat
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5134 Gravity Bind
+5124 Magic Cylinder
+6147 Mind Crush
+4887 Mirror Force
+5005 Ring of Destruction
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+
+[extra]  # 15 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6264 Gatling Dragon
+6264 Gatling Dragon
+5319 Ryu Senshi
+5319 Ryu Senshi
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

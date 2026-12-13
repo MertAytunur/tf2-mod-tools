@@ -1,0 +1,88 @@
+# RCP319 - Defiant Ones 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 80 cards
+5902 Ryu Kokki
+5902 Ryu Kokki
+5902 Ryu Kokki
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4054 Sangan
+4913 Cyber Jar
+5526 Spirit Reaper
+6247 Hyena
+6247 Hyena
+6247 Hyena
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+6000 Marshmallon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+6597 Gokipon
+6597 Gokipon
+6597 Gokipon
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4597 Morphing Jar
+4108 Mask of Darkness
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+5225 The Dark Door
+5225 The Dark Door
+5225 The Dark Door
+5162 Creature Swap
+5162 Creature Swap
+4821 Card Destruction
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+5852 Blasting the Ruins
+5852 Blasting the Ruins
+5852 Blasting the Ruins
+6142 Spirit Barrier
+6142 Spirit Barrier
+6142 Spirit Barrier
+4887 Mirror Force
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP099 - The Final Battle
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+6881 Vanity's Fiend
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+5719 D.D. Warrior Lady
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+6001 Doomcaliber Knight
+5247 Jowgen the Spiritualist
+5247 Jowgen the Spiritualist
+5526 Spirit Reaper
+7093 Spell Striker
+7093 Spell Striker
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6999 Twister
+6999 Twister
+5727 Wicked-Breaking Flamberge - Baou
+4966 Premature Burial
+4354 Swords of Revealing Light
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+5406 Last Turn
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

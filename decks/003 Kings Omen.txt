@@ -1,0 +1,52 @@
+# RCP003 - King's Omen
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Macro Stun, place 1 at MASH01 by AlephYa2 (https://formatlibrary.com/decks/45799, Format Library)
+
+[main]  # 40 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5655 Breaker the Magical Warrior
+6390 Cyber Dragon
+5932 D.D. Assailant
+5932 D.D. Assailant
+6332 D.D. Survivor
+5719 D.D. Warrior Lady
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+5323 Exiled Force
+5432 Book of Moon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6672 E - Emergency Call
+6672 E - Emergency Call
+4835 Fissure
+4891 Heavy Storm
+5217 Lightning Vortex
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5355 Shrink
+5905 Smashing Ground
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+7349 Dark Bribe
+4988 Dust Tornado
+4887 Mirror Force
+5799 Sakuretsu Armor
+4898 Snatch Steal
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 3 cards
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

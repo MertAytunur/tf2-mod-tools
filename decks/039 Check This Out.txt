@@ -1,0 +1,64 @@
+# RCP039 - Check This Out!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Zombie, place 3 at YFZ22 by Jonouchi (https://formatlibrary.com/decks/48175, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+4915 Giant Rat
+4915 Giant Rat
+7340 Il Blud
+5663 Magical Merchant
+5663 Magical Merchant
+7178 Necro Gardna
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5902 Ryu Kokki
+5902 Ryu Kokki
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5245 Zombyra the Dark
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+5162 Creature Swap
+4342 Dark Hole
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4989 Call of the Haunted
+4667 Crush Card Virus
+6284 Deck Devastation Virus
+4887 Mirror Force
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+5114 Torrential Tribute
+
+[extra]  # 15 cards
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+4174 Darkfire Dragon
+4221 Flame Ghost
+4221 Flame Ghost
+4221 Flame Ghost
+4049 Karbonala Warrior
+4049 Karbonala Warrior
+4049 Karbonala Warrior
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+
+[side]  # 0 cards

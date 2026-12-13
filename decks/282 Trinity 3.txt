@@ -1,0 +1,59 @@
+# RCP282 - Trinity 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 1 at SJCPHX07 by Theerasak Poonsombat (https://formatlibrary.com/decks/24148, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4758 Jinzo
+4108 Mask of Darkness
+4597 Morphing Jar
+6042 Night Assailant
+4054 Sangan
+5526 Spirit Reaper
+6256 The Light - Hex-Sealed Fusion
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+6782 Future Fusion
+4910 Giant Trunade
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4663 Megamorph
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6783 Overload Fusion
+4966 Premature Burial
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4667 Crush Card Virus
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 10 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+4195 Fusionist
+4619 Twin-Headed Thunder Dragon
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP170 - Para: Gate 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+4758 Jinzo
+6430 D.D.M. - Different Dimension Master
+5477 Toon Cannon Soldier
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5906 Dimension Fusion
+4818 Scapegoat
+4803 Brain Control
+4803 Brain Control
+4857 Soul Release
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4821 Card Destruction
+4812 Graceful Charity
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5688 Magical Stone Excavation
+6051 Spell Economics
+6051 Spell Economics
+6051 Spell Economics
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

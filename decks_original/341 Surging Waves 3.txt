@@ -1,0 +1,49 @@
+# RCP341 - Surging Waves 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6982 Silent Abyss
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6424 Des Frog
+6424 Des Frog
+6424 Des Frog
+5927 Abyss Soldier
+5927 Abyss Soldier
+5710 Guardian Kay'est
+4926 Mother Grizzly
+4926 Mother Grizzly
+6883 Barrier Statue of the Torrent
+7197 Aquarian Alessa
+7197 Aquarian Alessa
+5564 Lekunga
+5564 Lekunga
+5485 Lord Poison
+5485 Lord Poison
+6425 T.A.D.P.O.L.E.
+6425 T.A.D.P.O.L.E.
+6425 T.A.D.P.O.L.E.
+4933 Umiiruka
+4933 Umiiruka
+4933 Umiiruka
+4900 Confiscation
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+5728 Rod of Silence - Kay'est
+4803 Brain Control
+6435 Des Croaking
+4821 Card Destruction
+4966 Premature Burial
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+5114 Torrential Tribute
+6440 Spiritual Water Art - Aoi
+5446 Trap Dustshoot
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,56 @@
+# RCP182 - The Legends 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 5 at SJCDET07 by Matt Peddle (https://formatlibrary.com/decks/24185, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5880 Dark Magician of Chaos
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4758 Jinzo
+4597 Morphing Jar
+4054 Sangan
+6879 Snipe Hunter
+6879 Snipe Hunter
+4803 Brain Control
+4900 Confiscation
+6782 Future Fusion
+4910 Giant Trunade
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6783 Overload Fusion
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+6147 Mind Crush
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 7 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

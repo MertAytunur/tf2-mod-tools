@@ -1,0 +1,49 @@
+# RCP353 - Super Strength 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5666 Ultimate Obedient Fiend
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6727 Cyber Dinosaur
+6723 Puppet King
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+5323 Exiled Force
+5323 Exiled Force
+4891 Heavy Storm
+4663 Megamorph
+4663 Megamorph
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6999 Twister
+4966 Premature Burial
+4963 Nobleman of Crossout
+5857 Zero Gravity
+5857 Zero Gravity
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5310 Bark of Dark Ruler
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

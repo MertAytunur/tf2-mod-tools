@@ -1,0 +1,67 @@
+# RCP000 - Starting Deck
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6244 Behemoth the King of All Animals
+6123 Enraged Muka Muka
+5813 Soul Tiger
+4754 Stone Statue of the Aztecs
+6255 Abare Ushioni
+5254 The Rock Spirit
+7200 Goggle Golem
+4915 Giant Rat
+5823 Berserk Gorilla
+6262 Rescue Cat
+4080 Giant Soldier of Stone
+5593 D.D. Crazy Beast
+5713 Gyaku-Gire Panda
+6340 Des Wombat
+5427 Des Lacooda
+5667 Dark Cat with White Tail
+6248 Blade Rabbit
+4533 Milus Radiant
+4327 Malevolent Nuzzler
+4965 The Shallow Grave
+4889 Share the Pain
+5281 Vengeful Bog Spirit
+5162 Creature Swap
+6003 Shield Crush
+5840 Stumbling
+5944 Dangerous Machine TYPE-6
+6130 Hammer Shot
+6212 Back to Square One
+5904 Stray Lambs
+5128 Fairy Meteor Crush
+6067 Curse of Anubis
+4836 Trap Hole
+4861 Solemn Judgment
+5914 Compulsory Evacuation Device
+6275 Cross Counter
+4988 Dust Tornado
+5446 Trap Dustshoot
+6439 Spiritual Earth Art - Kurogane
+5616 Thunder of Ruler
+4675 Shadow Spell
+
+[extra]  # 4 cards
+4537 Mystical Sand
+5319 Ryu Senshi
+5384 Super Roboyarou
+5383 Super Robolady
+
+[side]  # 15 cards
+6991 Lycanthrope
+5320 Warrior Dai Grepher
+5584 Decayed Commander
+5476 Toon Gemini Elf
+5073 Roboyarou
+5072 Robolady
+5374 Inaba White Rabbit
+5585 Zombie Tiger
+6258 The Earth - Hex-Sealed Fusion
+6906 Mystical Wind Typhoon
+6997 Synthesis Spell
+4899 Chorus of Sanctuary
+4893 Gravekeeper's Servant
+4837 Polymerization
+5234 Embodiment of Apophis

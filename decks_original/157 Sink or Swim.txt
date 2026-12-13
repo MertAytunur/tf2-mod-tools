@@ -1,0 +1,51 @@
+# RCP157 - Sink or Swim
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5964 Blowback Dragon
+5964 Blowback Dragon
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+4930 Mystic Tomato
+4373 Jirai Gumo
+4373 Jirai Gumo
+6879 Snipe Hunter
+6879 Snipe Hunter
+4927 Flying Kamakiri #1
+5599 Roulette Barrel
+5599 Roulette Barrel
+5599 Roulette Barrel
+4054 Sangan
+6031 Sand Gambler
+5424 Dice Jar
+5424 Dice Jar
+5424 Dice Jar
+6257 The Dark - Hex-Sealed Fusion
+4022 Time Wizard
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5391 Second Coin Toss
+5391 Second Coin Toss
+5391 Second Coin Toss
+6511 Pot of Avarice
+4966 Premature Burial
+4950 Gamble
+5439 Ordeal of a Traveler
+6147 Mind Crush
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+5797 Dice Re-Roll
+5797 Dice Re-Roll
+5797 Dice Re-Roll
+4989 Call of the Haunted
+6257 The Dark - Hex-Sealed Fusion
+
+[extra]  # 3 cards
+6264 Gatling Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+
+[side]  # 0 cards

@@ -1,0 +1,64 @@
+# RCP378 - Emperor's Team 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Gren Maju Turbo, place None at None by illuminopseudonymous (https://formatlibrary.com/decks/43263, Format Library)
+
+[main]  # 40 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5932 D.D. Assailant
+5932 D.D. Assailant
+6332 D.D. Survivor
+6332 D.D. Survivor
+5719 D.D. Warrior Lady
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+4758 Jinzo
+5432 Book of Moon
+5906 Dimension Fusion
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+4910 Giant Trunade
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4898 Snatch Steal
+4667 Crush Card Virus
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+4887 Mirror Force
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4988 Dust Tornado
+4988 Dust Tornado
+6147 Mind Crush
+7016 Pulling the Rug
+7016 Pulling the Rug
+7016 Pulling the Rug
+6278 Threatening Roar
+6278 Threatening Roar
+
+[side]  # 0 cards

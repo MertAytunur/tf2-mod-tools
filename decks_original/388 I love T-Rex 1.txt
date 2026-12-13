@@ -1,0 +1,51 @@
+# RCP388 - I love T-Rex 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6961 Frostosaurus
+6961 Frostosaurus
+4087 Crawling Dragon #2
+4087 Crawling Dragon #2
+4087 Crawling Dragon #2
+6796 Sabersaurus
+6796 Sabersaurus
+4038 Two-Headed King Rex
+4038 Two-Headed King Rex
+4038 Two-Headed King Rex
+6797 Miracle Jurassic Egg
+6427 Tyranno Infinity
+6427 Tyranno Infinity
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+6776 Black Stego
+5256 Gilasaurus
+5256 Gilasaurus
+5256 Gilasaurus
+6799 Babycerasaurus
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6823 Jurassic World
+5127 Cold Wave
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+5669 Big Bang Shot
+5276 Fusion Gate
+5276 Fusion Gate
+6782 Future Fusion
+5114 Torrential Tribute
+5264 Skull Lair
+6818 Survival Instinct
+7013 Birthright
+4887 Mirror Force
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+4515 Bracchio-raidus
+
+[side]  # 0 cards

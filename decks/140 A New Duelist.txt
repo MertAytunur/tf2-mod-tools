@@ -1,0 +1,49 @@
+# RCP140 - A New Duelist
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Stall Burn, place 9 at SJCPHX07 by Richard Ruiz (https://formatlibrary.com/decks/24174, Format Library)
+
+[main]  # 40 cards
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+7052 Gellenduo
+7052 Gellenduo
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5496 Lava Golem
+4108 Mask of Darkness
+4108 Mask of Darkness
+4597 Morphing Jar
+4054 Sangan
+5526 Spirit Reaper
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5432 Book of Moon
+6054 Level Limit - Area B
+4938 Messenger of Peace
+4938 Messenger of Peace
+5120 Nightmare's Steelcage
+4818 Scapegoat
+4354 Swords of Revealing Light
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+5134 Gravity Bind
+5124 Magic Cylinder
+4887 Mirror Force
+7016 Pulling the Rug
+7016 Pulling the Rug
+7016 Pulling the Rug
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

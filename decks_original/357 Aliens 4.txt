@@ -1,0 +1,48 @@
+# RCP357 - Aliens 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+7190 Alien Shocktrooper
+6800 Alien Grey
+6800 Alien Grey
+6800 Alien Grey
+6802 Alien Skull
+6802 Alien Skull
+6804 Alien Warrior
+6804 Alien Warrior
+6804 Alien Warrior
+6805 Alien Mother
+6805 Alien Mother
+6806 Cosmic Horror Gangi'el
+6806 Cosmic Horror Gangi'el
+4803 Brain Control
+4803 Brain Control
+6994 "A" Cell Scatter Burst
+6994 "A" Cell Scatter Burst
+7128 "A" Cell Breeding Device
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+4963 Nobleman of Crossout
+5213 Mage Power
+7140 Mass Hypnosis
+7140 Mass Hypnosis
+6808 Crop Circles
+6808 Crop Circles
+6808 Crop Circles
+5114 Torrential Tribute
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+4851 Ultimate Offering
+7010 The Transmigration Prophecy
+7010 The Transmigration Prophecy
+6805 Alien Mother
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

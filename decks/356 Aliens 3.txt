@@ -1,0 +1,57 @@
+# RCP356 - Aliens 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Gadget, place 1 at CANC07 by Dexter Dalit (https://formatlibrary.com/decks/24039, Format Library)
+
+[main]  # 44 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6387 Drillroid
+6387 Drillroid
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+4835 Fissure
+4835 Fissure
+4835 Fissure
+6782 Future Fusion
+4891 Heavy Storm
+5129 Limiter Removal
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6783 Overload Fusion
+6511 Pot of Avarice
+4966 Premature Burial
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 4 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

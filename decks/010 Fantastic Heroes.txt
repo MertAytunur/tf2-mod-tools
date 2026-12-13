@@ -1,0 +1,50 @@
+# RCP010 - Fantastic Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Ocean Control, place 9 at SJCPHI07 by Jeff Jones (https://formatlibrary.com/decks/23939, Format Library)
+
+[main]  # 41 cards
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+4597 Morphing Jar
+6879 Snipe Hunter
+6879 Snipe Hunter
+4900 Confiscation
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+5217 Lightning Vortex
+5217 Lightning Vortex
+5217 Lightning Vortex
+4963 Nobleman of Crossout
+4966 Premature Burial
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7004 Skyscraper 2 - Hero City
+7004 Skyscraper 2 - Hero City
+4898 Snatch Steal
+4354 Swords of Revealing Light
+4989 Call of the Haunted
+5134 Gravity Bind
+6147 Mind Crush
+4887 Mirror Force
+7016 Pulling the Rug
+7016 Pulling the Rug
+7016 Pulling the Rug
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

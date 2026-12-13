@@ -1,0 +1,48 @@
+# RCP246 - Masked Army 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5094 The Masked Beast
+5094 The Masked Beast
+5094 The Masked Beast
+4239 Dark Titan of Terror
+4239 Dark Titan of Terror
+4239 Dark Titan of Terror
+5093 Grand Tiki Elder
+5093 Grand Tiki Elder
+5093 Grand Tiki Elder
+4752 Three-Headed Geedo
+4752 Three-Headed Geedo
+4752 Three-Headed Geedo
+5095 Melchid the Four-Face Beast
+5095 Melchid the Four-Face Beast
+5095 Melchid the Four-Face Beast
+4226 Masked Sorcerer
+4226 Masked Sorcerer
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4108 Mask of Darkness
+4108 Mask of Darkness
+5103 Curse of the Masked Beast
+5103 Curse of the Masked Beast
+5108 Mask of Brutality
+5108 Mask of Brutality
+5108 Mask of Brutality
+4898 Snatch Steal
+5107 Mask of the Accursed
+5107 Mask of the Accursed
+4803 Brain Control
+5104 Mask of Dispel
+5104 Mask of Dispel
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+5102 Mask of Weakness
+5102 Mask of Weakness
+5102 Mask of Weakness
+6912 Justi-Break
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

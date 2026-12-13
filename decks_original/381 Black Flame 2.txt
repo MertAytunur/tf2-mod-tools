@@ -1,0 +1,48 @@
+# RCP381 - Black Flame 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6100 Horus the Black Flame Dragon LV8
+6100 Horus the Black Flame Dragon LV8
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+6098 Horus the Black Flame Dragon LV4
+6098 Horus the Black Flame Dragon LV4
+6098 Horus the Black Flame Dragon LV4
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+4054 Sangan
+4597 Morphing Jar
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4803 Brain Control
+6511 Pot of Avarice
+4934 Molten Destruction
+4934 Molten Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4963 Nobleman of Crossout
+6133 Level Up!
+6133 Level Up!
+5675 My Body as a Shield
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4989 Call of the Haunted
+5323 Exiled Force
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

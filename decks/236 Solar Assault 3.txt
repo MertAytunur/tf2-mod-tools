@@ -1,0 +1,49 @@
+# RCP236 - Solar Assault 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Monarch, place 5 at SJCANA07 by Andrew Novoa (https://formatlibrary.com/decks/23919, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+6201 Dekoichi the Battlechanted Locomotive
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4758 Jinzo
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+5526 Spirit Reaper
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4803 Brain Control
+4900 Confiscation
+5162 Creature Swap
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+5905 Smashing Ground
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

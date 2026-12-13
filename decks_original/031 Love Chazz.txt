@@ -1,0 +1,54 @@
+# RCP031 - Love Chazz
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5811 Ojama Yellow
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+5812 Ojama Black
+6470 Ojamagic
+6470 Ojamagic
+4909 Mystical Space Typhoon
+5170 Ground Collapse
+5170 Ground Collapse
+5170 Ground Collapse
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+6212 Back to Square One
+6212 Back to Square One
+4837 Polymerization
+4837 Polymerization
+5217 Lightning Vortex
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+5544 Raigeki Break
+5544 Raigeki Break
+5544 Raigeki Break
+6218 Xing Zhen Hu
+6218 Xing Zhen Hu
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4953 Backup Soldier
+4953 Backup Soldier
+4939 Michizure
+4939 Michizure
+4939 Michizure
+
+[extra]  # 6 cards
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+
+[side]  # 0 cards

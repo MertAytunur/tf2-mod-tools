@@ -1,0 +1,48 @@
+# RCP405 - Enter the Gate 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6087 Andro Sphinx
+6087 Andro Sphinx
+6087 Andro Sphinx
+6089 Theinen the Great Sphinx
+6088 Sphinx Teleia
+6088 Sphinx Teleia
+6640 Exxod, Master of The Guard
+6380 Green Baboon, Defender of the Forest
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5823 Berserk Gorilla
+5823 Berserk Gorilla
+6254 Golem Sentry
+6254 Golem Sentry
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5432 Book of Moon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5838 Wild Nature's Release
+5838 Wild Nature's Release
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+6281 Beast Soul Swap
+5114 Torrential Tribute
+6079 Pyramid of Light
+6079 Pyramid of Light
+6079 Pyramid of Light
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP264 - Queen's Era 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6602 Doom Dozer
+6602 Doom Dozer
+5892 Insect Princess
+5892 Insect Princess
+5891 Prickle Fairy
+5891 Prickle Fairy
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4911 Painful Choice
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+4354 Swords of Revealing Light
+4832 Insect Barrier
+4832 Insect Barrier
+4832 Insect Barrier
+5738 Ojama Trio
+5738 Ojama Trio
+4667 Crush Card Virus
+4887 Mirror Force
+4951 DNA Surgery
+4951 DNA Surgery
+4951 DNA Surgery
+5005 Ring of Destruction
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+5448 Reckless Greed
+5448 Reckless Greed
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

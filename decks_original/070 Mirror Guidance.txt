@@ -1,0 +1,48 @@
+# RCP070 - Mirror Guidance
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4054 Sangan
+4027 Exodia the Forbidden One
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5526 Spirit Reaper
+6042 Night Assailant
+6000 Marshmallon
+6161 Gold Sarcophagus
+5236 Foolish Burial
+5236 Foolish Burial
+5236 Foolish Burial
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+4963 Nobleman of Crossout
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4910 Giant Trunade
+4821 Card Destruction
+4667 Crush Card Virus
+4887 Mirror Force
+4989 Call of the Haunted
+5005 Ring of Destruction
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4953 Backup Soldier
+4953 Backup Soldier
+4948 Forced Requisition
+4948 Forced Requisition
+4862 Magic Jammer
+4862 Magic Jammer
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5881 Manticore of Darkness
+5881 Manticore of Darkness
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

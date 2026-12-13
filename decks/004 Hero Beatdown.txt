@@ -1,0 +1,49 @@
+# RCP004 - Hero Beatdown
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Ocean Control, place 9 at SJCMIN07 by Kevin Ward (https://formatlibrary.com/decks/23996, Format Library)
+
+[main]  # 40 cards
+5932 D.D. Assailant
+5719 D.D. Warrior Lady
+5426 Don Zaloog
+6733 Elemental Hero Ocean
+6733 Elemental Hero Ocean
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+5323 Exiled Force
+5323 Exiled Force
+4054 Sangan
+4900 Confiscation
+5162 Creature Swap
+5162 Creature Swap
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+4966 Premature Burial
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+7004 Skyscraper 2 - Hero City
+7004 Skyscraper 2 - Hero City
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5537 Terraforming
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

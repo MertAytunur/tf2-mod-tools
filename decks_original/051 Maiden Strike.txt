@@ -1,0 +1,48 @@
+# RCP051 - Maiden Strike
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5719 D.D. Warrior Lady
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6000 Marshmallon
+5177 Maiden in Love
+5177 Maiden in Love
+5177 Maiden in Love
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+5650 Apprentice Magician
+5650 Apprentice Magician
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+5180 Happy Marriage
+4966 Premature Burial
+4354 Swords of Revealing Light
+6226 Astral Barrier
+6226 Astral Barrier
+5125 Solemn Wishes
+5125 Solemn Wishes
+6142 Spirit Barrier
+6142 Spirit Barrier
+6142 Spirit Barrier
+4887 Mirror Force
+5179 Defense Maiden
+5179 Defense Maiden
+5179 Defense Maiden
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+6168 Magician's Circle
+6168 Magician's Circle
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

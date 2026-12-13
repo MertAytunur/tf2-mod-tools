@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tag Force 5 Deck Editor</title>
+<style>
+  :root { --bg:#14161b; --panel:#1c1f27; --panel2:#232733; --line:#2e3340; --text:#e6e8ee; --dim:#8b92a5; --accent:#e0a83a;
+          --mon:#c9a15a; --eff:#d0783c; --spell:#2fa08c; --trap:#b0508f; --fus:#8a63c7; --syn:#cfd3dc; --xyz:#3a3a44; --rit:#5b83d6; --bad:#e25c5c; --ok:#5cc98a; }
+  * { box-sizing:border-box; }
+  html,body { height:100%; margin:0; background:var(--bg); color:var(--text); font:13px/1.35 "Segoe UI",system-ui,sans-serif; }
+  #app { display:grid; grid-template-columns:270px minmax(420px,1fr) 430px; height:100vh; }
+  .pane { display:flex; flex-direction:column; min-height:0; border-right:1px solid var(--line); background:var(--panel); }
+  .pane:last-child { border-right:0; }
+  .head { padding:10px; border-bottom:1px solid var(--line); display:flex; flex-direction:column; gap:8px; }
+  h1 { font-size:14px; margin:0; letter-spacing:.3px; }
+  input[type=text], select, textarea { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:6px 8px; font:inherit; width:100%; }
+  input:focus, select:focus, textarea:focus { outline:1px solid var(--accent); }
+  button { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:6px 10px; font:inherit; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.primary { background:var(--accent); color:#1a1300; border-color:var(--accent); font-weight:600; }
+  button:disabled { opacity:.4; cursor:default; border-color:var(--line); }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { padding:3px 9px; border-radius:20px; border:1px solid var(--line); cursor:pointer; color:var(--dim); user-select:none; }
+  .chip.on { color:#1a1300; background:var(--accent); border-color:var(--accent); }
+  .scroll { overflow-y:auto; flex:1; min-height:0; }
+  .deckrow { padding:6px 10px; border-bottom:1px solid var(--line); cursor:pointer; display:flex; gap:8px; align-items:center; }
+  .deckrow:hover { background:var(--panel2); }
+  .deckrow.sel { background:#2c3142; box-shadow:inset 3px 0 var(--accent); }
+  .deckrow .n { color:var(--dim); width:28px; font-variant-numeric:tabular-nums; }
+  .deckrow .nm { flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dot { width:8px; height:8px; border-radius:50%; flex:none; }
+  .dot.mod { background:var(--accent); } .dot.bad { background:var(--bad); }
+  #center { background:var(--bg); }
+  #center .head { background:var(--panel); }
+  .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .title { font-size:17px; font-weight:600; flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .unsaved { color:var(--accent); font-weight:600; }
+  #problems { color:var(--bad); font-size:12px; } #problems.ok { color:var(--ok); }
+  #problems div { padding:1px 0; }
+  .sec { margin:12px; background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .sec h2 { margin:0; padding:8px 12px; font-size:13px; background:var(--panel2); display:flex; gap:10px; align-items:center; }
+  .sec h2 .cnt { color:var(--accent); } .sec h2 .br { color:var(--dim); font-weight:400; flex:1; }
+  .sec h2 button { padding:2px 8px; font-size:12px; }
+  .row { display:grid; grid-template-columns:30px 6px 1fr 96px 46px 92px; gap:8px; align-items:center; padding:4px 12px; border-top:1px solid var(--line); }
+  .row:hover { background:var(--panel2); }
+  .row .q { color:var(--accent); font-weight:700; }
+  .bar { width:6px; height:20px; border-radius:2px; }
+  .k-mon{background:var(--mon)} .k-eff{background:var(--eff)} .k-spell{background:var(--spell)} .k-trap{background:var(--trap)} .k-fus{background:var(--fus)} .k-syn{background:var(--syn)} .k-xyz{background:var(--xyz)} .k-rit{background:var(--rit)}
+  .nm2 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .sub { color:var(--dim); font-size:11.5px; }
+  .stat { color:var(--dim); font-size:12px; text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .lim { font-size:11px; font-weight:700; border-radius:4px; padding:1px 5px; text-align:center; justify-self:start; }
+  .lim0 { background:var(--bad); color:#fff; } .lim1 { background:#d98b2b; color:#1a1300; } .lim2 { background:#c9c04a; color:#1a1300; }
+  .over { color:var(--bad) !important; }
+  .acts { display:flex; gap:4px; justify-content:flex-end; }
+  .acts button { padding:1px 0; width:26px; font-weight:700; }
+  .empty { padding:14px; color:var(--dim); text-align:center; }
+  .filters { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; }
+  .crow { display:grid; grid-template-columns:6px 1fr 92px 40px 58px; gap:8px; align-items:center; padding:4px 10px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .crow:hover { background:var(--panel2); }
+  .crow .acts button { width:26px; }
+  .have { color:var(--accent); font-weight:700; }
+  #count { color:var(--dim); font-size:12px; }
+  #modal { position:fixed; inset:0; background:#000a; display:none; align-items:center; justify-content:center; z-index:5; }
+  #modal .box { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; width:min(720px,92vw); max-height:88vh; display:flex; flex-direction:column; gap:10px; }
+  #modal textarea { height:320px; font-family:Consolas,monospace; font-size:12px; resize:vertical; }
+  #modal pre { background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:10px; margin:0; overflow:auto; max-height:50vh; white-space:pre-wrap; }
+  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:var(--panel2); border:1px solid var(--accent); padding:8px 16px; border-radius:8px; display:none; z-index:9; }
+  .art { width:38px; height:38px; border-radius:4px; object-fit:cover; background:#000; display:block; border:1px solid var(--line); }
+  .row { grid-template-columns:30px 38px 1fr 96px 46px 92px !important; }
+  .crow { grid-template-columns:38px 1fr 92px 40px 58px !important; }
+  .art.k-mon{border-color:var(--mon)} .art.k-eff{border-color:var(--eff)} .art.k-spell{border-color:var(--spell)} .art.k-trap{border-color:var(--trap)} .art.k-fus{border-color:var(--fus)} .art.k-syn{border-color:var(--syn)} .art.k-xyz{border-color:var(--xyz)} .art.k-rit{border-color:var(--rit)}
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, 76px); gap:8px; padding:12px; }
+  .tile { position:relative; width:76px; border-radius:6px; overflow:hidden; border:2px solid var(--line); background:#000; }
+  .tile img { width:72px; height:72px; display:block; }
+  .tile .tq { position:absolute; top:2px; left:2px; background:#000c; color:var(--accent); font-weight:700; border-radius:4px; padding:0 5px; }
+  .tile .tl { position:absolute; top:2px; right:2px; }
+  .tile .tb { position:absolute; bottom:0; left:0; right:0; display:none; }
+  .tile:hover .tb { display:flex; } .tile .tb button { flex:1; padding:1px 0; border-radius:0; font-weight:700; background:#000d; }
+  .tile.over { border-color:var(--bad); }
+  .tile.k-mon{border-color:var(--mon)} .tile.k-eff{border-color:var(--eff)} .tile.k-spell{border-color:var(--spell)} .tile.k-trap{border-color:var(--trap)} .tile.k-fus{border-color:var(--fus)} .tile.k-syn{border-color:var(--syn)} .tile.k-xyz{border-color:var(--xyz)} .tile.k-rit{border-color:var(--rit)}
+  #preview { position:fixed; z-index:4; width:300px; display:none; pointer-events:none; border-radius:10px; padding:10px; border:3px solid var(--line); box-shadow:0 10px 30px #000b; color:#15120c; }
+  #preview.p-mon{background:#c9a15a} #preview.p-eff{background:#c8793f} #preview.p-spell{background:#2fa08c} #preview.p-trap{background:#b0508f} #preview.p-fus{background:#8a63c7} #preview.p-syn{background:#d9dce3} #preview.p-rit{background:#5b83d6}
+  #preview .pn { font-weight:700; font-size:14px; line-height:1.2; margin-bottom:6px; }
+  #preview .ptxt { margin-top:7px; padding:6px 8px; background:#fffd; color:#15120c; border-radius:5px; font-size:12px; line-height:1.35; white-space:pre-wrap; max-height:42vh; overflow:hidden; }
+  #preview .ptop { display:flex; gap:8px; } #preview .pmeta { flex:1; min-width:0; }
+  #preview img { width:128px; height:128px; display:block; border:2px solid #0008; background:#000; image-rendering:auto; }
+  #preview .pt { margin-top:6px; font-size:12px; font-weight:600; } #preview .ps { display:flex; justify-content:space-between; font-weight:700; margin-top:2px; }
+  #preview .pl { margin-top:5px; font-size:12px; font-weight:700; background:#0009; color:#fff; border-radius:4px; padding:2px 6px; display:inline-block; }
+  kbd { background:var(--bg); border:1px solid var(--line); border-radius:3px; padding:0 4px; font-size:11px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="pane">
+    <div class="head">
+      <h1>TAG FORCE 6 · DECKS</h1>
+      <input type="text" id="deckSearch" placeholder="Search characters / deck number…">
+      <div class="chips" id="deckChips">
+        <span class="chip on" data-f="all">All</span><span class="chip" data-f="named">Named</span>
+        <span class="chip" data-f="mod">Edited</span><span class="chip" data-f="bad">Illegal</span>
+      </div>
+    </div>
+    <div class="scroll" id="deckList"></div>
+  </div>
+
+  <div class="pane" id="center">
+    <div class="head">
+      <div class="toolbar">
+        <div class="title" id="title">Select a deck</div>
+        <span class="unsaved" id="unsaved"></span>
+        <button id="btnSave" class="primary" disabled title="Ctrl+S">Save</button>
+        <button id="btnUndo" disabled title="Discard unsaved edits">Discard</button>
+        <button id="btnOrig" disabled title="Load the game's original version of this deck">Original</button>
+        <button id="btnImport" disabled>Import list</button>
+        <button id="btnExport" disabled>Copy list</button>
+        <button id="btnView" title="Switch between list and picture view">Gallery view</button>
+        <button id="btnBuild" title="Pack all saved decks into TF2_mod_stable.iso">Build ISO</button>
+      </div>
+      <div id="problems"></div>
+    </div>
+    <div class="scroll" id="deckView"><div class="empty">Pick a deck on the left. Click cards on the right to add them.</div></div>
+  </div>
+
+  <div class="pane">
+    <div class="head">
+      <h1>CARD POOL <span id="count"></span></h1>
+      <input type="text" id="cardSearch" placeholder="Search card name…  (Enter adds the top result)">
+      <label class="sub"><input type="checkbox" id="fText"> also search effect text</label>
+      <div class="filters">
+        <select id="fKind"></select><select id="fAttr"></select><select id="fRace"></select>
+        <select id="fLevel"></select><select id="fLim"></select><select id="fSort"></select>
+      </div>
+      <div class="sub">Click = add to main/extra · <kbd>S</kbd> button = add to side · Limit badges follow the in-game list</div>
+    </div>
+    <div class="scroll" id="cardList"></div>
+  </div>
+</div>
+<div id="modal"><div class="box" id="modalBox"></div></div>
+<div id="toast"></div>
+<div id="preview"></div>
+
+<script>
+const KIND = {1:'Normal',3:'Effect',5:'Fusion',7:'Fusion',9:'Ritual',11:'Ritual',13:'Toon',15:'Spirit',17:'Union',19:'Gemini',23:'Effect',27:'Spell',29:'Trap',31:'Tuner',33:'Tuner',35:'Synchro',37:'Synchro',39:'Synchro Tuner',41:'Dark Tuner',43:'Dark Synchro',45:'Xyz',47:'Xyz'};
+const ATTR = {1:'LIGHT',2:'DARK',3:'WATER',4:'FIRE',5:'EARTH',6:'WIND',7:'DIVINE'};
+const RACE = {1:'Dragon',2:'Zombie',3:'Fiend',4:'Pyro',5:'Sea Serpent',6:'Rock',7:'Machine',8:'Fish',9:'Dinosaur',10:'Insect',11:'Beast',12:'Beast-Warrior',13:'Plant',14:'Aqua',15:'Warrior',16:'Winged Beast',17:'Fairy',18:'Spellcaster',19:'Thunder',20:'Reptile',21:'Psychic',22:'Divine-Beast'};
+const SPELL = {0:'Normal',5:'Quick-Play',2:'Field',3:'Equip',4:'Continuous',6:'Ritual'}, TRAP = {0:'Normal',1:'Counter',4:'Continuous'};
+const EXTRA = new Set([5,7,35,37,39,43,45,47]);
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+let gallery = localStorage.getItem('tf6gallery') === '1' || location.hash.includes('gallery');
+let TEXTS = {};
+let CARDS = [], BY = {}, BYNORM = {}, DECKS = [], cur = null, deck = null, saved = null, original = null, deckFilter = 'all';
+
+const isMon = c => c.kind !== 27 && c.kind !== 29;
+function kcls(c) { return c.kind===27?'k-spell':c.kind===29?'k-trap':(c.kind===5||c.kind===7)?'k-fus':(c.kind===35||c.kind===37||c.kind===39||c.kind===43)?'k-syn':(c.kind===45||c.kind===47)?'k-xyz':(c.kind===9||c.kind===11)?'k-rit':c.kind===1?'k-mon':'k-eff'; }
+function subline(c) {
+  if (c.kind===27) return (SPELL[c.sub]||'') + ' Spell';
+  if (c.kind===29) return (TRAP[c.sub]||'') + ' Trap';
+  return `${ATTR[c.attr]||'?'} · ${RACE[c.race]||'?'} · ${KIND[c.kind]||'?'}`;
+}
+function stat(c) { return isMon(c) ? `★${c.level} ${c.atk}/${c.def}` : ''; }
+function limBadge(c) { return c.lim<3 ? `<span class="lim lim${c.lim}" title="${['Forbidden','Limited to 1','Semi-limited (2)'][c.lim]}">${['BAN','L1','L2'][c.lim]}</span>` : '<span></span>'; }
+function toast(msg, ms=2200) { const t=$('toast'); t.textContent=msg; t.style.display='block'; clearTimeout(toast.t); toast.t=setTimeout(()=>t.style.display='none', ms); }
+async function api(path, body) {
+  const r = await fetch(path, body!==undefined ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : undefined);
+  const j = await r.json(); if (j.error) throw new Error(j.error); return j;
+}
+const dirty = () => deck && JSON.stringify(deck) !== JSON.stringify(saved);
+const total = id => ['main','extra','side'].reduce((n,s) => n + deck[s].filter(x => x===id).length, 0);
+
+/* ---------- deck list ---------- */
+function renderDeckList() {
+  const q = $('deckSearch').value.trim().toLowerCase();
+  const rows = DECKS.filter(d => {
+    if (deckFilter==='named' && d.name==='unnamed') return false;
+    if (deckFilter==='mod' && !d.modified) return false;
+    if (deckFilter==='bad' && !d.problems) return false;
+    return !q || d.name.toLowerCase().includes(q) || String(d.id).padStart(3,'0').includes(q);
+  });
+  $('deckList').innerHTML = rows.map(d => `<div class="deckrow${cur===d.id?' sel':''}" data-id="${d.id}">
+    <span class="n">${String(d.id).padStart(3,'0')}</span><span class="nm">${esc(d.name)}</span>
+    <span class="sub">${d.main}/${d.extra}/${d.side}</span>
+    ${d.modified?'<span class="dot mod" title="Edited"></span>':''}${d.problems?'<span class="dot bad" title="Breaks banlist / deck rules"></span>':''}</div>`).join('') || '<div class="empty">No decks match.</div>';
+}
+$('deckList').onclick = e => { const r = e.target.closest('.deckrow'); if (r) openDeck(+r.dataset.id); };
+$('deckSearch').oninput = renderDeckList;
+$('deckChips').onclick = e => { const c = e.target.closest('.chip'); if (!c) return; deckFilter = c.dataset.f;
+  document.querySelectorAll('#deckChips .chip').forEach(x => x.classList.toggle('on', x===c)); renderDeckList(); };
+
+async function openDeck(id) {
+  if (dirty() && !confirm('Discard unsaved changes to this deck?')) return;
+  const j = await api('/api/deck/' + id);
+  history.replaceState(null, '', '#deck=' + id);
+  cur = id; deck = j.deck; saved = JSON.parse(JSON.stringify(j.deck)); original = j.original;
+  renderDeckList(); renderDeck(); renderCards();
+}
+
+/* ---------- current deck ---------- */
+function problems() {
+  const out = [];
+  if (deck.main.length < 40 || deck.main.length > 80) out.push(`Main deck has ${deck.main.length} cards (needs 40–80)`);
+  if (deck.side.length > 15) out.push(`Side deck has ${deck.side.length} cards (max 15)`);
+  const cnt = {}; for (const s of ['main','extra','side']) for (const id of deck[s]) cnt[id] = (cnt[id]||0) + 1;
+  let forb = 0; for (const id in cnt) if (BY[id].lim === 0) forb += cnt[id];
+  if (forb > 1) out.push(`${forb} forbidden cards (only 1 allowed)`);   // one forbidden card is legal (owner, 2026-12-12)
+  for (const id in cnt) { const c = BY[id]; if (c.lim > 0 && cnt[id] > c.lim) out.push(`${c.name}: ${cnt[id]} copies (limit ${c.lim})`); }
+  for (const id of new Set(deck.main)) if (EXTRA.has(BY[id].kind)) out.push(`${BY[id].name} is an extra-deck monster in the main deck`);
+  for (const id of new Set(deck.extra)) if (!EXTRA.has(BY[id].kind)) out.push(`${BY[id].name} is not an extra-deck monster but is in the extra deck`);
+  return out;
+}
+function group(ids) { const m = new Map(); for (const id of ids) m.set(id, (m.get(id)||0) + 1); return [...m]; }
+function breakdown(ids) {
+  let m=0,s=0,t=0; for (const id of ids) { const k = BY[id].kind; if (k===27) s++; else if (k===29) t++; else m++; }
+  return `${m} monsters · ${s} spells · ${t} traps`;
+}
+function renderDeck() {
+  const d = DECKS.find(x => x.id===cur);
+  $('title').textContent = `${String(cur).padStart(3,'0')} · ${d.name}`;
+  const p = problems();
+  $('problems').className = p.length ? '' : 'ok';
+  $('problems').innerHTML = p.length ? p.map(x => `<div>⚠ ${esc(x)}</div>`).join('') : '✓ Legal under the in-game Forbidden/Limited list';
+  $('unsaved').textContent = dirty() ? '● unsaved' : '';
+  for (const b of ['btnOrig','btnImport','btnExport']) $(b).disabled = false;
+  $('btnSave').disabled = $('btnUndo').disabled = !dirty();
+  $('deckView').innerHTML = [['main','Main Deck'],['extra','Extra Deck (Fusion / Synchro / Xyz)'],['side','Side Deck']].map(([s,label]) => {
+    const g = group(deck[s]);
+    return `<div class="sec"><h2>${label} <span class="cnt">${deck[s].length}</span><span class="br">${s==='extra'?'':breakdown(deck[s])}</span>
+      <button data-sort="${s}" title="Sort: monsters by level, then spells, then traps">Sort</button><button data-clear="${s}">Clear</button></h2>` +
+      (gallery ? (g.length ? '<div class="grid">' + g.map(([id,n]) => { const c = BY[id]; const over = total(id) > c.lim;
+        return `<div class="tile ${kcls(c)}${over?' over':''}" data-pv="${id}"><img loading="lazy" src="/art/${id}.png"><span class="tq">×${n}</span><span class="tl">${c.lim<3?limBadge(c):''}</span>
+          <span class="tb"><button data-a="dec" data-s="${s}" data-id="${id}">−</button><button data-a="inc" data-s="${s}" data-id="${id}">+</button>${EXTRA.has(c.kind)?'':`<button data-a="mv" data-s="${s}" data-id="${id}">${s==='side'?'↑':'↓'}</button>`}</span></div>`; }).join('') + '</div>' : '<div class="empty">Empty</div>') :
+      g.map(([id,n]) => { const c = BY[id]; const over = total(id) > c.lim;
+        return `<div class="row"><span class="q${over?' over':''}">×${n}</span><img class="art ${kcls(c)}" loading="lazy" src="/art/${id}.png" data-pv="${id}">
+          <div class="nm2"><div class="nm2${over?' over':''}">${esc(c.name)}</div><div class="sub">${subline(c)}</div></div>
+          <span class="stat">${stat(c)}</span>${limBadge(c)}
+          <span class="acts"><button data-a="dec" data-s="${s}" data-id="${id}" title="Remove one">−</button><button data-a="inc" data-s="${s}" data-id="${id}" title="Add one">+</button>${
+            EXTRA.has(c.kind) ? '' : `<button data-a="mv" data-s="${s}" data-id="${id}" title="Move one to ${s==='side'?'main':'side'}">${s==='side'?'↑':'↓'}</button>`}</span></div>`; }).join('') || '<div class="empty">Empty</div>') + '</div>';
+  }).join('');
+  hidePreview();
+}
+function add(id, sec) {
+  if (!deck) return toast('Open a deck first');
+  const c = BY[id];
+  if (!sec) sec = EXTRA.has(c.kind) ? 'extra' : 'main';
+  if (total(id) >= 3) return toast(`Already 3 copies of ${c.name}`);
+  deck[sec].push(id);
+  if (c.lim === 0) { let f = 0; for (const s of ['main','extra','side']) for (const x of deck[s]) if (BY[x].lim === 0) f++;
+    if (f > 1) toast(`${f} forbidden cards: only 1 is allowed`); }
+  else if (total(id) > c.lim) toast(`${c.name} is limited to ${c.lim} in-game`);
+  renderDeck(); renderCards(true);
+}
+function removeOne(id, sec) { const i = deck[sec].lastIndexOf(id); if (i >= 0) deck[sec].splice(i, 1); }
+const sortKey = id => { const c = BY[id]; return [c.kind===27?1:c.kind===29?2:0, -c.level, -c.atk, c.name]; };
+$('deckView').onclick = e => {
+  const b = e.target.closest('button'); if (!b || !deck) return;
+  if (b.dataset.sort) { deck[b.dataset.sort].sort((x,y) => { const a=sortKey(x), c=sortKey(y); for (let i=0;i<4;i++) if (a[i]!==c[i]) return a[i]<c[i]?-1:1; return 0; }); }
+  else if (b.dataset.clear) { if (!confirm('Remove every card from this section?')) return; deck[b.dataset.clear] = []; }
+  else { const id = +b.dataset.id, s = b.dataset.s;
+    if (b.dataset.a==='dec') removeOne(id, s);
+    else if (b.dataset.a==='inc') return add(id, s);
+    else { removeOne(id, s); deck[s==='side'?'main':'side'].push(id); } }
+  renderDeck(); renderCards(true);
+};
+
+/* ---------- card pool ---------- */
+function fill(id, label, opts) { $(id).innerHTML = `<option value="">${label}</option>` + opts.map(([v,t]) => `<option value="${v}">${t}</option>`).join(''); $(id).onchange = () => renderCards(); }
+function setupFilters() {
+  fill('fKind','All types',[['mon','Monsters (main deck)'],['normal','· Normal'],['effect','· Effect'],['tuner','· Tuner'],['ritual','· Ritual'],['gemini','· Gemini'],['spirit','· Spirit'],['union','· Union'],['toon','· Toon'],
+    ['spell','Spells'],['s0','· Normal Spell'],['s5','· Quick-Play'],['s4','· Continuous Spell'],['s3','· Equip'],['s2','· Field'],['s6','· Ritual Spell'],
+    ['trap','Traps'],['t0','· Normal Trap'],['t4','· Continuous Trap'],['t1','· Counter Trap'],['extra','Extra deck'],['fusion','· Fusion'],['synchro','· Synchro'],['xyz','· Xyz']]);
+  fill('fAttr','Attribute',Object.entries(ATTR)); fill('fRace','Monster type',Object.entries(RACE).sort((a,b)=>a[1].localeCompare(b[1])));
+  fill('fLevel','Level',[...Array(12)].map((_,i)=>[i+1,'Level '+(i+1)]));
+  fill('fLim','Any limit',[['0','Forbidden'],['1','Limited'],['2','Semi-limited'],['3','Unlimited'],['legal','Legal (not forbidden)'],['in','In this deck']]);
+  $('fSort').innerHTML = '<option value="name">Sort: name</option><option value="atk">Sort: ATK</option><option value="def">Sort: DEF</option><option value="level">Sort: level</option>'; $('fSort').onchange = () => renderCards();
+}
+const kindTest = {mon:c=>isMon(c)&&!EXTRA.has(c.kind), normal:c=>c.kind===1, effect:c=>c.kind===3||c.kind===23, tuner:c=>c.kind===31||c.kind===33||c.kind===39||c.kind===41, ritual:c=>c.kind===9||c.kind===11, gemini:c=>c.kind===19,
+  spirit:c=>c.kind===15, union:c=>c.kind===17, toon:c=>c.kind===13, spell:c=>c.kind===27, trap:c=>c.kind===29, extra:c=>EXTRA.has(c.kind), fusion:c=>c.kind===5||c.kind===7, synchro:c=>c.kind===35||c.kind===37||c.kind===39||c.kind===43, xyz:c=>c.kind===45||c.kind===47};
+let shown = [];
+function renderCards(keepScroll) {
+  const qt = $('fText').checked ? $('cardSearch').value.trim().toLowerCase() : '';
+  const q = norm($('cardSearch').value), k = $('fKind').value, a = +$('fAttr').value, r = +$('fRace').value, l = +$('fLevel').value, lim = $('fLim').value, sort = $('fSort').value;
+  const inDeck = deck ? new Set([...deck.main, ...deck.extra, ...deck.side]) : new Set();
+  let res = CARDS.filter(c => {
+    if (q && !c.n.includes(q) && !(qt && c.t.includes(qt))) return false;
+    if (k) { if (kindTest[k]) { if (!kindTest[k](c)) return false; } else if (k[0]==='s') { if (c.kind!==27 || c.sub!==+k[1]) return false; } else if (c.kind!==29 || c.sub!==+k[1]) return false; }
+    if (a && (c.attr!==a || !isMon(c))) return false;
+    if (r && (c.race!==r || !isMon(c))) return false;
+    if (l && (c.level!==l || !isMon(c))) return false;
+    if (lim==='legal') { if (c.lim===0) return false; } else if (lim==='in') { if (!inDeck.has(c.id)) return false; } else if (lim!=='' && c.lim!==+lim) return false;
+    return true;
+  });
+  if (sort==='name') res.sort((x,y) => (q ? (y.n.startsWith(q) - x.n.startsWith(q)) : 0) || x.name.localeCompare(y.name));
+  else res.sort((x,y) => y[sort] - x[sort] || x.name.localeCompare(y.name));
+  shown = res;
+  $('count').textContent = `· ${res.length} of ${CARDS.length}` + (res.length > 300 ? ' (showing 300)' : '');
+  const el = $('cardList'), top = el.scrollTop;
+  el.innerHTML = res.slice(0, 300).map(c => { const n = deck ? total(c.id) : 0;
+    return `<div class="crow" data-id="${c.id}" data-pv="${c.id}"><img class="art ${kcls(c)}" loading="lazy" src="/art/${c.id}.png">
+      <div class="nm2"><div class="nm2">${esc(c.name)}${n?` <span class="have">×${n}</span>`:''}</div><div class="sub">${subline(c)}</div></div>
+      <span class="stat">${stat(c)}</span>${limBadge(c)}
+      <span class="acts"><button data-sec="" title="Add to ${EXTRA.has(c.kind)?'extra':'main'} deck">+</button>${EXTRA.has(c.kind)?'':'<button data-sec="side" title="Add to side deck">S</button>'}</span></div>`; }).join('') || '<div class="empty">No cards match.</div>';
+  if (keepScroll) el.scrollTop = top;
+}
+$('cardList').onclick = e => { const r = e.target.closest('.crow'); if (!r) return; const b = e.target.closest('button'); add(+r.dataset.id, b && b.dataset.sec || undefined); };
+$('cardSearch').oninput = () => renderCards();
+$('fText').onchange = () => renderCards();
+$('cardSearch').onkeydown = e => { if (e.key==='Enter' && shown.length) add(shown[0].id, e.shiftKey ? 'side' : undefined); };
+
+/* ---------- card preview ---------- */
+function hidePreview() { $('preview').style.display = 'none'; }
+function showPreview(id, x, y) {
+  const c = BY[id], p = $('preview'); if (!c) return;
+  p.className = kcls(c).replace('k-', 'p-');
+  const n = deck ? total(c.id) : 0;
+  const txt = TEXTS[c.id] || '';
+  p.innerHTML = `<div class="pn">${esc(c.name)}</div><div class="ptop"><img src="/art/${c.id}.png"><div class="pmeta"><div class="pt">${subline(c).replace(/ · /g, '<br>')}</div>` +
+    (isMon(c) ? `<div class="ps"><span>${'★'.repeat(c.level)}</span></div><div class="ps"><span>ATK ${c.atk}</span></div><div class="ps"><span>DEF ${c.def}</span></div>` : '') +
+    `<span class="pl">${['FORBIDDEN','LIMITED · max 1','SEMI-LIMITED · max 2','Unlimited'][c.lim]}${n ? '<br>in deck ×' + n : ''}</span></div></div>` +
+    (txt ? `<div class="ptxt">${esc(txt)}</div>` : '');
+  p.style.display = 'block';
+  const w = 306, h = p.offsetHeight;
+  p.style.left = (x + 20 + w > innerWidth ? x - w - 20 : x + 20) + 'px';
+  p.style.top = Math.max(8, Math.min(y - h / 2, innerHeight - h - 8)) + 'px';
+}
+document.addEventListener('mousemove', e => { const t = e.target.closest && e.target.closest('[data-pv]'); if (t && !e.target.closest('button')) showPreview(+t.dataset.pv, e.clientX, e.clientY); else hidePreview(); });
+document.addEventListener('scroll', hidePreview, true);
+function setView() { $('btnView').textContent = gallery ? 'List view' : 'Gallery view'; }
+$('btnView').onclick = () => { gallery = !gallery; localStorage.setItem('tf6gallery', gallery ? '1' : '0'); setView(); if (deck) renderDeck(); };
+setView();
+
+/* ---------- actions ---------- */
+async function save() {
+  if (!dirty()) return;
+  try { const j = await api('/api/deck/' + cur, deck); saved = JSON.parse(JSON.stringify(deck));
+    const d = DECKS.find(x => x.id===cur); Object.assign(d, {main:deck.main.length, extra:deck.extra.length, side:deck.side.length, modified:j.modified, problems:j.problems.length});
+    renderDeckList(); renderDeck(); toast('Saved · logged in CHANGELOG.md'); } catch (e) { alert('Save failed: ' + e.message); }
+}
+$('btnSave').onclick = save;
+$('btnUndo').onclick = () => { deck = JSON.parse(JSON.stringify(saved)); renderDeck(); renderCards(true); };
+$('btnOrig').onclick = () => { if (!confirm("Load the game's original version of this deck? (You still need to Save.)")) return; deck = JSON.parse(JSON.stringify(original)); renderDeck(); renderCards(true); };
+document.addEventListener('keydown', e => { if ((e.ctrlKey||e.metaKey) && e.key==='s') { e.preventDefault(); save(); } if (e.key==='Escape') closeModal(); });
+window.onbeforeunload = e => { if (dirty()) { e.preventDefault(); return ''; } };
+
+function modal(html) { $('modalBox').innerHTML = html; $('modal').style.display = 'flex'; }
+function closeModal() { $('modal').style.display = 'none'; }
+$('modal').onclick = e => { if (e.target===$('modal')) closeModal(); };
+
+function listText() {
+  return [['main','Main'],['extra','Extra'],['side','Side']].map(([s,l]) => `# ${l} (${deck[s].length})\n` + group(deck[s]).map(([id,n]) => `${n} ${BY[id].name}`).join('\n')).join('\n\n');
+}
+$('btnExport').onclick = async () => { try { await navigator.clipboard.writeText(listText()); toast('Deck list copied to clipboard'); } catch { modal(`<h1>Deck list</h1><textarea readonly>${esc(listText())}</textarea><div class="toolbar"><span style="flex:1"></span><button onclick="closeModal()">Close</button></div>`); } };
+$('btnImport').onclick = () => modal(`<h1>Import a deck list</h1>
+  <div class="sub">Paste a list, one card per line: <kbd>3 Solemn Judgment</kbd>, <kbd>3x Solemn Judgment</kbd> or <kbd>Solemn Judgment x3</kbd>. Lines starting with Main / Extra / Side switch section. Fusions, Synchros and Xyz go to the extra deck automatically.</div>
+  <textarea id="impText" placeholder="Main\n3 Dark Armed Dragon\n2 Destiny Hero - Malicious\n…"></textarea><div id="impMsg" class="sub"></div>
+  <div class="toolbar"><label><input type="checkbox" id="impReplace" checked> Replace the current deck</label><span style="flex:1"></span><button onclick="closeModal()">Cancel</button><button class="primary" onclick="doImport()">Import</button></div>`);
+function doImport() {
+  const out = {main:[], extra:[], side:[]}, unknown = []; let sec = 'main';
+  for (let line of $('impText').value.split('\n')) {
+    line = line.trim(); if (!line) continue;
+    const h = line.replace(/^[#=\[\s]+/, '').toLowerCase();
+    if (/^(main|monsters?|spells?|traps?)\b/.test(h) && !BYNORM[norm(line)]) { sec = 'main'; continue; }
+    if (/^(extra|fusion|synchro|xyz)\b/.test(h) && !BYNORM[norm(line)]) { sec = 'extra'; continue; }
+    if (/^side\b/.test(h)) { sec = 'side'; continue; }
+    if (line[0]==='#') continue;
+    let n = 1, name = line, m;
+    if ((m = line.match(/^(\d)\s*x?\s+(.+)$/i))) { n = +m[1]; name = m[2]; }
+    else if ((m = line.match(/^(.+?)\s*[x×]\s*(\d)$/i))) { n = +m[2]; name = m[1]; }
+    const c = BYNORM[norm(name)] || BYNORM[norm(name).replace('disc','disk')];
+    if (!c) { unknown.push(name); continue; }
+    const s = sec==='side' ? 'side' : EXTRA.has(c.kind) ? 'extra' : 'main';
+    for (let i = 0; i < Math.min(n, 3); i++) out[s].push(c.id);
+  }
+  if (unknown.length && !confirm(`Not in the game (skipped):\n\n${unknown.join('\n')}\n\nImport the rest?`)) return;
+  if ($('impReplace').checked) deck = out; else for (const s in out) deck[s].push(...out[s]);
+  closeModal(); renderDeck(); renderCards(true); toast(`Imported ${out.main.length + out.extra.length + out.side.length} cards` + (unknown.length ? `, ${unknown.length} skipped` : ''));
+}
+$('btnBuild').onclick = async () => {
+  if (dirty() && !confirm('You have unsaved changes that will NOT be included. Build anyway?')) return;
+  modal('<h1>Building TF2_mod_stable.iso…</h1><div class="sub">Packing saved decks into the game.</div>');
+  try { const j = await api('/api/build', {});
+    modal(`<h1>${j.ok ? '✓ Build finished' : '✗ Build failed'}</h1><pre>${esc(j.output)}</pre>
+      <div class="sub">${j.ok ? 'Load D:\\PSP\\TF2_mod\\TF2_mod_stable.iso in PPSSPP. Close the game in PPSSPP before building, or the file may be locked.' : 'Fix the problem above (decks marked with a red dot) and build again.'}</div>
+      <div class="toolbar"><span style="flex:1"></span><button onclick="closeModal()">Close</button></div>`);
+  } catch (e) { modal(`<h1>✗ Build failed</h1><pre>${esc(e.message)}</pre><div class="toolbar"><span style="flex:1"></span><button onclick="closeModal()">Close</button></div>`); }
+};
+
+(async function init() {
+  const j = await api('/api/init');
+  CARDS = j.cards.map(a => ({id:a[0], name:a[1], kind:a[2], attr:a[3], race:a[4], level:a[5], atk:a[6], def:a[7], sub:a[8], lim:a[9], n:norm(a[1])}));
+  for (const c of CARDS) { BY[c.id] = c; BYNORM[c.n] = c; }
+  TEXTS = j.texts || {};
+  for (const c of CARDS) c.t = (TEXTS[c.id] || '').toLowerCase();
+  DECKS = j.decks; setupFilters(); renderDeckList(); renderCards();
+  const m = location.hash.match(/deck=(\d+)/), pv = location.hash.match(/pv=(\d+)/);
+  if (m) await openDeck(+m[1]);
+  if (pv) setTimeout(() => showPreview(+pv[1], 700, 380), 1500);
+})();
+</script>
+</body>
+</html>

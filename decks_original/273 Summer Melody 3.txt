@@ -1,0 +1,54 @@
+# RCP273 - Summer Melody 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+5950 Metal Armored Bug
+4723 Javelin Beetle
+4723 Javelin Beetle
+4723 Javelin Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+4058 Hercules Beetle
+7199 Grasschopper
+7199 Grasschopper
+7199 Grasschopper
+5136 Girochin Kuwagata
+5136 Girochin Kuwagata
+5136 Girochin Kuwagata
+5873 Neo Bug
+5873 Neo Bug
+5873 Neo Bug
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+4932 Gaia Power
+4932 Gaia Power
+4932 Gaia Power
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+5131 Insect Imitation
+5131 Insect Imitation
+5131 Insect Imitation
+4837 Polymerization
+4837 Polymerization
+7136 Secrets of the Gallant
+7136 Secrets of the Gallant
+7136 Secrets of the Gallant
+6912 Justi-Break
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+7013 Birthright
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 3 cards
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+4539 Kwagar Hercules
+
+[side]  # 0 cards

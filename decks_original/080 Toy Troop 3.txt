@@ -1,0 +1,48 @@
+# RCP080 - Toy Troop 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3740 Toy Emperor
+3740 Toy Emperor
+3740 Toy Emperor
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6815 Toy Magician
+6815 Toy Magician
+6815 Toy Magician
+5323 Exiled Force
+5323 Exiled Force
+5323 Exiled Force
+3739 Toy Soldier
+3739 Toy Soldier
+3739 Toy Soldier
+4898 Snatch Steal
+3741 Crowning of the Emperor
+3741 Crowning of the Emperor
+3741 Crowning of the Emperor
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5212 United We Stand
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+4836 Trap Hole
+4836 Trap Hole
+6286 Forced Ceasefire
+6286 Forced Ceasefire
+4956 Ceasefire
+4675 Shadow Spell
+4675 Shadow Spell
+4675 Shadow Spell
+4989 Call of the Haunted
+4861 Solemn Judgment
+4861 Solemn Judgment
+4804 Negate Attack
+4804 Negate Attack
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

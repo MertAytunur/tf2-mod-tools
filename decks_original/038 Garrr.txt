@@ -1,0 +1,48 @@
+# RCP038 - Garrr!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+5887 Dark Driceratops
+5887 Dark Driceratops
+6796 Sabersaurus
+6796 Sabersaurus
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5142 Mad Sword Beast
+5142 Mad Sword Beast
+5142 Mad Sword Beast
+4597 Morphing Jar
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4909 Mystical Space Typhoon
+6819 Big Evolution Pill
+5537 Terraforming
+5537 Terraforming
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+4354 Swords of Revealing Light
+5217 Lightning Vortex
+5217 Lightning Vortex
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4988 Dust Tornado
+4988 Dust Tornado
+3737 Jurassic Impact
+6817 Hunting Instinct
+6817 Hunting Instinct
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

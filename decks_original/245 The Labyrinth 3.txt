@@ -1,0 +1,56 @@
+# RCP245 - The Labyrinth 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4101 Crass Clown
+4101 Crass Clown
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5249 Summoner of Illusions
+5526 Spirit Reaper
+4126 Dream Clown
+4126 Dream Clown
+4126 Dream Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6257 The Dark - Hex-Sealed Fusion
+5307 Ryu-Kishin Clown
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+4795 Copycat
+4795 Copycat
+6070 Labyrinth of Nightmare
+6070 Labyrinth of Nightmare
+6070 Labyrinth of Nightmare
+6067 Curse of Anubis
+6067 Curse of Anubis
+6067 Curse of Anubis
+6078 Return from the Different Dimension
+4960 Imperial Order
+5134 Gravity Bind
+5114 Torrential Tribute
+4667 Crush Card Virus
+5264 Skull Lair
+5264 Skull Lair
+4823 Tragedy
+4823 Tragedy
+4956 Ceasefire
+5405 Fiend Comedian
+5405 Fiend Comedian
+5005 Ring of Destruction
+6147 Mind Crush
+5124 Magic Cylinder
+4939 Michizure
+4939 Michizure
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+6454 Alkana Knight Joker
+4391 Bickuribox
+4391 Bickuribox
+4391 Bickuribox
+
+[side]  # 0 cards

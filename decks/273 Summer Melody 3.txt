@@ -1,0 +1,49 @@
+# RCP273 - Summer Melody 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Zombie, place 2 at SJCDUR07 by Levi Yoder (https://formatlibrary.com/decks/24277, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+4915 Giant Rat
+4915 Giant Rat
+7340 Il Blud
+6770 Neo-Spacian Grand Mole
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5902 Ryu Kokki
+5902 Ryu Kokki
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+5162 Creature Swap
+5162 Creature Swap
+4891 Heavy Storm
+5217 Lightning Vortex
+5217 Lightning Vortex
+5675 My Body as a Shield
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+4989 Call of the Haunted
+4988 Dust Tornado
+4842 Monster Reborn
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

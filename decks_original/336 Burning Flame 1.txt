@@ -1,0 +1,48 @@
+# RCP336 - Burning Flame 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6938 Flame Ogre
+6938 Flame Ogre
+6983 Firestorm Prominence
+6190 Thestalos the Firestorm Monarch
+5876 Blazing Inpachi
+5876 Blazing Inpachi
+6937 Abaki
+6937 Abaki
+5829 Inferno
+5707 Guardian Ceal
+6884 Barrier Statue of the Inferno
+6260 Flame Ruler
+6260 Flame Ruler
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+6880 Blast Asmodian
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5978 Mystik Wok
+6511 Pot of Avarice
+4934 Molten Destruction
+4934 Molten Destruction
+4934 Molten Destruction
+4966 Premature Burial
+5669 Big Bang Shot
+5669 Big Bang Shot
+5725 Shooting Star Bow - Ceal
+6441 Spiritual Fire Art - Kurenai
+5543 Barrel Behind the Door
+5543 Barrel Behind the Door
+5851 Big Burn
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

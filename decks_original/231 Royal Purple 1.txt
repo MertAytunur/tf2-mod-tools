@@ -1,0 +1,50 @@
+# RCP231 - Royal Purple 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+5234 Embodiment of Apophis
+5234 Embodiment of Apophis
+5234 Embodiment of Apophis
+6446 D.D. Trap Hole
+4836 Trap Hole
+4836 Trap Hole
+4836 Trap Hole
+5125 Solemn Wishes
+5125 Solemn Wishes
+5125 Solemn Wishes
+6153 Stronghold the Moving Fortress
+6153 Stronghold the Moving Fortress
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+6858 Cyber Shadow Gardna
+4988 Dust Tornado
+4988 Dust Tornado
+4988 Dust Tornado
+5935 Skull Zoma
+5935 Skull Zoma
+5935 Skull Zoma
+4887 Mirror Force
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5624 Adhesion Trap Hole
+5124 Magic Cylinder
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5113 Fairy Box
+5113 Fairy Box
+5113 Fairy Box
+6453 Trap of Darkness
+4691 Acid Trap Hole
+4691 Acid Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

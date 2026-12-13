@@ -1,0 +1,48 @@
+# RCP010 - Fantastic Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6863 Elemental Hero Knospe
+6863 Elemental Hero Knospe
+6863 Elemental Hero Knospe
+6769 Neo-Spacian Air Hummingbird
+6769 Neo-Spacian Air Hummingbird
+6769 Neo-Spacian Air Hummingbird
+6770 Neo-Spacian Grand Mole
+6772 Neo-Spacian Dark Panther
+6772 Neo-Spacian Dark Panther
+6773 Neo-Spacian Flare Scarab
+6773 Neo-Spacian Flare Scarab
+6773 Neo-Spacian Flare Scarab
+7093 Spell Striker
+7093 Spell Striker
+7093 Spell Striker
+4597 Morphing Jar
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6511 Pot of Avarice
+5217 Lightning Vortex
+5217 Lightning Vortex
+5232 Judgment of Anubis
+7170 Mirror Gate
+5134 Gravity Bind
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

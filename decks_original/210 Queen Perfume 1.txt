@@ -1,0 +1,54 @@
+# RCP210 - Queen Perfume 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6872 Allure Queen LV7
+6872 Allure Queen LV7
+6871 Allure Queen LV5
+6871 Allure Queen LV5
+6871 Allure Queen LV5
+5719 D.D. Warrior Lady
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+6891 Queen's Bodyguard
+6891 Queen's Bodyguard
+6891 Queen's Bodyguard
+5932 D.D. Assailant
+5932 D.D. Assailant
+6870 Allure Queen LV3
+6870 Allure Queen LV3
+6870 Allure Queen LV3
+4108 Mask of Darkness
+4108 Mask of Darkness
+5170 Ground Collapse
+5170 Ground Collapse
+5170 Ground Collapse
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+5539 Metamorphosis
+5539 Metamorphosis
+5327 The A. Forces
+5327 The A. Forces
+5327 The A. Forces
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+4667 Crush Card Virus
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+4989 Call of the Haunted
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 6 cards
+5208 St. Joan
+5208 St. Joan
+5338 Fiend Skull Dragon
+5003 Alligator's Sword Dragon
+5528 Reaper on the Nightmare
+5302 Dark Balter the Terrible
+
+[side]  # 0 cards

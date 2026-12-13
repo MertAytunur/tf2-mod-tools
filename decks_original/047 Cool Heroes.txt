@@ -1,0 +1,50 @@
+# RCP047 - Cool Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6757 Destiny Hero - Dogma
+6757 Destiny Hero - Dogma
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6755 Destiny Hero - Defender
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+5526 Spirit Reaper
+6752 Destiny Hero - Blade Master
+6752 Destiny Hero - Blade Master
+4597 Morphing Jar
+4900 Confiscation
+5236 Foolish Burial
+5236 Foolish Burial
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4821 Card Destruction
+6511 Pot of Avarice
+4910 Giant Trunade
+4963 Nobleman of Crossout
+5677 Mega Ton Magical Cannon
+5677 Mega Ton Magical Cannon
+5677 Mega Ton Magical Cannon
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4667 Crush Card Virus
+4887 Mirror Force
+6952 D - Counter
+6952 D - Counter
+6952 D - Counter
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP314 - Old Turtle 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4716 Crab Turtle
+4524 Boulder Tortoise
+4526 Turtle Bird
+4455 30,000-Year White Turtle
+4599 Giant Turtle Who Feeds on Flames
+4095 Catapult Turtle
+5146 Island Turtle
+4199 Turtle Tiger
+6039 Grave Protector
+5934 Gora Turtle of Illusion
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+6289 Blood Sucker
+6289 Blood Sucker
+4917 UFO Turtle
+4509 Turtle Raccoon
+4183 Monsturtle
+5411 Gora Turtle
+5957 The Kick Man
+5957 The Kick Man
+5885 Don Turtle
+5885 Don Turtle
+4698 Turtle Oath
+5315 Double Snare
+4315 Steel Shell
+6130 Hammer Shot
+6130 Hammer Shot
+5669 Big Bang Shot
+5669 Big Bang Shot
+5669 Big Bang Shot
+6446 D.D. Trap Hole
+4836 Trap Hole
+6712 Forced Back
+5210 Jar of Greed
+5446 Trap Dustshoot
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5624 Adhesion Trap Hole
+4691 Acid Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

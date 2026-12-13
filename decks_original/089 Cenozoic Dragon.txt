@@ -1,0 +1,72 @@
+# RCP089 - Cenozoic Dragon
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6613 Demise, King of Armageddon
+6324 Megarock Dragon
+6324 Megarock Dragon
+6324 Megarock Dragon
+4916 Senju of the Thousand Hands
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6320 Lost Guardian
+4243 Haniwa
+4243 Haniwa
+4243 Haniwa
+4564 Pot the Trick
+4564 Pot the Trick
+4564 Pot the Trick
+4597 Morphing Jar
+4173 Ancient Jar
+4173 Ancient Jar
+4173 Ancient Jar
+6617 End of the World
+4891 Heavy Storm
+3748 Fossil Fusion
+3748 Fossil Fusion
+6272 Fulfillment of the Contract
+4898 Snatch Steal
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5539 Metamorphosis
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+4692 Widespread Ruin
+4911 Painful Choice
+
+[extra]  # 21 cards
+6264 Gatling Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+
+[side]  # 0 cards

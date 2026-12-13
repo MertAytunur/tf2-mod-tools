@@ -1,0 +1,64 @@
+# RCP240 - The Criosphinx 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Drain Burn, place 2 at YRS04 by Wow Wink (https://formatlibrary.com/decks/2145, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6102 Dark Mimic LV3
+4597 Morphing Jar
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+4900 Confiscation
+6054 Level Limit - Area B
+4909 Mystical Space Typhoon
+4818 Scapegoat
+4898 Snatch Steal
+4354 Swords of Revealing Light
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5134 Gravity Bind
+5124 Magic Cylinder
+4887 Mirror Force
+5005 Ring of Destruction
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+
+[extra]  # 15 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5319 Ryu Senshi
+5319 Ryu Senshi
+5319 Ryu Senshi
+
+[side]  # 0 cards

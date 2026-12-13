@@ -1,0 +1,63 @@
+# RCP381 - Black Flame 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Perfect Circle Monarch, place 2 at CANC07 by Vinh Lam (https://formatlibrary.com/decks/24040, Format Library)
+
+[main]  # 42 cards
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6753 Destiny Hero - Dasher
+7095 Destiny Hero - Disk Commander
+6756 Destiny Hero - Fear Monger
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+4758 Jinzo
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6879 Snipe Hunter
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5432 Book of Moon
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5328 Reinforcement of the Army
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 12 cards
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+5698 Dark Flare Knight
+4174 Darkfire Dragon
+4300 Dragoness the Wicked Knight
+6264 Gatling Dragon
+6265 King Dragun
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+4785 The Last Warrior from Another Planet
+
+[side]  # 0 cards

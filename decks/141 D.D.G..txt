@@ -1,0 +1,54 @@
+# RCP141 - D.D.G.
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Monarch, place 9 at SJCIND07 by Jonathan Moore (https://formatlibrary.com/decks/3428, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4758 Jinzo
+6114 Mobius the Frost Monarch
+4597 Morphing Jar
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+6879 Snipe Hunter
+5526 Spirit Reaper
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4891 Heavy Storm
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 5 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

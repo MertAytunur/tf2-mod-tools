@@ -1,0 +1,88 @@
+# RCP141 - D.D.G.
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 80 cards
+5242 Mystical Beast Serket
+5242 Mystical Beast Serket
+5242 Mystical Beast Serket
+4766 Dark Magician Girl
+5642 Aitsu
+5642 Aitsu
+5642 Aitsu
+4137 Octoberser
+4137 Octoberser
+4137 Octoberser
+4411 Saber Slasher
+4411 Saber Slasher
+4411 Saber Slasher
+4117 Doma The Angel of Silence
+4117 Doma The Angel of Silence
+4117 Doma The Angel of Silence
+4638 Stone Ogre Grotto
+4638 Stone Ogre Grotto
+4638 Stone Ogre Grotto
+4454 Spike Seadra
+4454 Spike Seadra
+4454 Spike Seadra
+4628 Ill Witch
+4628 Ill Witch
+4628 Ill Witch
+4100 Crawling Dragon
+4100 Crawling Dragon
+4100 Crawling Dragon
+4620 Hunter Spider
+4620 Hunter Spider
+4620 Hunter Spider
+4466 Bolt Escargot
+4466 Bolt Escargot
+4466 Bolt Escargot
+4654 Machine Attacker
+4654 Machine Attacker
+4654 Machine Attacker
+4504 Morinphen
+4504 Morinphen
+4504 Morinphen
+4584 Leo Wizard
+4584 Leo Wizard
+4584 Leo Wizard
+4468 The Immortal of Thunder
+4468 The Immortal of Thunder
+4468 The Immortal of Thunder
+5695 Granadora
+5695 Granadora
+5695 Granadora
+4485 Cockroach Knight
+4485 Cockroach Knight
+4485 Cockroach Knight
+5877 Burning Algae
+5877 Burning Algae
+5877 Burning Algae
+5903 Gryphon's Feather Duster
+5903 Gryphon's Feather Duster
+5903 Gryphon's Feather Duster
+5847 Thunder Crash
+5847 Thunder Crash
+5847 Thunder Crash
+4873 Sword of Deep-Seated
+4873 Sword of Deep-Seated
+4873 Sword of Deep-Seated
+5350 Emergency Provisions
+5792 Altar for Tribute
+5792 Altar for Tribute
+5792 Altar for Tribute
+7234 Gift Card
+7234 Gift Card
+7234 Gift Card
+7235 The Gift of Greed
+7235 The Gift of Greed
+7235 The Gift of Greed
+4839 Two-Pronged Attack
+4839 Two-Pronged Attack
+4839 Two-Pronged Attack
+6476 Infernal Incinerator
+6476 Infernal Incinerator
+6476 Infernal Incinerator
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

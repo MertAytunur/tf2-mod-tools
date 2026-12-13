@@ -1,0 +1,50 @@
+# RCP163 - Royal Trial
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5515 Gravekeeper's Chief
+5515 Gravekeeper's Chief
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5512 Gravekeeper's Spear Soldier
+5512 Gravekeeper's Spear Soldier
+6042 Night Assailant
+5650 Apprentice Magician
+5650 Apprentice Magician
+4597 Morphing Jar
+7208 Crystal Seer
+7208 Crystal Seer
+7208 Crystal Seer
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5752 Magical Dimension
+5752 Magical Dimension
+4910 Giant Trunade
+6268 Swords of Concealing Light
+5548 Rite of Spirit
+5548 Rite of Spirit
+5548 Rite of Spirit
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+5858 Dark Mirror Force
+4946 Numinous Healer
+4946 Numinous Healer
+4946 Numinous Healer
+4954 Attack and Receive
+4954 Attack and Receive
+4954 Attack and Receive
+6168 Magician's Circle
+6168 Magician's Circle
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

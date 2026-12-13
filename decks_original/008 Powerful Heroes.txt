@@ -1,0 +1,61 @@
+# RCP008 - Powerful Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6477 Elemental Hero Bladedge
+6527 Elemental Hero Necroshade
+6312 Elemental Hero Clayman
+6313 Elemental Hero Sparkman
+6313 Elemental Hero Sparkman
+6313 Elemental Hero Sparkman
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6310 Elemental Hero Avian
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4597 Morphing Jar
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+6431 Fusion Recovery
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 13 cards
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6643 Elemental Hero Wild Wingman
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6345 Elemental Hero Thunder Giant
+6345 Elemental Hero Thunder Giant
+6644 Elemental Hero Necroid Shaman
+6344 Elemental Hero Flame Wingman
+6657 Elemental Hero Mariner
+7176 Elemental Hero Darkbright
+
+[side]  # 0 cards

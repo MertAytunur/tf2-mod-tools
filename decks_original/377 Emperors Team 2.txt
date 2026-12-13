@@ -1,0 +1,50 @@
+# RCP377 - Emperor's Team 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6239 Granmarg the Rock Monarch
+6239 Granmarg the Rock Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5323 Exiled Force
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+6603 Treeborn Frog
+4891 Heavy Storm
+5099 Soul Exchange
+5099 Soul Exchange
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4966 Premature Burial
+4910 Giant Trunade
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+6558 Gorz the Emissary of Darkness
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP258 - Time To Unite 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5779 Metallizing Parasite - Lunatite
+5779 Metallizing Parasite - Lunatite
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+5589 Des Dendle
+5589 Des Dendle
+6499 Nanobreaker
+6499 Nanobreaker
+6499 Nanobreaker
+5588 Vampire Orchis
+5588 Vampire Orchis
+5485 Lord Poison
+5485 Lord Poison
+5485 Lord Poison
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+5604 Combination Attack
+5604 Combination Attack
+5604 Combination Attack
+5602 Frontline Base
+5602 Frontline Base
+5602 Frontline Base
+5671 Mass Driver
+5213 Mage Power
+6288 Union Attack
+6521 Roll Out!
+6521 Roll Out!
+6521 Roll Out!
+4957 Light of Intervention
+4957 Light of Intervention
+4957 Light of Intervention
+5623 Formation Union
+5623 Formation Union
+5623 Formation Union
+5129 Limiter Removal
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

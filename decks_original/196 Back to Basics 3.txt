@@ -1,0 +1,49 @@
+# RCP196 - Back to Basics 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5895 Levia-Dragon - Daedalus
+5895 Levia-Dragon - Daedalus
+6094 Neo Aqua Madoor
+5871 Giga Gagagigo
+5871 Giga Gagagigo
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5927 Abyss Soldier
+5927 Abyss Soldier
+5026 Maiden of the Aqua
+5026 Maiden of the Aqua
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+5893 Amphibious Bugroth MK-3
+5893 Amphibious Bugroth MK-3
+5967 Mermaid Knight
+5967 Mermaid Knight
+5521 Yomi Ship
+6603 Treeborn Frog
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5908 Salvage
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4910 Giant Trunade
+4988 Dust Tornado
+4988 Dust Tornado
+5111 Tornado Wall
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5444 Dark Coffin
+5444 Dark Coffin
+4862 Magic Jammer
+4862 Magic Jammer
+5133 Magic Drain
+4886 Waboku
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

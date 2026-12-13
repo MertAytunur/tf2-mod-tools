@@ -1,0 +1,50 @@
+# RCP136 - Energy Strike
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6100 Horus the Black Flame Dragon LV8
+6100 Horus the Black Flame Dragon LV8
+4758 Jinzo
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+6164 Silent Swordsman LV5
+6164 Silent Swordsman LV5
+5719 D.D. Warrior Lady
+5323 Exiled Force
+4054 Sangan
+5526 Spirit Reaper
+6654 Dandylion
+7093 Spell Striker
+7093 Spell Striker
+6000 Marshmallon
+4597 Morphing Jar
+4891 Heavy Storm
+5099 Soul Exchange
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+5355 Shrink
+5355 Shrink
+4803 Brain Control
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+6133 Level Up!
+5675 My Body as a Shield
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

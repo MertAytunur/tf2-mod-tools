@@ -1,0 +1,48 @@
+# RCP201 - Heroine Battle 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5209 Marie the Fallen One
+5209 Marie the Fallen One
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+4008 Mystical Elf
+4008 Mystical Elf
+4008 Mystical Elf
+6034 Absorbing Kid from the Sky
+6034 Absorbing Kid from the Sky
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5201 Dancing Fairy
+5201 Dancing Fairy
+5201 Dancing Fairy
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+5200 Spirit of the Breeze
+5357 Cestus of Dagla
+5357 Cestus of Dagla
+5630 Spell Absorption
+5630 Spell Absorption
+6624 Option Hunter
+6624 Option Hunter
+6624 Option Hunter
+5125 Solemn Wishes
+5125 Solemn Wishes
+5800 Ray of Hope
+5800 Ray of Hope
+5994 Draining Shield
+5994 Draining Shield
+4986 Gift of The Mystical Elf
+4986 Gift of The Mystical Elf
+4986 Gift of The Mystical Elf
+4992 Enchanted Javelin
+4992 Enchanted Javelin
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP174 - Dox: Gate 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5496 Lava Golem
+6558 Gorz the Emissary of Darkness
+6393 Elemental Hero Bubbleman
+5477 Toon Cannon Soldier
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+6500 Rapid-Fire Magician
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5531 Dark Room of Nightmare
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+4844 Pot of Greed
+6904 Chain Strike
+4352 Ookazi
+4352 Ookazi
+4352 Ookazi
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5479 Card of Sanctity
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4351 Final Flame
+4351 Final Flame
+4351 Final Flame
+4354 Swords of Revealing Light
+6669 Misfortune
+6669 Misfortune
+6206 Serial Spell
+4956 Ceasefire
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

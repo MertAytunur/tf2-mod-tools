@@ -1,0 +1,48 @@
+# RCP085 - Drifting Cloud
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7264 Cloudian - Eye of the Typhoon
+7264 Cloudian - Eye of the Typhoon
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+7268 Cloudian - Poison Cloud
+7268 Cloudian - Poison Cloud
+7268 Cloudian - Poison Cloud
+5521 Yomi Ship
+5521 Yomi Ship
+7265 Cloudian - Ghost Fog
+7265 Cloudian - Ghost Fog
+7265 Cloudian - Ghost Fog
+7267 Cloudian - Sheep Cloud
+7267 Cloudian - Sheep Cloud
+7267 Cloudian - Sheep Cloud
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7270 Summon Cloud
+7270 Summon Cloud
+7270 Summon Cloud
+5908 Salvage
+5908 Salvage
+7269 Diamond-Dust Cyclone
+4966 Premature Burial
+4910 Giant Trunade
+7271 Lucky Cloud
+7271 Lucky Cloud
+5114 Torrential Tribute
+4851 Ultimate Offering
+7272 Natural Disaster
+7272 Natural Disaster
+5005 Ring of Destruction
+5124 Magic Cylinder
+4939 Michizure
+4939 Michizure
+4989 Call of the Haunted
+7273 Rain Storm
+6142 Spirit Barrier
+6142 Spirit Barrier
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

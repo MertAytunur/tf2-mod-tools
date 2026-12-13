@@ -1,0 +1,65 @@
+# RCP359 - The Storm 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 3 at SJCPHX07 by Ivan Ayon (https://formatlibrary.com/decks/24164, Format Library)
+
+[main]  # 41 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+4758 Jinzo
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+4597 Morphing Jar
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6783 Overload Fusion
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+4386 Blue-Eyes Ultimate Dragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5698 Dark Flare Knight
+5338 Fiend Skull Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+6265 King Dragun
+5319 Ryu Senshi
+5319 Ryu Senshi
+
+[side]  # 0 cards

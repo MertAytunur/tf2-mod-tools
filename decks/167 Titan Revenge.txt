@@ -1,0 +1,49 @@
+# RCP167 - Titan: Revenge
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Bazoo Return, place 3 at SJCMTL07 by Jonathan Chauvin (https://formatlibrary.com/decks/23903, Format Library)
+
+[main]  # 40 cards
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5880 Dark Magician of Chaos
+5323 Exiled Force
+5323 Exiled Force
+4758 Jinzo
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4597 Morphing Jar
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+5906 Dimension Fusion
+5505 Enemy Controller
+5505 Enemy Controller
+6782 Future Fusion
+4891 Heavy Storm
+5498 Machine Duplication
+4966 Premature Burial
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+5264 Skull Lair
+5264 Skull Lair
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP324 - The Countdown 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5361 Kelbek
+5361 Kelbek
+4880 Wall of Illusion
+4880 Wall of Illusion
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+5767 Outstanding Dog Marron
+4965 The Shallow Grave
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+5134 Gravity Bind
+5793 Frozen Soul
+5793 Frozen Soul
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

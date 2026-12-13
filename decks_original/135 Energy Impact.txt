@@ -1,0 +1,48 @@
+# RCP135 - Energy Impact
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+7146 Diabolos, King of the Abyss
+7147 Lich Lord, King of the Underworld
+4758 Jinzo
+7202 Doom Shaman
+6110 Malice Doll of Demise
+6110 Malice Doll of Demise
+6110 Malice Doll of Demise
+6038 Emissary of the Afterlife
+6038 Emissary of the Afterlife
+6038 Emissary of the Afterlife
+7193 Hunter Dragon
+7193 Hunter Dragon
+7193 Hunter Dragon
+4054 Sangan
+5526 Spirit Reaper
+6037 Spirit Caller
+6037 Spirit Caller
+4597 Morphing Jar
+5760 D.D. Trainer
+5760 D.D. Trainer
+5760 D.D. Trainer
+4828 Ectoplasmer
+4828 Ectoplasmer
+4828 Ectoplasmer
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+7152 Sword of Dark Rites
+7152 Sword of Dark Rites
+7152 Sword of Dark Rites
+4818 Scapegoat
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+4354 Swords of Revealing Light
+5134 Gravity Bind
+4667 Crush Card Virus
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,64 @@
+# RCP169 - Para: Gate 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Earth Beat, place 1 at DUMP07 by clemxns12 (https://formatlibrary.com/decks/74523, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+5932 D.D. Assailant
+5932 D.D. Assailant
+4262 D.D. Warrior
+6478 Elemental Hero Wildheart
+5323 Exiled Force
+5323 Exiled Force
+4915 Giant Rat
+4915 Giant Rat
+5831 Gigantes
+5831 Gigantes
+5831 Gigantes
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5031 Injection Fairy Lily
+5432 Book of Moon
+4900 Confiscation
+4891 Heavy Storm
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6394 Steam Gyroid
+6394 Steam Gyroid
+6394 Steam Gyroid
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+6739 Super Vehicroid Jumbo Drill
+
+[side]  # 0 cards

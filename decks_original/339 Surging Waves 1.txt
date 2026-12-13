@@ -1,0 +1,48 @@
+# RCP339 - Surging Waves 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6982 Silent Abyss
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6424 Des Frog
+6424 Des Frog
+6424 Des Frog
+5710 Guardian Kay'est
+5695 Granadora
+5695 Granadora
+6883 Barrier Statue of the Torrent
+5830 Fenrir
+5830 Fenrir
+5564 Lekunga
+5485 Lord Poison
+5485 Lord Poison
+5485 Lord Poison
+6609 Grass Phantom
+6609 Grass Phantom
+6609 Grass Phantom
+6425 T.A.D.P.O.L.E.
+6425 T.A.D.P.O.L.E.
+6425 T.A.D.P.O.L.E.
+4933 Umiiruka
+4933 Umiiruka
+4933 Umiiruka
+4900 Confiscation
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5728 Rod of Silence - Kay'est
+6435 Des Croaking
+4821 Card Destruction
+4966 Premature Burial
+5114 Torrential Tribute
+6440 Spiritual Water Art - Aoi
+5793 Frozen Soul
+5793 Frozen Soul
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

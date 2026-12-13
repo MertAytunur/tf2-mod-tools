@@ -1,0 +1,50 @@
+# RCP109 - Duel Exam Admin.
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+6841 Ancient Gear Engineer
+6841 Ancient Gear Engineer
+6317 Ancient Gear Soldier
+6317 Ancient Gear Soldier
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5323 Exiled Force
+5323 Exiled Force
+4108 Mask of Darkness
+4108 Mask of Darkness
+6578 Ancient Gear Castle
+6578 Ancient Gear Castle
+6842 Ancient Gear Tank
+6842 Ancient Gear Tank
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7219 Double Summon
+7219 Double Summon
+6511 Pot of Avarice
+4966 Premature Burial
+5129 Limiter Removal
+5675 My Body as a Shield
+5443 Statue of the Wicked
+5443 Statue of the Wicked
+5443 Statue of the Wicked
+6712 Forced Back
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+6217 Divine Wrath
+4863 Seven Tools of the Bandit
+5005 Ring of Destruction
+5617 Spell Shield Type-8
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP091 - Magnet Hunter
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6321 Hieracosphinx
+6321 Hieracosphinx
+3744 Efflorescent Knight
+3744 Efflorescent Knight
+3744 Efflorescent Knight
+7200 Goggle Golem
+7200 Goggle Golem
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6326 Grave Ohja
+6326 Grave Ohja
+7118 Seismic Crasher
+7118 Seismic Crasher
+4597 Morphing Jar
+5225 The Dark Door
+5225 The Dark Door
+5225 The Dark Door
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+3748 Fossil Fusion
+3748 Fossil Fusion
+3748 Fossil Fusion
+4909 Mystical Space Typhoon
+3747 Time Stream
+3747 Time Stream
+6511 Pot of Avarice
+4966 Premature Burial
+6268 Swords of Concealing Light
+6268 Swords of Concealing Light
+6362 Rock Bombardment
+6362 Rock Bombardment
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+
+[side]  # 0 cards

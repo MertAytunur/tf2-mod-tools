@@ -1,0 +1,51 @@
+# RCP256 - Time To Unite 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5583 Kiryu
+5581 Dark Blade
+5581 Dark Blade
+5581 Dark Blade
+5590 Burning Beast
+5590 Burning Beast
+5590 Burning Beast
+5591 Freezing Beast
+5591 Freezing Beast
+5591 Freezing Beast
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+5582 Pitch-Dark Dragon
+5582 Pitch-Dark Dragon
+5582 Pitch-Dark Dragon
+6422 Protective Soul Ailin
+6422 Protective Soul Ailin
+4891 Heavy Storm
+4898 Snatch Steal
+5604 Combination Attack
+5604 Combination Attack
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5602 Frontline Base
+5602 Frontline Base
+5276 Fusion Gate
+5276 Fusion Gate
+6521 Roll Out!
+6521 Roll Out!
+6521 Roll Out!
+4957 Light of Intervention
+4957 Light of Intervention
+5005 Ring of Destruction
+5623 Formation Union
+5623 Formation Union
+4966 Premature Burial
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+
+[side]  # 0 cards

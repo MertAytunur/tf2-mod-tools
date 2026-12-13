@@ -1,0 +1,48 @@
+# RCP213 - Exiled Forever 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6122 Nobleman-Eater Bug
+5022 Kryuel
+4742 Blast Sphere
+5323 Exiled Force
+5484 Newdoria
+6589 Adhesive Explosive
+5247 Jowgen the Spiritualist
+6042 Night Assailant
+5521 Yomi Ship
+5651 Old Vindictive Magician
+4507 Man-Eater Bug
+6331 Medusa Worm
+4869 Exile of the Wicked
+4670 Eternal Draught
+5277 Ekibyo Drakmord
+4669 Breath of Light
+4666 Acid Rain
+6003 Shield Crush
+5905 Smashing Ground
+4662 Eternal Rest
+4835 Fissure
+6046 Special Hurricane
+4659 Warrior Elimination
+5743 Soul Taker
+4668 Eradicating Aerosol
+6130 Hammer Shot
+4868 Last Day of Witch
+7012 Ritual Sealing
+5440 Bottomless Shifting Sand
+5741 Really Eternal Rest
+4823 Tragedy
+4991 Earthshaker
+5442 Needle Ceiling
+4693 Goblin Fan
+4688 Eatgaboon
+4687 House of Adhesive Tape
+6519 Weed Out
+6494 Chthonian Blast
+4939 Michizure
+7011 Anti-Fusion Device
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

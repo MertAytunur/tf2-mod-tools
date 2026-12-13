@@ -1,0 +1,67 @@
+# RCP380 - Black Flame 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Hero, place 5 at SJCMIN07 by Jeff Baumgartner (https://formatlibrary.com/decks/23965, Format Library)
+
+[main]  # 43 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5880 Dark Magician of Chaos
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+7095 Destiny Hero - Disk Commander
+6756 Destiny Hero - Fear Monger
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+5323 Exiled Force
+4758 Jinzo
+4054 Sangan
+6879 Snipe Hunter
+6879 Snipe Hunter
+4803 Brain Control
+4803 Brain Control
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+5328 Reinforcement of the Army
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+
+[extra]  # 15 cards
+4386 Blue-Eyes Ultimate Dragon
+4139 Charubin the Fire Knight
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+4174 Darkfire Dragon
+4300 Dragoness the Wicked Knight
+4578 Empress Judge
+4578 Empress Judge
+
+[side]  # 0 cards

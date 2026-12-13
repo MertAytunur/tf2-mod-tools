@@ -1,0 +1,48 @@
+# RCP139 - Learning to Duel
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+5419 Swarm of Locusts
+5419 Swarm of Locusts
+5418 Swarm of Scarabs
+5418 Swarm of Scarabs
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5526 Spirit Reaper
+5661 Des Koala
+5661 Des Koala
+6000 Marshmallon
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4966 Premature Burial
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6054 Level Limit - Area B
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5134 Gravity Bind
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+4956 Ceasefire
+6217 Divine Wrath
+6217 Divine Wrath
+5005 Ring of Destruction
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

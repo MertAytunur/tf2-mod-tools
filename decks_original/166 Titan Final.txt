@@ -1,0 +1,50 @@
+# RCP166 - Titan: Final
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6777 Ultimate Tyranno
+5880 Dark Magician of Chaos
+6816 Super Conductor Tyranno
+5333 Tyrant Dragon
+6723 Puppet King
+6558 Gorz the Emissary of Darkness
+6324 Megarock Dragon
+6324 Megarock Dragon
+6324 Megarock Dragon
+4758 Jinzo
+5254 The Rock Spirit
+5254 The Rock Spirit
+5254 The Rock Spirit
+5831 Gigantes
+5831 Gigantes
+5831 Gigantes
+6770 Neo-Spacian Grand Mole
+5827 Chaos Necromancer
+6603 Treeborn Frog
+4891 Heavy Storm
+4911 Painful Choice
+5099 Soul Exchange
+5099 Soul Exchange
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4818 Scapegoat
+4803 Brain Control
+4803 Brain Control
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+5114 Torrential Tribute
+6448 Dimension Wall
+6448 Dimension Wall
+5124 Magic Cylinder
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

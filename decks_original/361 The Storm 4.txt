@@ -1,0 +1,48 @@
+# RCP361 - The Storm 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6704 Swift Birdman Joe
+6704 Swift Birdman Joe
+5255 Garuda the Wind Spirit
+5255 Garuda the Wind Spirit
+6721 Sonic Shooter
+6721 Sonic Shooter
+6721 Sonic Shooter
+5257 Tornado Bird
+5257 Tornado Bird
+5257 Tornado Bird
+7038 Hunter Owl
+7038 Hunter Owl
+7038 Hunter Owl
+5522 Winged Sage Falcos
+5522 Winged Sage Falcos
+5522 Winged Sage Falcos
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5212 United We Stand
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+6709 Icarus Attack
+6709 Icarus Attack
+6709 Icarus Attack
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+4851 Ultimate Offering
+7010 The Transmigration Prophecy
+5005 Ring of Destruction
+4989 Call of the Haunted
+7010 The Transmigration Prophecy
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

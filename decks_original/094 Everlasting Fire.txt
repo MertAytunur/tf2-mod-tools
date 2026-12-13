@@ -1,0 +1,48 @@
+# RCP094 - Everlasting Fire
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+4054 Sangan
+5526 Spirit Reaper
+5954 The Agent of Force - Mars
+5954 The Agent of Force - Mars
+6769 Neo-Spacian Air Hummingbird
+6769 Neo-Spacian Air Hummingbird
+6769 Neo-Spacian Air Hummingbird
+6770 Neo-Spacian Grand Mole
+6000 Marshmallon
+4597 Morphing Jar
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+6705 Celestial Transformation
+4909 Mystical Space Typhoon
+4821 Card Destruction
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4885 Last Will
+6054 Level Limit - Area B
+5134 Gravity Bind
+4887 Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

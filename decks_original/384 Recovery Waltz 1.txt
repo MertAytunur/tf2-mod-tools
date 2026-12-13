@@ -1,0 +1,48 @@
+# RCP384 - Recovery Waltz 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+5410 Vampire Lord
+5410 Vampire Lord
+5410 Vampire Lord
+5719 D.D. Warrior Lady
+5323 Exiled Force
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+6603 Treeborn Frog
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+5905 Smashing Ground
+5430 Book of Life
+4803 Brain Control
+5432 Book of Moon
+4966 Premature Burial
+4963 Nobleman of Crossout
+6546 Mist Body
+5217 Lightning Vortex
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

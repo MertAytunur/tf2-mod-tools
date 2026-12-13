@@ -1,0 +1,48 @@
+# RCP342 - Empty Darkness 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6985 Umbral Soul
+5930 Inferno Hammer
+5930 Inferno Hammer
+5768 Great Maju Garzett
+7149 Mist Archfiend
+7149 Mist Archfiend
+7149 Mist Archfiend
+5709 Guardian Baou
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+6882 Barrier Statue of the Abyss
+7148 Prometheus, King of the Shadows
+5248 Kycoo the Ghost Destroyer
+5248 Kycoo the Ghost Destroyer
+4054 Sangan
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+6085 Peten the Dark Clown
+4108 Mask of Darkness
+7151 Recurring Nightmare
+7151 Recurring Nightmare
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+5727 Wicked-Breaking Flamberge - Baou
+4966 Premature Burial
+4667 Crush Card Virus
+5858 Dark Mirror Force
+5400 Bottomless Trap Hole
+6284 Deck Devastation Virus
+7153 Eradicator Epidemic Virus
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

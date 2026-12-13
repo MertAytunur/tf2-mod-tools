@@ -1,0 +1,54 @@
+# RCP203 - Heroine Battle 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Gadget, place 5 at SJCCOL07 by Brian Long (https://formatlibrary.com/decks/23887, Format Library)
+
+[main]  # 45 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+6770 Neo-Spacian Grand Mole
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+7001 Card Trader
+7001 Card Trader
+7001 Card Trader
+4835 Fissure
+4835 Fissure
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4905 Rush Recklessly
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+4887 Mirror Force
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

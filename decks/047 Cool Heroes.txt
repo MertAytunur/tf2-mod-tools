@@ -1,0 +1,50 @@
+# RCP047 - Cool Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 2 at USNC07 by Bryan Rockenbach (https://formatlibrary.com/decks/24048, Format Library)
+
+[main]  # 41 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6201 Dekoichi the Battlechanted Locomotive
+6239 Granmarg the Rock Monarch
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4758 Jinzo
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+4898 Snatch Steal
+5099 Soul Exchange
+5099 Soul Exchange
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

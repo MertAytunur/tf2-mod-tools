@@ -1,0 +1,48 @@
+# RCP117 - Draw Again!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7113 Sky Scourge Norleras
+5023 Airknight Parshath
+5023 Airknight Parshath
+4226 Masked Sorcerer
+4226 Masked Sorcerer
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6102 Dark Mimic LV3
+6102 Dark Mimic LV3
+4522 Muka Muka
+4522 Muka Muka
+4522 Muka Muka
+4597 Morphing Jar
+6101 Dark Mimic LV1
+6101 Dark Mimic LV1
+6101 Dark Mimic LV1
+7348 Mad Reloader
+4897 Final Destiny
+5214 Offerings to the Doomed
+5214 Offerings to the Doomed
+4821 Card Destruction
+6511 Pot of Avarice
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4966 Premature Burial
+5350 Emergency Provisions
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+7229 Destructive Draw
+5448 Reckless Greed
+5448 Reckless Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

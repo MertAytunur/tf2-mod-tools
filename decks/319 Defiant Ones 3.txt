@@ -1,0 +1,54 @@
+# RCP319 - Defiant Ones 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 5 at CANC07 by Ryan Peddle (https://formatlibrary.com/decks/24045, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6114 Mobius the Frost Monarch
+4930 Mystic Tomato
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5432 Book of Moon
+4803 Brain Control
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+4898 Snatch Steal
+5099 Soul Exchange
+5400 Bottomless Trap Hole
+4989 Call of the Haunted
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+
+[extra]  # 5 cards
+6485 Cyber Blader
+6833 Cyberdark Dragon
+6204 Dark Blade the Dragon Knight
+5698 Dark Flare Knight
+5338 Fiend Skull Dragon
+
+[side]  # 0 cards

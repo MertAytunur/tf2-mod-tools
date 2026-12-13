@@ -1,0 +1,48 @@
+# RCP114 - Romance Teacher
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5881 Manticore of Darkness
+5881 Manticore of Darkness
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5810 Chiron the Mage
+5810 Chiron the Mage
+5810 Chiron the Mage
+6195 Pitch-Black Warwolf
+6195 Pitch-Black Warwolf
+6195 Pitch-Black Warwolf
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+7205 Flint Lock
+7205 Flint Lock
+7205 Flint Lock
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4310 Axe of Despair
+4310 Axe of Despair
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+6210 Flint
+6210 Flint
+6210 Flint
+7218 Flint Missile
+7218 Flint Missile
+5232 Judgment of Anubis
+5627 Final Attack Orders
+5627 Final Attack Orders
+5627 Final Attack Orders
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+4956 Ceasefire
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

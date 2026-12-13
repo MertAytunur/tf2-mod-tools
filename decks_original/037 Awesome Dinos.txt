@@ -1,0 +1,48 @@
+# RCP037 - Awesome Dinos
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+6816 Super Conductor Tyranno
+6816 Super Conductor Tyranno
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+7108 Destroyersaurus
+7108 Destroyersaurus
+7108 Destroyersaurus
+6427 Tyranno Infinity
+6427 Tyranno Infinity
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+6776 Black Stego
+6776 Black Stego
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+6823 Jurassic World
+6823 Jurassic World
+6823 Jurassic World
+4803 Brain Control
+6819 Big Evolution Pill
+4812 Graceful Charity
+4966 Premature Burial
+4354 Swords of Revealing Light
+6078 Return from the Different Dimension
+3737 Jurassic Impact
+6818 Survival Instinct
+6818 Survival Instinct
+4887 Mirror Force
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

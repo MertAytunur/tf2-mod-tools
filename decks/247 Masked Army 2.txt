@@ -1,0 +1,64 @@
+# RCP247 - Masked Army 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Bazoo Return, place 3 at GXDS03 by clemxns12 (https://formatlibrary.com/decks/88472, Format Library)
+
+[main]  # 40 cards
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+5932 D.D. Assailant
+4262 D.D. Warrior
+5719 D.D. Warrior Lady
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5323 Exiled Force
+5323 Exiled Force
+4758 Jinzo
+4758 Jinzo
+4054 Sangan
+4803 Brain Control
+4835 Fissure
+6782 Future Fusion
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6783 Overload Fusion
+4966 Premature Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5905 Smashing Ground
+4989 Call of the Haunted
+4887 Mirror Force
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+5799 Sakuretsu Armor
+5835 Black Luster Soldier - Envoy of the Beginning
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+
+[side]  # 0 cards

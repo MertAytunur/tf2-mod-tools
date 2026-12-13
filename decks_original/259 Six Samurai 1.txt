@@ -1,0 +1,48 @@
+# RCP259 - Six Samurai 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6969 Great Shogun Shien
+6968 The Six Samurai - Irou
+6968 The Six Samurai - Irou
+6964 The Six Samurai - Zanji
+6964 The Six Samurai - Zanji
+6965 The Six Samurai - Nisashi
+6965 The Six Samurai - Nisashi
+6967 The Six Samurai - Kamon
+6967 The Six Samurai - Kamon
+6966 The Six Samurai - Yaichi
+6966 The Six Samurai - Yaichi
+6963 The Six Samurai - Yariza
+6963 The Six Samurai - Yariza
+4220 Kagemusha of the Blue Flame
+4220 Kagemusha of the Blue Flame
+6970 Shien's Footsoldier
+6970 Shien's Footsoldier
+6970 Shien's Footsoldier
+7225 Broken Bamboo Sword
+4909 Mystical Space Typhoon
+7003 Shien's Castle of Mist
+7003 Shien's Castle of Mist
+6437 Shien's Spy
+7000 Legendary Ebon Steed
+7000 Legendary Ebon Steed
+7000 Legendary Ebon Steed
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6999 Twister
+4966 Premature Burial
+7134 Backs to the Wall
+7134 Backs to the Wall
+7014 Swift Samurai Storm!
+7014 Swift Samurai Storm!
+7133 Breakthrough!
+7133 Breakthrough!
+7133 Breakthrough!
+4989 Call of the Haunted
+7007 Return of the Six Samurai
+7007 Return of the Six Samurai
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

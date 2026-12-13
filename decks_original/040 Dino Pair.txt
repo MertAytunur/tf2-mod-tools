@@ -1,0 +1,48 @@
+# RCP040 - Dino Pair!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+6777 Ultimate Tyranno
+5887 Dark Driceratops
+5887 Dark Driceratops
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+7108 Destroyersaurus
+7108 Destroyersaurus
+5256 Gilasaurus
+5256 Gilasaurus
+5256 Gilasaurus
+4597 Morphing Jar
+4965 The Shallow Grave
+4965 The Shallow Grave
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6823 Jurassic World
+6823 Jurassic World
+6819 Big Evolution Pill
+6819 Big Evolution Pill
+6822 Tail Swipe
+4905 Rush Recklessly
+4905 Rush Recklessly
+4966 Premature Burial
+4910 Giant Trunade
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4988 Dust Tornado
+4988 Dust Tornado
+3737 Jurassic Impact
+6817 Hunting Instinct
+6817 Hunting Instinct
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

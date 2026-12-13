@@ -1,0 +1,50 @@
+# RCP329 - Limited Fun 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5880 Dark Magician of Chaos
+6236 Sacred Phoenix of Nephthys
+6558 Gorz the Emissary of Darkness
+4758 Jinzo
+6114 Mobius the Frost Monarch
+5410 Vampire Lord
+5719 D.D. Warrior Lady
+6027 Protector of the Sanctuary
+5932 D.D. Assailant
+5323 Exiled Force
+4762 Reflect Bounder
+4054 Sangan
+5526 Spirit Reaper
+6042 Night Assailant
+6000 Marshmallon
+5651 Old Vindictive Magician
+6237 Hand of Nephthys
+5650 Apprentice Magician
+4597 Morphing Jar
+4108 Mask of Darkness
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4818 Scapegoat
+4803 Brain Control
+5212 United We Stand
+5432 Book of Moon
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5213 Mage Power
+5114 Torrential Tribute
+4667 Crush Card Virus
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5124 Magic Cylinder
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

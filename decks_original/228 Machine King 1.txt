@@ -1,0 +1,48 @@
+# RCP228 - Machine King 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4413 Machine King
+4419 Cyber Soldier
+4419 Cyber Soldier
+5027 Robotic Knight
+5027 Robotic Knight
+5027 Robotic Knight
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4518 Cannon Soldier
+4518 Cannon Soldier
+4518 Cannon Soldier
+6590 Machine King Prototype
+6590 Machine King Prototype
+6590 Machine King Prototype
+4428 Jinzo #7
+4428 Jinzo #7
+4428 Jinzo #7
+4331 Machine Conversion Factory
+4331 Machine Conversion Factory
+4331 Machine Conversion Factory
+5498 Machine Duplication
+5498 Machine Duplication
+5606 Autonomous Action Unit
+4806 7 Completed
+4806 7 Completed
+4806 7 Completed
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+6227 Covering Fire
+6227 Covering Fire
+6227 Covering Fire
+4794 Time Machine
+4794 Time Machine
+6910 Blasting Fuse
+6910 Blasting Fuse
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

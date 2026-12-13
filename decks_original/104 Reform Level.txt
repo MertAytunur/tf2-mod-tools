@@ -1,0 +1,50 @@
+# RCP104 - Reform Level
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6606 Princess Curran
+6605 Princess Pikeru
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+5975 White Magician Pikeru
+5975 White Magician Pikeru
+6616 Trial of the Princesses
+6616 Trial of the Princesses
+4909 Mystical Space Typhoon
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5675 My Body as a Shield
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4804 Negate Attack
+4804 Negate Attack
+4804 Negate Attack
+4887 Mirror Force
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+5616 Thunder of Ruler
+6357 Pikeru's Second Sight
+6224 Pikeru's Circle of Enchantment
+6443 A Rival Appears!
+4989 Call of the Haunted
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

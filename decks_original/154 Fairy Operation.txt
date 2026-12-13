@@ -1,0 +1,50 @@
+# RCP154 - Fairy Operation
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5902 Ryu Kokki
+5902 Ryu Kokki
+5561 Goblin Zombie
+5561 Goblin Zombie
+5561 Goblin Zombie
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5526 Spirit Reaper
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+4842 Monster Reborn
+4835 Fissure
+5123 Card of Safe Return
+5123 Card of Safe Return
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4821 Card Destruction
+4966 Premature Burial
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+4910 Giant Trunade
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

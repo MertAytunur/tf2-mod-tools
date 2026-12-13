@@ -1,0 +1,50 @@
+# RCP003 - King's Omen
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+5044 Rigras Leever
+5044 Rigras Leever
+5044 Rigras Leever
+6975 Gren, Tactician of Dark World
+6974 Kahkki, Guerilla of Dark World
+4597 Morphing Jar
+6512 Dark World Lightning
+6512 Dark World Lightning
+7002 Dark World Dealings
+7002 Dark World Dealings
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5123 Card of Safe Return
+4821 Card Destruction
+4812 Graceful Charity
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

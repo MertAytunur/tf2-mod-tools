@@ -1,0 +1,49 @@
+# RCP275 - Tightrope 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5976 Archlord Zerato
+5976 Archlord Zerato
+5976 Archlord Zerato
+5023 Airknight Parshath
+5023 Airknight Parshath
+5947 Warrior of Zera
+5947 Warrior of Zera
+5947 Warrior of Zera
+7050 Nova Summoner
+7050 Nova Summoner
+7050 Nova Summoner
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7051 Radiant Jeral
+7051 Radiant Jeral
+7051 Radiant Jeral
+6000 Marshmallon
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4966 Premature Burial
+4354 Swords of Revealing Light
+6268 Swords of Concealing Light
+5988 Light of Judgment
+5988 Light of Judgment
+5988 Light of Judgment
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

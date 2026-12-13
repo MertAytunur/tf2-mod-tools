@@ -1,0 +1,58 @@
+# RCP299 - Brute Power 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Drain Burn, place 3 at SJCDUR07 by Skully (https://formatlibrary.com/decks/24278, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+4597 Morphing Jar
+4054 Sangan
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+5532 Different Dimension Capsule
+6130 Hammer Shot
+5005 Ring of Destruction
+6054 Level Limit - Area B
+4938 Messenger of Peace
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5905 Smashing Ground
+4354 Swords of Revealing Light
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+7349 Dark Bribe
+7349 Dark Bribe
+7349 Dark Bribe
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5134 Gravity Bind
+5124 Magic Cylinder
+4887 Mirror Force
+5740 Skill Drain
+5740 Skill Drain
+5740 Skill Drain
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+
+[extra]  # 9 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

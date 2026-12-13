@@ -1,0 +1,65 @@
+# RCP344 - Empty Darkness 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4041 Dark Magician
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+4983 Buster Blader
+5410 Vampire Lord
+5410 Vampire Lord
+5709 Guardian Baou
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5649 Skilled Dark Magician
+5648 Skilled White Magician
+5648 Skilled White Magician
+5648 Skilled White Magician
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4597 Morphing Jar
+4898 Snatch Steal
+4844 Pot of Greed
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+4937 Mystic Plasma Zone
+4937 Mystic Plasma Zone
+5752 Magical Dimension
+5752 Magical Dimension
+5727 Wicked-Breaking Flamberge - Baou
+4966 Premature Burial
+4910 Giant Trunade
+5539 Metamorphosis
+5539 Metamorphosis
+4837 Polymerization
+4837 Polymerization
+4988 Dust Tornado
+4988 Dust Tornado
+5005 Ring of Destruction
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+6264 Gatling Dragon
+6264 Gatling Dragon
+6264 Gatling Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5628 Dark Paladin
+5628 Dark Paladin
+5628 Dark Paladin
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4713 Skull Knight
+4713 Skull Knight
+4713 Skull Knight
+
+[side]  # 0 cards

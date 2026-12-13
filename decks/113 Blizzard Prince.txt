@@ -1,0 +1,50 @@
+# RCP113 - Blizzard Prince
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 9 at SJCDET07 by Brian McDonald (https://formatlibrary.com/decks/24193, Format Library)
+
+[main]  # 41 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6114 Mobius the Frost Monarch
+4597 Morphing Jar
+4926 Mother Grizzly
+4926 Mother Grizzly
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5124 Magic Cylinder
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

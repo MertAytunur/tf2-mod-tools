@@ -1,0 +1,50 @@
+# RCP108 - Ancient Power
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4758 Jinzo
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+5810 Chiron the Mage
+5810 Chiron the Mage
+5810 Chiron the Mage
+5660 Tribe-Infecting Virus
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+6003 Shield Crush
+6003 Shield Crush
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4835 Fissure
+4835 Fissure
+4835 Fissure
+5212 United We Stand
+5432 Book of Moon
+4821 Card Destruction
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+5129 Limiter Removal
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

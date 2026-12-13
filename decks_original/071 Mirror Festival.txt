@@ -1,0 +1,48 @@
+# RCP071 - Mirror Festival
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+3722 The Dark Creator
+3722 The Dark Creator
+3722 The Dark Creator
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+4762 Reflect Bounder
+4762 Reflect Bounder
+4762 Reflect Bounder
+5526 Spirit Reaper
+6042 Night Assailant
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+4597 Morphing Jar
+4891 Heavy Storm
+5236 Foolish Burial
+5236 Foolish Burial
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5537 Terraforming
+5537 Terraforming
+4966 Premature Burial
+4910 Giant Trunade
+5669 Big Bang Shot
+5669 Big Bang Shot
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+3723 Infinite Fiend Mirror
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5005 Ring of Destruction
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+5618 Meteorain
+5618 Meteorain
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

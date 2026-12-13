@@ -1,0 +1,50 @@
+# RCP330 - Dead End 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6075 Necroface
+6075 Necroface
+6075 Necroface
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5526 Spirit Reaper
+4914 Banisher of the Light
+4914 Banisher of the Light
+4914 Banisher of the Light
+6000 Marshmallon
+4568 Needle Worm
+4568 Needle Worm
+4568 Needle Worm
+4597 Morphing Jar
+5236 Foolish Burial
+5236 Foolish Burial
+5236 Foolish Burial
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+5850 Soul Absorption
+4821 Card Destruction
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4893 Gravekeeper's Servant
+4910 Giant Trunade
+6161 Gold Sarcophagus
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

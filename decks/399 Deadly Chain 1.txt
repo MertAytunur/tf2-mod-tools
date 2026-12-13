@@ -1,0 +1,49 @@
+# RCP399 - Deadly Chain 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Chain Burn, place 2 at SJCMTL07 by Jasmin Gauthier (https://formatlibrary.com/decks/23901, Format Library)
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+5496 Lava Golem
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+4597 Morphing Jar
+6904 Chain Strike
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+4818 Scapegoat
+5676 Pigeonholing Books of Spell
+5676 Pigeonholing Books of Spell
+4354 Swords of Revealing Light
+4353 Tremendous Fire
+4353 Tremendous Fire
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5134 Gravity Bind
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5124 Magic Cylinder
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+5005 Ring of Destruction
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

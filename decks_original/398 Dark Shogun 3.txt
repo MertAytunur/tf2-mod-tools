@@ -1,0 +1,50 @@
+# RCP398 - Dark Shogun 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6600 Anteatereatingant
+5771 Mefist the Infernal General
+5771 Mefist the Infernal General
+5771 Mefist the Infernal General
+6027 Protector of the Sanctuary
+5426 Don Zaloog
+5426 Don Zaloog
+5426 Don Zaloog
+5526 Spirit Reaper
+6042 Night Assailant
+6000 Marshmallon
+4597 Morphing Jar
+4108 Mask of Darkness
+4108 Mask of Darkness
+6603 Treeborn Frog
+4900 Confiscation
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+4818 Scapegoat
+4803 Brain Control
+4803 Brain Control
+4905 Rush Recklessly
+4966 Premature Burial
+4667 Crush Card Virus
+4887 Mirror Force
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5404 Drop Off
+5404 Drop Off
+5404 Drop Off
+5133 Magic Drain
+5133 Magic Drain
+5133 Magic Drain
+7132 Terrible Deal
+7132 Terrible Deal
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

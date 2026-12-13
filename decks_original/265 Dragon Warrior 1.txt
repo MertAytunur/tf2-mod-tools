@@ -1,0 +1,51 @@
+# RCP265 - Dragon Warrior 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4711 Tri-Horned Dragon
+4577 B. Dragon Jungle King
+4577 B. Dragon Jungle King
+4016 Blackland Fire Dragon
+4016 Blackland Fire Dragon
+4016 Blackland Fire Dragon
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+5320 Warrior Dai Grepher
+5320 Warrior Dai Grepher
+5320 Warrior Dai Grepher
+4037 Koumori Dragon
+4037 Koumori Dragon
+4037 Koumori Dragon
+5336 The Dragon dwelling in the Cave
+5336 The Dragon dwelling in the Cave
+5336 The Dragon dwelling in the Cave
+5335 Spirit Ryu
+5335 Spirit Ryu
+5335 Spirit Ryu
+4909 Mystical Space Typhoon
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+5346 Super Rejuvenation
+4821 Card Destruction
+6511 Pot of Avarice
+4966 Premature Burial
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5837 Heart of the Underdog
+5539 Metamorphosis
+4837 Polymerization
+4837 Polymerization
+5217 Lightning Vortex
+6912 Justi-Break
+6912 Justi-Break
+7013 Birthright
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+5319 Ryu Senshi
+5319 Ryu Senshi
+5319 Ryu Senshi
+
+[side]  # 0 cards

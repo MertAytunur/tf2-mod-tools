@@ -1,0 +1,48 @@
+# RCP365 - A Bug's World 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6602 Doom Dozer
+6602 Doom Dozer
+6602 Doom Dozer
+5926 Brain Crusher
+5926 Brain Crusher
+6601 Saber Beetle
+6601 Saber Beetle
+6318 Millennium Scorpion
+4772 Pinch Hopper
+4772 Pinch Hopper
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+6597 Gokipon
+6597 Gokipon
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+5162 Creature Swap
+5162 Creature Swap
+4663 Megamorph
+4898 Snatch Steal
+4803 Brain Control
+6511 Pot of Avarice
+4966 Premature Burial
+4354 Swords of Revealing Light
+5131 Insect Imitation
+5131 Insect Imitation
+5131 Insect Imitation
+4963 Nobleman of Crossout
+5217 Lightning Vortex
+4861 Solemn Judgment
+4861 Solemn Judgment
+4989 Call of the Haunted
+4909 Mystical Space Typhoon
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP391 - I love T-Rex 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6796 Sabersaurus
+6796 Sabersaurus
+6796 Sabersaurus
+5256 Gilasaurus
+5256 Gilasaurus
+6427 Tyranno Infinity
+6427 Tyranno Infinity
+5888 Hyper Hammerhead
+5888 Hyper Hammerhead
+5142 Mad Sword Beast
+5142 Mad Sword Beast
+6776 Black Stego
+6776 Black Stego
+4597 Morphing Jar
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+5887 Dark Driceratops
+5887 Dark Driceratops
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4905 Rush Recklessly
+4905 Rush Recklessly
+5905 Smashing Ground
+5905 Smashing Ground
+4857 Soul Release
+4966 Premature Burial
+5432 Book of Moon
+4821 Card Destruction
+4835 Fissure
+4835 Fissure
+4836 Trap Hole
+4836 Trap Hole
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+6817 Hunting Instinct
+6818 Survival Instinct
+6818 Survival Instinct
+5114 Torrential Tribute
+4989 Call of the Haunted
+5005 Ring of Destruction
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

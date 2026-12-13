@@ -1,0 +1,48 @@
+# RCP118 - Draw More!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6038 Emissary of the Afterlife
+6038 Emissary of the Afterlife
+4054 Sangan
+5526 Spirit Reaper
+4027 Exodia the Forbidden One
+6000 Marshmallon
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+4024 Left Leg of the Forbidden One
+4026 Left Arm of the Forbidden One
+4023 Right Leg of the Forbidden One
+4025 Right Arm of the Forbidden One
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4965 The Shallow Grave
+4965 The Shallow Grave
+4911 Painful Choice
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6213 Monster Reincarnation
+6213 Monster Reincarnation
+4818 Scapegoat
+5123 Card of Safe Return
+5123 Card of Safe Return
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+6054 Level Limit - Area B
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5005 Ring of Destruction
+4953 Backup Soldier
+4953 Backup Soldier
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

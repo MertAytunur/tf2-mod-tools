@@ -1,0 +1,51 @@
+# RCP017 - Cyber Angel
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6847 Cyber Angel - Dakini
+6847 Cyber Angel - Dakini
+6666 Cyber Prima
+5251 Soul of Purity and Light
+5251 Soul of Purity and Light
+6846 Cyber Angel - Idaten
+6845 Cyber Angel - Benten
+6472 Blade Skater
+6472 Blade Skater
+6482 Etoile Cyber
+6482 Etoile Cyber
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+4916 Senju of the Thousand Hands
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+4054 Sangan
+6000 Marshmallon
+4597 Morphing Jar
+6850 Machine Angel Ritual
+6850 Machine Angel Ritual
+6850 Machine Angel Ritual
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+4354 Swords of Revealing Light
+4837 Polymerization
+4837 Polymerization
+4861 Solemn Judgment
+4861 Solemn Judgment
+6710 Miraculous Descent
+4804 Negate Attack
+6217 Divine Wrath
+6217 Divine Wrath
+5133 Magic Drain
+5133 Magic Drain
+4989 Call of the Haunted
+
+[extra]  # 3 cards
+6485 Cyber Blader
+6485 Cyber Blader
+6485 Cyber Blader
+
+[side]  # 0 cards

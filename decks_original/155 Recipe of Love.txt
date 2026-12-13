@@ -1,0 +1,50 @@
+# RCP155 - Recipe of Love
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6889 Iris, the Earth Mother
+6889 Iris, the Earth Mother
+5197 Fire Princess
+5197 Fire Princess
+5197 Fire Princess
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4054 Sangan
+6000 Marshmallon
+5650 Apprentice Magician
+5650 Apprentice Magician
+4597 Morphing Jar
+7208 Crystal Seer
+7208 Crystal Seer
+7208 Crystal Seer
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5752 Magical Dimension
+5752 Magical Dimension
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5350 Emergency Provisions
+5350 Emergency Provisions
+5125 Solemn Wishes
+5125 Solemn Wishes
+5125 Solemn Wishes
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+4946 Numinous Healer
+4946 Numinous Healer
+4946 Numinous Healer
+4954 Attack and Receive
+4954 Attack and Receive
+4954 Attack and Receive
+6168 Magician's Circle
+6168 Magician's Circle
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

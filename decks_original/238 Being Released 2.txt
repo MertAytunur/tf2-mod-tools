@@ -1,0 +1,50 @@
+# RCP238 - Being Released 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4073 Perfectly Ultimate Great Moth
+4063 Great Moth
+4063 Great Moth
+6602 Doom Dozer
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+4078 Cocoon of Evolution
+4078 Cocoon of Evolution
+4078 Cocoon of Evolution
+6117 Howling Insect
+6117 Howling Insect
+6117 Howling Insect
+6597 Gokipon
+6597 Gokipon
+6597 Gokipon
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4284 Petit Moth
+4284 Petit Moth
+4284 Petit Moth
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+5277 Ekibyo Drakmord
+5277 Ekibyo Drakmord
+6213 Monster Reincarnation
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4804 Negate Attack
+4804 Negate Attack
+4804 Negate Attack
+4957 Light of Intervention
+4957 Light of Intervention
+4957 Light of Intervention
+4887 Mirror Force
+7137 Radiant Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

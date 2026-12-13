@@ -1,0 +1,48 @@
+# RCP176 - Taking Control 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5951 The Agent of Judgment - Saturn
+5951 The Agent of Judgment - Saturn
+5713 Gyaku-Gire Panda
+5713 Gyaku-Gire Panda
+5954 The Agent of Force - Mars
+5954 The Agent of Force - Mars
+4272 Princess of Tsurugi
+4272 Princess of Tsurugi
+5661 Des Koala
+5661 Des Koala
+5238 Ancient Lamp
+5238 Ancient Lamp
+6607 Memory Crusher
+6429 Ebon Magician Curran
+6429 Ebon Magician Curran
+5035 Jowls of Dark Demise
+5035 Jowls of Dark Demise
+4795 Copycat
+4795 Copycat
+4898 Snatch Steal
+4803 Brain Control
+4803 Brain Control
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5290 Enchanted Arrow
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5685 The Spell Absorbing Life
+5685 The Spell Absorbing Life
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+5994 Draining Shield
+5994 Draining Shield
+4985 Graverobber
+4985 Graverobber
+5005 Ring of Destruction
+5124 Magic Cylinder
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

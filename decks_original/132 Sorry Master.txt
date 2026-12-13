@@ -1,0 +1,48 @@
+# RCP132 - Sorry, Master!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5880 Dark Magician of Chaos
+6430 D.D.M. - Different Dimension Master
+6430 D.D.M. - Different Dimension Master
+5719 D.D. Warrior Lady
+6332 D.D. Survivor
+6332 D.D. Survivor
+6332 D.D. Survivor
+5250 Bazoo the Soul-Eater
+5250 Bazoo the Soul-Eater
+5932 D.D. Assailant
+5932 D.D. Assailant
+5660 Tribe-Infecting Virus
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+6000 Marshmallon
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5650 Apprentice Magician
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+5850 Soul Absorption
+4966 Premature Burial
+4354 Swords of Revealing Light
+6532 Magical Blast
+4963 Nobleman of Crossout
+5114 Torrential Tribute
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+4692 Widespread Ruin
+6168 Magician's Circle
+6168 Magician's Circle
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

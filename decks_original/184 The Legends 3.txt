@@ -1,0 +1,58 @@
+# RCP184 - The Legends 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 45 cards
+6100 Horus the Black Flame Dragon LV8
+4041 Dark Magician
+4041 Dark Magician
+4983 Buster Blader
+6099 Horus the Black Flame Dragon LV6
+6099 Horus the Black Flame Dragon LV6
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+5334 Spear Dragon
+6040 Double Coston
+6944 Infernal Dragon
+6098 Horus the Black Flame Dragon LV4
+6098 Horus the Black Flame Dragon LV4
+5030 Twin-Headed Behemoth
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+7094 Exploder Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+4891 Heavy Storm
+4830 Dark Magic Curtain
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4842 Monster Reborn
+6433 Dragon's Mirror
+4966 Premature Burial
+4910 Giant Trunade
+6130 Hammer Shot
+5530 Reasoning
+4837 Polymerization
+4837 Polymerization
+5217 Lightning Vortex
+5673 Emblem of Dragon Destroyer
+4866 Royal Decree
+5544 Raigeki Break
+4887 Mirror Force
+5124 Magic Cylinder
+5799 Sakuretsu Armor
+6523 Level Limit - Area A
+
+[extra]  # 5 cards
+5502 F.G.D.
+5502 F.G.D.
+5628 Dark Paladin
+5628 Dark Paladin
+5628 Dark Paladin
+
+[side]  # 0 cards

@@ -1,0 +1,49 @@
+# RCP401 - Deadly Chain 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Chain Burn, place 9 at SJCPHI07 by Jonathan Roche (https://formatlibrary.com/decks/23942, Format Library)
+
+[main]  # 40 cards
+5496 Lava Golem
+5496 Lava Golem
+5496 Lava Golem
+4597 Morphing Jar
+6904 Chain Strike
+4909 Mystical Space Typhoon
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+4818 Scapegoat
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+4956 Ceasefire
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+6438 Fire Darts
+6438 Fire Darts
+6438 Fire Darts
+5134 Gravity Bind
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5124 Magic Cylinder
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+5448 Reckless Greed
+5448 Reckless Greed
+5005 Ring of Destruction
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

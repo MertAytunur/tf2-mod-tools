@@ -1,0 +1,66 @@
+# RCP146 - Lord's Edict AAA
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6932 Ancient Gear Gadjiltron Dragon
+6932 Ancient Gear Gadjiltron Dragon
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+5719 D.D. Warrior Lady
+4930 Mystic Tomato
+4930 Mystic Tomato
+4054 Sangan
+4426 Cyber-Stein
+4597 Morphing Jar
+4891 Heavy Storm
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5850 Soul Absorption
+5850 Soul Absorption
+5850 Soul Absorption
+4966 Premature Burial
+4354 Swords of Revealing Light
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5539 Metamorphosis
+5539 Metamorphosis
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+5129 Limiter Removal
+6078 Return from the Different Dimension
+6078 Return from the Different Dimension
+5114 Torrential Tribute
+4887 Mirror Force
+5005 Ring of Destruction
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+
+[extra]  # 18 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+6856 Cyber Ogre 2
+
+[side]  # 0 cards

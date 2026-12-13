@@ -1,0 +1,115 @@
+// Custom Forbidden/Limited list for Tag Force 2. Edit here or in the banlist editor, then run:  python tools/ygl.py install
+// One card name per line under a section. Cards not listed are at 3. Lines starting with // are comments.
+name: Zombie (September 2007)
+
+[Forbidden]
+Black Luster Soldier - Envoy of the Beginning
+Butterfly Dagger - Elma
+Change of Heart
+Chaos Emperor Dragon - Envoy of the End
+Chaos Sorcerer
+Confiscation
+Cyber Jar
+Cyber-Stein
+Dark Hole
+Delinquent Duo
+Exchange of the Spirit
+Fiber Jar
+Graceful Charity
+Harpie's Feather Duster
+Imperial Order
+Last Turn
+Last Will
+Magical Scientist
+Makyura the Destructor
+Metamorphosis
+Mirage of Nightmare
+Monster Reborn
+Painful Choice
+Pot of Greed
+Raigeki
+Ring of Destruction
+Sinister Serpent
+Snatch Steal
+The Forceful Sentry
+Thousand-Eyes Restrict
+Time Seal
+Tribe-Infecting Virus
+Tsukuyomi
+Victory Dragon
+Witch of the Black Forest
+Yata-Garasu
+
+[Limited]
+Book of Moon
+Brain Control
+Breaker the Magical Warrior
+Call of the Haunted
+Card Destruction
+Card Trooper
+Ceasefire
+Chain Strike
+Crush Card Virus
+D.D. Warrior Lady
+Dark Magician of Chaos
+Destiny Hero - Disk Commander
+Dimension Fusion
+Elemental Hero Stratos
+Exodia the Forbidden One
+Fissure
+Future Fusion
+Giant Trunade
+Gold Sarcophagus
+Gravity Bind
+Green Baboon, Defender of the Forest
+Heavy Storm
+Left Arm of the Forbidden One
+Left Leg of the Forbidden One
+Level Limit - Area B
+Limiter Removal
+Mage Power
+Magic Cylinder
+Magical Stone Excavation
+Magician of Faith
+Marshmallon
+Megamorph
+Mind Crush
+Mirror Force
+Morphing Jar
+Mystical Space Typhoon
+Neo-Spacian Grand Mole
+Night Assailant
+Overload Fusion
+Premature Burial
+Right Arm of the Forbidden One
+Right Leg of the Forbidden One
+Sangan
+Scapegoat
+Smashing Ground
+Snipe Hunter
+Spirit Reaper
+Swords of Revealing Light
+The Transmigration Prophecy
+Torrential Tribute
+Trap Dustshoot
+Treeborn Frog
+Twin-Headed Behemoth
+Ultimate Offering
+United We Stand
+Wall of Revealing Light
+
+[Semi-Limited]
+Apprentice Magician
+Creature Swap
+Destiny Hero - Malicious
+Green Gadget
+Jinzo
+Manticore of Darkness
+Mask of Darkness
+Nobleman of Crossout
+Pot of Avarice
+Reckless Greed
+Red Gadget
+Reinforcement of the Army
+Royal Decree
+Yellow Gadget

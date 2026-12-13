@@ -1,0 +1,48 @@
+# RCP409 - Sand Vessel 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5045 Moisture Creature
+5880 Dark Magician of Chaos
+6176 The Creator
+6236 Sacred Phoenix of Nephthys
+7046 Neo-Parshath, the Sky Paladin
+6200 Fusilier Dragon, the Dual-Mode Beast
+6558 Gorz the Emissary of Darkness
+5928 Bitelon
+5964 Blowback Dragon
+5964 Blowback Dragon
+6550 White-Horned Dragon
+5023 Airknight Parshath
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+4054 Sangan
+5526 Spirit Reaper
+6000 Marshmallon
+6237 Hand of Nephthys
+4597 Morphing Jar
+6603 Treeborn Frog
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4818 Scapegoat
+4966 Premature Burial
+4910 Giant Trunade
+5530 Reasoning
+5530 Reasoning
+5530 Reasoning
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

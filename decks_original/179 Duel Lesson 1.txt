@@ -1,0 +1,48 @@
+# RCP179 - Duel Lesson 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4518 Cannon Soldier
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4054 Sangan
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+6314 Winged Kuriboh
+6000 Marshmallon
+6654 Dandylion
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4352 Ookazi
+6054 Level Limit - Area B
+4354 Swords of Revealing Light
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+5217 Lightning Vortex
+5290 Enchanted Arrow
+4818 Scapegoat
+4865 Just Desserts
+4956 Ceasefire
+4989 Call of the Haunted
+4887 Mirror Force
+5124 Magic Cylinder
+5620 Secret Barrel
+5620 Secret Barrel
+6359 Kozaky's Self-Destruct Button
+6359 Kozaky's Self-Destruct Button
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

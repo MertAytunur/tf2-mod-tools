@@ -1,0 +1,64 @@
+# RCP422 - Dark World 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Perfect Circle Monarch, place 5 at TROOP03 by jcvd93 (https://formatlibrary.com/decks/74651, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+5719 D.D. Warrior Lady
+5880 Dark Magician of Chaos
+7095 Destiny Hero - Disk Commander
+6756 Destiny Hero - Fear Monger
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+4758 Jinzo
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+5526 Spirit Reaper
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+4821 Card Destruction
+4900 Confiscation
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4910 Giant Trunade
+4891 Heavy Storm
+5498 Machine Duplication
+6511 Pot of Avarice
+4966 Premature Burial
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4898 Snatch Steal
+4989 Call of the Haunted
+4667 Crush Card Virus
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5005 Ring of Destruction
+5114 Torrential Tribute
+
+[extra]  # 15 cards
+6485 Cyber Blader
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+4174 Darkfire Dragon
+4300 Dragoness the Wicked Knight
+6264 Gatling Dragon
+6264 Gatling Dragon
+6265 King Dragun
+6126 Ojama King
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+6739 Super Vehicroid Jumbo Drill
+4785 The Last Warrior from Another Planet
+
+[side]  # 0 cards

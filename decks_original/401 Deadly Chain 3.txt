@@ -1,0 +1,48 @@
+# RCP401 - Deadly Chain 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+6417 Cyber Archfiend
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+5371 Fiber Jar
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4597 Morphing Jar
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+4871 Restructer Revolution
+4871 Restructer Revolution
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+6904 Chain Strike
+4352 Ookazi
+4352 Ookazi
+4352 Ookazi
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5738 Ojama Trio
+5738 Ojama Trio
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+4956 Ceasefire
+5005 Ring of Destruction
+5124 Magic Cylinder
+5448 Reckless Greed
+5448 Reckless Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

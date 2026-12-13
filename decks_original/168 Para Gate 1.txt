@@ -1,0 +1,51 @@
+# RCP168 - Para: Gate 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4418 Giga-Tech Wolf
+4418 Giga-Tech Wolf
+4418 Giga-Tech Wolf
+4518 Cannon Soldier
+4518 Cannon Soldier
+4518 Cannon Soldier
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+6273 Re-Fusion
+6273 Re-Fusion
+4856 Tribute to The Doomed
+4856 Tribute to The Doomed
+4821 Card Destruction
+6511 Pot of Avarice
+4966 Premature Burial
+4837 Polymerization
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+5129 Limiter Removal
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+4989 Call of the Haunted
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+
+[extra]  # 3 cards
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+
+[side]  # 0 cards

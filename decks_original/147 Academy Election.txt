@@ -1,0 +1,56 @@
+# RCP147 - Academy Election
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7121 Gravi-Crush Dragon
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6545 Rancer Dragonute
+6545 Rancer Dragonute
+4747 Lord of D.
+4747 Lord of D.
+4747 Lord of D.
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+5212 United We Stand
+4821 Card Destruction
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4966 Premature Burial
+6513 Branch!
+6513 Branch!
+6268 Swords of Concealing Light
+6268 Swords of Concealing Light
+4837 Polymerization
+4837 Polymerization
+5114 Torrential Tribute
+4667 Crush Card Virus
+5858 Dark Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+5341 Troop Dragon
+5341 Troop Dragon
+5341 Troop Dragon
+
+[extra]  # 6 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+6265 King Dragun
+6265 King Dragun
+6265 King Dragun
+
+[side]  # 0 cards

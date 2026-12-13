@@ -1,0 +1,50 @@
+# RCP323 - Pure Offense 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5768 Great Maju Garzett
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4663 Megamorph
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+6130 Hammer Shot
+6130 Hammer Shot
+5675 My Body as a Shield
+5675 My Body as a Shield
+4861 Solemn Judgment
+4861 Solemn Judgment
+5627 Final Attack Orders
+5627 Final Attack Orders
+5627 Final Attack Orders
+4988 Dust Tornado
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+6278 Threatening Roar
+6278 Threatening Roar
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

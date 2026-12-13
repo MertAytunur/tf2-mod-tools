@@ -1,0 +1,48 @@
+# RCP303 - Reason to Live 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6183 Element Saurus
+6183 Element Saurus
+6241 Element Doom
+6241 Element Doom
+6115 Element Dragon
+6115 Element Dragon
+6240 Element Valkyrie
+6240 Element Valkyrie
+6182 Element Magician
+6182 Element Magician
+6507 Familiar-Possessed - Aussa
+6507 Familiar-Possessed - Aussa
+6510 Familiar-Possessed - Wynn
+6510 Familiar-Possessed - Wynn
+6508 Familiar-Possessed - Eria
+6508 Familiar-Possessed - Eria
+6509 Familiar-Possessed - Hiita
+6509 Familiar-Possessed - Hiita
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5031 Injection Fairy Lily
+6343 Elemental Mistress Doriado
+6343 Elemental Mistress Doriado
+6343 Elemental Mistress Doriado
+6198 Fox Fire
+5752 Magical Dimension
+6350 Doriado's Blessing
+6350 Doriado's Blessing
+4354 Swords of Revealing Light
+4887 Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+6222 Fuh-Rin-Ka-Zan
+6222 Fuh-Rin-Ka-Zan
+6222 Fuh-Rin-Ka-Zan
+6168 Magician's Circle
+6168 Magician's Circle
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

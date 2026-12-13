@@ -1,0 +1,59 @@
+# RCP121 - Harpie Deck +
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Machine Beat, place 3 at USNC07 by Michael Bueno (https://formatlibrary.com/decks/24056, Format Library)
+
+[main]  # 41 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+4758 Jinzo
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+5526 Spirit Reaper
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 9 cards
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6264 Gatling Dragon
+5319 Ryu Senshi
+5319 Ryu Senshi
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

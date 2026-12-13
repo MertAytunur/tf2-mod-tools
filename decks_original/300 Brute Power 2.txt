@@ -1,0 +1,48 @@
+# RCP300 - Brute Power 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5871 Giga Gagagigo
+5316 Freed the Matchless General
+5316 Freed the Matchless General
+5759 Gagagigo
+5759 Gagagigo
+5759 Gagagigo
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5323 Exiled Force
+5323 Exiled Force
+5323 Exiled Force
+5318 Marauding Captain
+5318 Marauding Captain
+5318 Marauding Captain
+5769 Iron Blacksmith Kotetsu
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5905 Smashing Ground
+5330 The Warrior Returning Alive
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4310 Axe of Despair
+4310 Axe of Despair
+4966 Premature Burial
+4910 Giant Trunade
+5786 Falling Down
+4963 Nobleman of Crossout
+5213 Mage Power
+5675 My Body as a Shield
+5675 My Body as a Shield
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4956 Ceasefire
+5994 Draining Shield
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

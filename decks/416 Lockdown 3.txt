@@ -1,0 +1,65 @@
+# RCP416 - Lockdown 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Monarch, place 9 at SJCIND07 by Sergio Zamorano (https://formatlibrary.com/decks/3431, Format Library)
+
+[main]  # 41 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6663 Cyber Phoenix
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6201 Dekoichi the Battlechanted Locomotive
+6387 Drillroid
+6387 Drillroid
+4758 Jinzo
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5432 Book of Moon
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+5505 Enemy Controller
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+6511 Pot of Avarice
+4966 Premature Burial
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+4692 Widespread Ruin
+
+[extra]  # 15 cards
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+6204 Dark Blade the Dragon Knight
+6265 King Dragun
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+5319 Ryu Senshi
+
+[side]  # 0 cards

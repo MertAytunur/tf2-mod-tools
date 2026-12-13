@@ -1,0 +1,51 @@
+# RCP395 - Lost Message 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+5361 Kelbek
+5361 Kelbek
+5361 Kelbek
+7052 Gellenduo
+7052 Gellenduo
+7052 Gellenduo
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+5526 Spirit Reaper
+6000 Marshmallon
+6693 Herald of Green Light
+6693 Herald of Green Light
+6693 Herald of Green Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+6692 Herald of Purple Light
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4108 Mask of Darkness
+4108 Mask of Darkness
+6541 Magical Mallet
+6541 Magical Mallet
+5271 Spirit Message "I"
+5271 Spirit Message "I"
+5274 Spirit Message "L"
+5272 Spirit Message "N"
+5272 Spirit Message "N"
+5273 Spirit Message "A"
+5315 Double Snare
+4354 Swords of Revealing Light
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5224 Destiny Board
+5224 Destiny Board
+5224 Destiny Board
+4667 Crush Card Virus
+7010 The Transmigration Prophecy
+4886 Waboku
+4886 Waboku
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,49 @@
+# RCP053 - Maiden Sadness
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+5719 D.D. Warrior Lady
+4924 Shining Angel
+4924 Shining Angel
+4924 Shining Angel
+6000 Marshmallon
+5177 Maiden in Love
+5177 Maiden in Love
+5177 Maiden in Love
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+5178 Cupid Kiss
+5178 Cupid Kiss
+5178 Cupid Kiss
+5688 Magical Stone Excavation
+4898 Snatch Steal
+4818 Scapegoat
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4354 Swords of Revealing Light
+4966 Premature Burial
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5180 Happy Marriage
+5991 Solar Ray
+5991 Solar Ray
+5125 Solemn Wishes
+5125 Solemn Wishes
+5179 Defense Maiden
+5179 Defense Maiden
+5179 Defense Maiden
+4887 Mirror Force
+4989 Call of the Haunted
+5124 Magic Cylinder
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+5991 Solar Ray
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

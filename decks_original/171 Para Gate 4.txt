@@ -1,0 +1,53 @@
+# RCP171 - Para: Gate 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4380 Gate Guardian
+4378 Kazejin
+4378 Kazejin
+5703 Arsenal Summoner
+5703 Arsenal Summoner
+4518 Cannon Soldier
+4518 Cannon Soldier
+4930 Mystic Tomato
+4930 Mystic Tomato
+6259 Whirlwind Prodigy
+6259 Whirlwind Prodigy
+6257 The Dark - Hex-Sealed Fusion
+4923 Spear Cretin
+4923 Spear Cretin
+4923 Spear Cretin
+4891 Heavy Storm
+5236 Foolish Burial
+7001 Card Trader
+7001 Card Trader
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+5330 The Warrior Returning Alive
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4861 Solemn Judgment
+5125 Solemn Wishes
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4862 Magic Jammer
+4862 Magic Jammer
+4989 Call of the Haunted
+5608 Ante
+5608 Ante
+5608 Ante
+
+[extra]  # 3 cards
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+4376 Labyrinth Tank
+
+[side]  # 0 cards

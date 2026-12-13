@@ -1,0 +1,51 @@
+# RCP254 - Goblin Kingdom 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+5825 Coach Goblin
+5770 Goblin of Greed
+5770 Goblin of Greed
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5561 Goblin Zombie
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5586 Giant Orc
+5586 Giant Orc
+5586 Giant Orc
+5478 Toon Goblin Attack Force
+5478 Toon Goblin Attack Force
+5714 Blindly Loyal Goblin
+5714 Blindly Loyal Goblin
+5526 Spirit Reaper
+6096 Goblin Calligrapher
+5973 Goblin King
+5973 Goblin King
+5973 Goblin King
+5587 Second Goblin
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5985 Goblin Thief
+5985 Goblin Thief
+5350 Emergency Provisions
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+7138 Hard-sellin' Goblin
+7138 Hard-sellin' Goblin
+4949 Minor Goblin Official
+6625 Goblin Out of the Frying Pan
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+5627 Final Attack Orders
+5627 Final Attack Orders
+4988 Dust Tornado
+4988 Dust Tornado
+4951 DNA Surgery
+4951 DNA Surgery
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP423 - The Chaos 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+5902 Ryu Kokki
+5902 Ryu Kokki
+5902 Ryu Kokki
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+5762 Archfiend Soldier
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+7351 Phantom of Chaos
+4762 Reflect Bounder
+4762 Reflect Bounder
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4054 Sangan
+6000 Marshmallon
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5827 Chaos Necromancer
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+5128 Fairy Meteor Crush
+5128 Fairy Meteor Crush
+4969 Morphing Jar #2
+4876 Robbin' Goblin
+4262 D.D. Warrior
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

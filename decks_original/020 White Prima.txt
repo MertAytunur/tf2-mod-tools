@@ -1,0 +1,48 @@
+# RCP020 - White Prima
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7025 Ice Blizzard Master
+7025 Ice Blizzard Master
+7343 White Night Dragon
+7343 White Night Dragon
+6094 Neo Aqua Madoor
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+4219 Aqua Madoor
+4219 Aqua Madoor
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7197 Aquarian Alessa
+7197 Aquarian Alessa
+7208 Crystal Seer
+7208 Crystal Seer
+7208 Crystal Seer
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+3742 White Veil
+3742 White Veil
+3742 White Veil
+4803 Brain Control
+4803 Brain Control
+6999 Twister
+6999 Twister
+5752 Magical Dimension
+5752 Magical Dimension
+4966 Premature Burial
+5213 Mage Power
+6278 Threatening Roar
+6278 Threatening Roar
+5114 Torrential Tribute
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+5005 Ring of Destruction
+5124 Magic Cylinder
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP331 - Dead End 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6075 Necroface
+6075 Necroface
+6075 Necroface
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+4969 Morphing Jar #2
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+5834 Gren Maju Da Eiza
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+5526 Spirit Reaper
+4914 Banisher of the Light
+4914 Banisher of the Light
+4914 Banisher of the Light
+6000 Marshmallon
+4568 Needle Worm
+4568 Needle Worm
+4568 Needle Worm
+4597 Morphing Jar
+5663 Magical Merchant
+5663 Magical Merchant
+5663 Magical Merchant
+4909 Mystical Space Typhoon
+6707 Dimensional Fissure
+5850 Soul Absorption
+5850 Soul Absorption
+4821 Card Destruction
+4910 Giant Trunade
+4354 Swords of Revealing Light
+6161 Gold Sarcophagus
+6054 Level Limit - Area B
+6278 Threatening Roar
+6278 Threatening Roar
+6078 Return from the Different Dimension
+5134 Gravity Bind
+6682 Macro Cosmos
+6682 Macro Cosmos
+6682 Macro Cosmos
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,50 @@
+# RCP173 - Dox: Gate 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4372 Labyrinth Wall
+4372 Labyrinth Wall
+4372 Labyrinth Wall
+6886 Barrier Statue of the Drought
+6886 Barrier Statue of the Drought
+6886 Barrier Statue of the Drought
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+4080 Giant Soldier of Stone
+4108 Mask of Darkness
+4108 Mask of Darkness
+4891 Heavy Storm
+5755 Unity
+5755 Unity
+4909 Mystical Space Typhoon
+4856 Tribute to The Doomed
+4856 Tribute to The Doomed
+5355 Shrink
+5355 Shrink
+6642 Canyon
+6642 Canyon
+5840 Stumbling
+5840 Stumbling
+4821 Card Destruction
+5537 Terraforming
+5537 Terraforming
+6511 Pot of Avarice
+4966 Premature Burial
+5367 Silent Doom
+5367 Silent Doom
+6362 Rock Bombardment
+6362 Rock Bombardment
+5737 Staunch Defender
+5737 Staunch Defender
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

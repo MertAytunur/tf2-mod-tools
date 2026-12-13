@@ -1,0 +1,49 @@
+# RCP163 - Royal Trial
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Gravekeeper, place 5 at GXDS03 by Poire90 (https://formatlibrary.com/decks/88482, Format Library)
+
+[main]  # 40 cards
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+5517 Gravekeeper's Assailant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+7106 Gravekeeper's Commandant
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5512 Gravekeeper's Spear Soldier
+5511 Gravekeeper's Guard
+5520 A Cat of Ill Omen
+4054 Sangan
+6879 Snipe Hunter
+5533 Necrovalley
+5533 Necrovalley
+5533 Necrovalley
+5540 Royal Tribute
+5540 Royal Tribute
+5540 Royal Tribute
+4895 Upstart Goblin
+4895 Upstart Goblin
+5660 Tribe-Infecting Virus
+5432 Book of Moon
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+5905 Smashing Ground
+4963 Nobleman of Crossout
+4667 Crush Card Virus
+6284 Deck Devastation Virus
+6284 Deck Devastation Virus
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+7349 Dark Bribe
+7349 Dark Bribe
+5548 Rite of Spirit
+5548 Rite of Spirit
+4887 Mirror Force
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

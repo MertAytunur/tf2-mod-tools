@@ -1,0 +1,49 @@
+# RCP063 - Arcana Fate
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Perfect Circle Monarch, place 9 at SJCDUR07 by Bryan Rockenbach (https://formatlibrary.com/decks/24286, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+7095 Destiny Hero - Disk Commander
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+4758 Jinzo
+4434 Magician of Faith
+4597 Morphing Jar
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+4803 Brain Control
+6950 Destiny Draw
+6950 Destiny Draw
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4911 Painful Choice
+6511 Pot of Avarice
+4966 Premature Burial
+5328 Reinforcement of the Army
+4818 Scapegoat
+5905 Smashing Ground
+4989 Call of the Haunted
+4667 Crush Card Virus
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

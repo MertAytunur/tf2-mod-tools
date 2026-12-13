@@ -1,0 +1,50 @@
+# RCP112 - Blizzard Idol
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5881 Manticore of Darkness
+5881 Manticore of Darkness
+6033 Ghost Knight of Jackal
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+6960 Gene-Warped Warwolf
+5452 Exarion Universe
+5452 Exarion Universe
+5924 Winged Rhynos
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5810 Chiron the Mage
+5810 Chiron the Mage
+6195 Pitch-Black Warwolf
+6195 Pitch-Black Warwolf
+4751 Panther Warrior
+6421 Indomitable Fighter Lei Lei
+6421 Indomitable Fighter Lei Lei
+5769 Iron Blacksmith Kotetsu
+5769 Iron Blacksmith Kotetsu
+5505 Enemy Controller
+4891 Heavy Storm
+4932 Gaia Power
+4932 Gaia Power
+4663 Megamorph
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4818 Scapegoat
+5212 United We Stand
+5432 Book of Moon
+4310 Axe of Despair
+4966 Premature Burial
+4910 Giant Trunade
+5904 Stray Lambs
+5904 Stray Lambs
+6067 Curse of Anubis
+4988 Dust Tornado
+4988 Dust Tornado
+5857 Zero Gravity
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

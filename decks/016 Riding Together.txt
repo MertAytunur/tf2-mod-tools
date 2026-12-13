@@ -1,0 +1,64 @@
+# RCP016 - Riding Together
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Perfect Circle Monarch, place 2 at GXDS03 by OSV (https://formatlibrary.com/decks/88494, Format Library)
+
+[main]  # 40 cards
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+6390 Cyber Dragon
+6390 Cyber Dragon
+4054 Sangan
+5526 Spirit Reaper
+6603 Treeborn Frog
+5655 Breaker the Magical Warrior
+6756 Destiny Hero - Fear Monger
+6756 Destiny Hero - Fear Monger
+6784 Elemental Hero Stratos
+7095 Destiny Hero - Disk Commander
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4803 Brain Control
+5099 Soul Exchange
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+5505 Enemy Controller
+5505 Enemy Controller
+4342 Dark Hole
+4818 Scapegoat
+4667 Crush Card Virus
+4887 Mirror Force
+5114 Torrential Tribute
+4989 Call of the Haunted
+6279 Phoenix Wing Wind Blast
+
+[extra]  # 15 cards
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6734 Chimeratech Overdragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+
+[side]  # 0 cards

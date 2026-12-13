@@ -1,0 +1,49 @@
+# RCP124 - Justice Harpies
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Zombie, place 5 at GXDS03 by Ler_tattico (https://formatlibrary.com/decks/88493, Format Library)
+
+[main]  # 40 cards
+7340 Il Blud
+5902 Ryu Kokki
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+4915 Giant Rat
+4915 Giant Rat
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+4597 Morphing Jar
+4054 Sangan
+6879 Snipe Hunter
+5526 Spirit Reaper
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4803 Brain Control
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+5162 Creature Swap
+5162 Creature Swap
+4963 Nobleman of Crossout
+4860 Change of Heart
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+4988 Dust Tornado
+6279 Phoenix Wing Wind Blast
+4887 Mirror Force
+5114 Torrential Tribute
+4667 Crush Card Virus
+5446 Trap Dustshoot
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

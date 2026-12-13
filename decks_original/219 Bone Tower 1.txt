@@ -1,0 +1,64 @@
+# RCP219 - Bone Tower 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 50 cards
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+5956 Soul-Absorbing Bone Tower
+6037 Spirit Caller
+6037 Spirit Caller
+6037 Spirit Caller
+4160 Fire Reaper
+4160 Fire Reaper
+4160 Fire Reaper
+4015 Shadow Specter
+4015 Shadow Specter
+4015 Shadow Specter
+4554 Bone Mouse
+4554 Bone Mouse
+4554 Bone Mouse
+4030 Skull Servant
+4030 Skull Servant
+4030 Skull Servant
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+6341 King of the Skull Servants
+6941 Burial from a Different Dimension
+6901 Instant Fusion
+6901 Instant Fusion
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+4966 Premature Burial
+5367 Silent Doom
+5367 Silent Doom
+5367 Silent Doom
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+6066 Human-Wave Tactics
+7013 Birthright
+7013 Birthright
+7013 Birthright
+4794 Time Machine
+4794 Time Machine
+4794 Time Machine
+6544 The Grave of Enkindling
+6544 The Grave of Enkindling
+6544 The Grave of Enkindling
+6071 Soul Resurrection
+6071 Soul Resurrection
+6071 Soul Resurrection
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+4036 Zombie Warrior
+4036 Zombie Warrior
+4036 Zombie Warrior
+4221 Flame Ghost
+4221 Flame Ghost
+4221 Flame Ghost
+
+[side]  # 0 cards

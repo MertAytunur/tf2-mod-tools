@@ -1,0 +1,48 @@
+# RCP152 - Fairy Exam
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6249 Mecha-Dog Marron
+6249 Mecha-Dog Marron
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4054 Sangan
+6000 Marshmallon
+5877 Burning Algae
+5877 Burning Algae
+5877 Burning Algae
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+5520 A Cat of Ill Omen
+5520 A Cat of Ill Omen
+4108 Mask of Darkness
+4108 Mask of Darkness
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5743 Soul Taker
+5743 Soul Taker
+5743 Soul Taker
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+4966 Premature Burial
+4354 Swords of Revealing Light
+5151 Rain of Mercy
+5151 Rain of Mercy
+5151 Rain of Mercy
+7234 Gift Card
+7234 Gift Card
+7234 Gift Card
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+4694 Bad Reaction to Simochi
+6708 Life Equalizer
+4989 Call of the Haunted
+6249 Mecha-Dog Marron
+5520 A Cat of Ill Omen
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

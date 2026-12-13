@@ -1,0 +1,48 @@
+# RCP082 - Intangible Cloud
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7264 Cloudian - Eye of the Typhoon
+7264 Cloudian - Eye of the Typhoon
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+7266 Cloudian - Nimbusman
+6192 Tactical Espionage Expert
+7268 Cloudian - Poison Cloud
+7268 Cloudian - Poison Cloud
+7268 Cloudian - Poison Cloud
+5034 Kinetic Soldier
+7265 Cloudian - Ghost Fog
+7265 Cloudian - Ghost Fog
+7265 Cloudian - Ghost Fog
+7267 Cloudian - Sheep Cloud
+7267 Cloudian - Sheep Cloud
+7267 Cloudian - Sheep Cloud
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+7270 Summon Cloud
+7270 Summon Cloud
+7270 Summon Cloud
+5908 Salvage
+5908 Salvage
+4803 Brain Control
+7269 Diamond-Dust Cyclone
+6999 Twister
+4910 Giant Trunade
+7271 Lucky Cloud
+5114 Torrential Tribute
+6142 Spirit Barrier
+6142 Spirit Barrier
+4957 Light of Intervention
+4957 Light of Intervention
+4887 Mirror Force
+7272 Natural Disaster
+4939 Michizure
+4939 Michizure
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+7273 Rain Storm
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

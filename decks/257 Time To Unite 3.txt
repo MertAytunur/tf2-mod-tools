@@ -1,0 +1,49 @@
+# RCP257 - Time To Unite 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Stall Burn, place 5 at EUC07 by Björn Krause (https://formatlibrary.com/decks/24126, Format Library)
+
+[main]  # 40 cards
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4108 Mask of Darkness
+4108 Mask of Darkness
+4597 Morphing Jar
+5526 Spirit Reaper
+5882 Stealth Bird
+5882 Stealth Bird
+5882 Stealth Bird
+5432 Book of Moon
+4900 Confiscation
+6054 Level Limit - Area B
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+4354 Swords of Revealing Light
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+4956 Ceasefire
+5134 Gravity Bind
+5124 Magic Cylinder
+5106 Mask of Restrict
+5106 Mask of Restrict
+5106 Mask of Restrict
+4887 Mirror Force
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5298 Nightmare Wheel
+5005 Ring of Destruction
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

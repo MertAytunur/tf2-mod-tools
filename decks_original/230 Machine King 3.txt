@@ -1,0 +1,51 @@
+# RCP230 - Machine King 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+5804 Perfect Machine King
+4413 Machine King
+4413 Machine King
+4413 Machine King
+4419 Cyber Soldier
+5027 Robotic Knight
+5027 Robotic Knight
+5027 Robotic Knight
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4421 Mechanicalchaser
+4518 Cannon Soldier
+4518 Cannon Soldier
+4518 Cannon Soldier
+6590 Machine King Prototype
+6590 Machine King Prototype
+6590 Machine King Prototype
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+6181 Heavy Mech Support Platform
+5606 Autonomous Action Unit
+5606 Autonomous Action Unit
+4806 7 Completed
+4806 7 Completed
+4806 7 Completed
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+6129 Dark Factory of Mass Production
+6129 Dark Factory of Mass Production
+5129 Limiter Removal
+6227 Covering Fire
+6227 Covering Fire
+6521 Roll Out!
+6521 Roll Out!
+4794 Time Machine
+4794 Time Machine
+4664 Metalmorph
+4664 Metalmorph
+4989 Call of the Haunted
+6219 Rare Metalmorph
+6219 Rare Metalmorph
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

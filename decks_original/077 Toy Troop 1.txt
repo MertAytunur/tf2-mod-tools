@@ -1,0 +1,50 @@
+# RCP077 - Toy Troop 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+3740 Toy Emperor
+3740 Toy Emperor
+3740 Toy Emperor
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6815 Toy Magician
+6815 Toy Magician
+6815 Toy Magician
+5323 Exiled Force
+5323 Exiled Force
+5067 Rocket Warrior
+5067 Rocket Warrior
+5067 Rocket Warrior
+3739 Toy Soldier
+3739 Toy Soldier
+3739 Toy Soldier
+4891 Heavy Storm
+4898 Snatch Steal
+3741 Crowning of the Emperor
+3741 Crowning of the Emperor
+3741 Crowning of the Emperor
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5212 United We Stand
+5432 Book of Moon
+6511 Pot of Avarice
+4836 Trap Hole
+4836 Trap Hole
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+4804 Negate Attack
+4804 Negate Attack
+4956 Ceasefire
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5624 Adhesion Trap Hole
+5624 Adhesion Trap Hole
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,60 @@
+# RCP150 - Class Action C
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7196 Chthonian Emperor Dragon
+7196 Chthonian Emperor Dragon
+7196 Chthonian Emperor Dragon
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+6233 Divine Dragon Ragnarok
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+7017 Blizzard Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6118 Masked Dragon
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4821 Card Destruction
+4812 Graceful Charity
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4966 Premature Burial
+4354 Swords of Revealing Light
+4963 Nobleman of Crossout
+6782 Future Fusion
+5114 Torrential Tribute
+5544 Raigeki Break
+5544 Raigeki Break
+7013 Birthright
+7013 Birthright
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+4007 Blue-Eyes White Dragon
+
+[extra]  # 12 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+4386 Blue-Eyes Ultimate Dragon
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+5501 Dragon Master Knight
+6265 King Dragun
+6265 King Dragun
+6265 King Dragun
+
+[side]  # 0 cards

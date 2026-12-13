@@ -1,0 +1,48 @@
+# RCP052 - Maiden Engage
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5177 Maiden in Love
+5177 Maiden in Love
+5177 Maiden in Love
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+5955 The Unhappy Girl
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+4875 The Unhappy Maiden
+5719 D.D. Warrior Lady
+6000 Marshmallon
+5178 Cupid Kiss
+5178 Cupid Kiss
+5178 Cupid Kiss
+5180 Happy Marriage
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5179 Defense Maiden
+5179 Defense Maiden
+4992 Enchanted Javelin
+4992 Enchanted Javelin
+4992 Enchanted Javelin
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+4887 Mirror Force
+4989 Call of the Haunted
+5258 Dreamsprite
+5258 Dreamsprite
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+6457 Warrior Lady of the Wasteland
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

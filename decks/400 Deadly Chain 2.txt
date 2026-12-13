@@ -1,0 +1,49 @@
+# RCP400 - Deadly Chain 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Chain Burn, place 5 at UKNC07 by Mark Au (https://formatlibrary.com/decks/23955, Format Library)
+
+[main]  # 40 cards
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5496 Lava Golem
+5496 Lava Golem
+5496 Lava Golem
+4108 Mask of Darkness
+4108 Mask of Darkness
+4597 Morphing Jar
+5432 Book of Moon
+6904 Chain Strike
+6054 Level Limit - Area B
+4818 Scapegoat
+4354 Swords of Revealing Light
+6916 Accumulated Fortune
+5134 Gravity Bind
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5124 Magic Cylinder
+5738 Ojama Trio
+5738 Ojama Trio
+5738 Ojama Trio
+5448 Reckless Greed
+5448 Reckless Greed
+5005 Ring of Destruction
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+6278 Threatening Roar
+6278 Threatening Roar
+6278 Threatening Roar
+4886 Waboku
+4886 Waboku
+4886 Waboku
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

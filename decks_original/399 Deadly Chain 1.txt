@@ -1,0 +1,48 @@
+# RCP399 - Deadly Chain 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6558 Gorz the Emissary of Darkness
+5661 Des Koala
+5661 Des Koala
+5661 Des Koala
+5531 Dark Room of Nightmare
+4353 Tremendous Fire
+4353 Tremendous Fire
+4353 Tremendous Fire
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+5607 Poison of the Old Man
+6904 Chain Strike
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5216 Meteor of Destruction
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5614 Wave-Motion Cannon
+5210 Jar of Greed
+5210 Jar of Greed
+5210 Jar of Greed
+4865 Just Desserts
+4865 Just Desserts
+4865 Just Desserts
+5620 Secret Barrel
+5620 Secret Barrel
+5620 Secret Barrel
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6916 Accumulated Fortune
+6448 Dimension Wall
+6448 Dimension Wall
+6448 Dimension Wall
+5005 Ring of Destruction
+5124 Magic Cylinder
+5448 Reckless Greed
+5448 Reckless Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

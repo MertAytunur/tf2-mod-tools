@@ -1,0 +1,48 @@
+# RCP059 - Crystal Skill
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+7072 Crystal Beast Amber Mammoth
+6262 Rescue Cat
+6262 Rescue Cat
+6262 Rescue Cat
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7071 Crystal Beast Amethyst Cat
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7075 Crystal Beast Emerald Tortoise
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+7074 Crystal Beast Ruby Carbuncle
+4909 Mystical Space Typhoon
+4821 Card Destruction
+6511 Pot of Avarice
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+7079 Ancient City - Rainbow Ruins
+5350 Emergency Provisions
+5350 Emergency Provisions
+7124 Crystal Promise
+7073 Crystal Beacon
+7073 Crystal Beacon
+7073 Crystal Beacon
+7122 Crystal Blessing
+7122 Crystal Blessing
+7122 Crystal Blessing
+7080 Rare Value
+7080 Rare Value
+5134 Gravity Bind
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+4887 Mirror Force
+7010 The Transmigration Prophecy
+7010 The Transmigration Prophecy
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

@@ -1,0 +1,433 @@
+# Every NPC deck a Zombie / Trooper / Demise list (September 2007 legal)
+
+- 001 Elemental Hero: Apprentice Monarch (variety), Zombie list 24283
+- 002 Neo Spacians: Earth Beat (variety), Trooper list 23953
+- 003 Kings Omen: Macro Stun (variety), Zombie list 45799
+- 004 Hero Beatdown: Ocean Control (theme 0.36), Trooper list 23996
+- 005 Super Heroes: Trooper Burn (variety), Trooper list 2381
+- 006 Awesome Heroes: Trooper Hero (variety), Trooper list 24115
+- 007 Mighty Heroes: Trooper Monarch (variety), Trooper list 74654
+- 008 Powerful Heroes: Warrior (variety), Demise list 80548
+- 009 Great Heroes: Machine Beat (variety), Zombie list 24218
+- 010 Fantastic Heroes: Ocean Control (theme 0.27), Trooper list 23939
+- 011 Me and My Roids: Trooper Hero (variety), Trooper list 23961
+- 012 Awesome Roids: Perfect Circle Monarch (variety), Zombie list 24205
+- 013 A Single Roid: Trooper Monarch (variety), Trooper list 24179
+- 014 Tandem Bicycle: Machine Beat (variety), Trooper list 38471
+- 015 Two-Seater: Zombie (variety), Zombie list 24276
+- 016 Riding Together: Perfect Circle Monarch (variety), Zombie list 88494
+- 017 Cyber Angel: Trooper Hero (variety), Trooper list 24182
+- 018 Cyber Ritual: Machine Beat (variety), Trooper list 25316
+- 019 Queens Ritual: Perfect Circle Monarch (variety), Zombie list 45801
+- 020 White Prima: Trooper Monarch (variety), Trooper list 24047
+- 021 White Prima Rev: Gadget (variety), Zombie list 24269
+- 022 Cyber Beauty: Machine Beat (variety), Trooper list 2380
+- 023 Cyber Princess: Perfect Circle Monarch (variety), Zombie list 24232
+- 024 Cyber Fraulein: Trooper Hero (variety), Trooper list 24124
+- 025 Go VWXYZ: Zombie (variety), Zombie list 24277
+- 026 Go Ojama: Perfect Circle Monarch (variety), Zombie list 88485
+- 027 Chazz it Up: Trooper Monarch (variety), Trooper list 3417
+- 028 Romantic Chazz: Machine Beat (variety), Trooper list 24148
+- 029 White Chazz: Trooper Hero (variety), Trooper list 23963
+- 030 White Chazz Rev: Perfect Circle Monarch (variety), Zombie list 48173
+- 031 Love Chazz: Machine Beat (variety), Trooper list 75068
+- 032 Angry Chazz: Bazoo Return (variety), Zombie list 88472
+- 033 Dreamy Chazz: Perfect Circle Monarch (variety), Zombie list 24279
+- 034 Sad Chazz: Monarch (variety), Zombie list 24244
+- 035 Great Dinos: Trooper Monarch (variety), Trooper list 24150
+- 036 Super Dinos: Drain Burn (variety), Zombie list 24231
+- 037 Awesome Dinos: Machine Beat (variety), Trooper list 38483
+- 038 Garrr: Trooper Hero (variety), Trooper list 23964
+- 039 Check This Out: Zombie (variety), Zombie list 48175
+- 040 Dino Pair: Perfect Circle Monarch (variety), Zombie list 88479
+- 041 Shine on Dino: Gadget (variety), Zombie list 24275
+- 042 Destiny D: Machine Beat (variety), Trooper list 2885
+- 043 Fate D: Perfect Circle Monarch (theme 0.25), Zombie list 48192
+- 044 Lament D: Diamond Dude Turbo (theme 0.33), Zombie list 24212
+- 045 True Heroes: Perfect Circle Monarch (theme 0.26), Zombie list 24280
+- 046 Fear Heroes: Perfect Circle Monarch (variety), Zombie list 24281
+- 047 Cool Heroes: Monarch (variety), Trooper list 24048
+- 048 Maiden Kiss: Trooper Monarch (variety), Trooper list 23923
+- 049 Maiden Lipstick: Trooper Hero (variety), Trooper list 25319
+- 050 Maiden Touch: Bazoo Return (theme 0.29), Zombie list 24289
+- 051 Maiden Strike: Perfect Circle Monarch (variety), Zombie list 24284
+- 052 Maiden Engage: Machine Beat (variety), Trooper list 24180
+- 053 Maiden Sadness: Apprentice Monarch (variety), Zombie list 24270
+- 054 Crystal Beasts: Macro Stun (variety), Zombie list 48172
+- 055 Divine Crystal: Warrior (variety), Demise list 74526
+- 056 Crystal Miracle: Zombie (variety), Zombie list 24238
+- 057 Wild Crystal: Perfect Circle Monarch (variety), Zombie list 24285
+- 058 Crystal Ally: Trooper Hero (variety), Trooper list 24186
+- 059 Crystal Skill: Monarch (variety), Trooper list 23954
+- 060 Crystal Power: Trooper Monarch (variety), Trooper list 24042
+- 061 Crystal Era: Machine Beat (variety), Trooper list 24120
+- 062 Arcana Destiny: Drain Burn (variety), Zombie list 24206
+- 063 Arcana Fate: Perfect Circle Monarch (variety), Zombie list 24286
+- 064 Arcana Lament: Machine Beat (variety), Trooper list 74653
+- 065 Controlling Fate: Trooper Hero (variety), Trooper list 24166
+- 066 See the Light: Perfect Circle Monarch (variety), Zombie list 24290
+- 067 Mirror Power: Gadget (variety), Zombie list 24216
+- 068 Mirror Truth: Monarch (variety), Trooper list 24045
+- 069 Mirror Divinity: Monarch (theme 0.31), Trooper list 23981
+- 070 Mirror Guidance: Trooper Monarch (variety), Trooper list 67519
+- 071 Mirror Festival: Zombie (variety), Zombie list 24207
+- 072 Underworld: Machine Beat (theme 0.26), Trooper list 60975
+- 073 Underworld Rev: Machine Beat (variety), Trooper list 47286
+- 074 Underworld Forb: Perfect Circle Monarch (variety), Trooper list 75073
+- 075 Message to All: Baboon Burn (variety), Zombie list 48190
+- 076 Underworld Ult: Bazoo Return (variety), Trooper list 74650
+- 077 Toy Troop 1: Diamond Dude Turbo (variety), Trooper list 23940
+- 078 Toy Troop 2: Earth Beat (variety), Trooper list 24177
+- 079 Show Whos Boss: Trooper Burn (variety), Trooper list 24055
+- 080 Toy Troop 3: Trooper Hero (variety), Trooper list 24167
+- 081 Toy Troop 4: Perfect Circle Monarch (variety), Trooper list 67502
+- 082 Intangible Cloud: Machine Beat (variety), Trooper list 38481
+- 083 Blowing Cloud: Monarch (variety), Trooper list 23957
+- 084 Raging Cloud: Trooper Monarch (variety), Trooper list 3421
+- 085 Drifting Cloud: Perfect Circle Monarch (variety), Trooper list 47269
+- 086 Eye of the Cloud: Drain Burn (variety), Zombie list 24278
+- 087 Paleozoic Dragon: Machine Beat (variety), Trooper list 3418
+- 088 Mesozoic Dragon: Trooper Hero (variety), Trooper list 24129
+- 089 Cenozoic Dragon: Zombie (variety), Zombie list 24209
+- 090 Fossil Hunter: Perfect Circle Monarch (variety), Trooper list 2890
+- 091 Magnet Hunter: Monarch (variety), Trooper list 3426
+- 092 Volcanic Blast: Volcanic Monarch (theme 0.29), Zombie list 48188
+- 093 Volcanic Cannon: Volcanic Monarch (theme 0.27), Zombie list 24239
+- 094 Everlasting Fire: Trooper Monarch (variety), Trooper list 24097
+- 095 Volcanic Vulcan: Machine Beat (variety), Trooper list 24181
+- 096 Volcanic Burst: Volcanic Monarch (theme 0.26), Zombie list 48188
+- 097 Snake Impaction: Gadget (variety), Zombie list 24217
+- 098 Snake Bite: Perfect Circle Monarch (variety), Trooper list 23922
+- 099 The Final Battle: Trooper Hero (variety), Trooper list 24058
+- 100 Snake Abundance: Machine Beat (variety), Trooper list 24164
+- 101 Intro Level: Perfect Circle Monarch (variety), Trooper list 67497
+- 102 Advanced Level: Six Samurai (variety), Zombie list 48185
+- 103 Practical Level: Monarch (variety), Trooper list 24189
+- 104 Reform Level: Trooper Monarch (variety), Trooper list 23956
+- 105 Enlightenment: Zombie (variety), Zombie list 88476
+- 106 Middle Ages: Trooper Hero (variety), Trooper list 24096
+- 107 Dark Ages: Perfect Circle Monarch (variety), Trooper list 60973
+- 108 Ancient Power: Gadget (theme 0.41), Trooper list 24039
+- 109 Duel Exam Admin.: Machine Beat (variety), Trooper list 24165
+- 110 Teacher Loyalty: Drain Burn (variety), Zombie list 24210
+- 111 Blizzard Boy: Perfect Circle Monarch (variety), Trooper list 25318
+- 112 Blizzard Idol: Machine Beat (variety), Trooper list 24122
+- 113 Blizzard Prince: Monarch (variety), Trooper list 24193
+- 114 Romance Teacher: Trooper Monarch (variety), Trooper list 23929
+- 115 Darkness: Trooper Hero (variety), Trooper list 23965
+- 116 Draw: Perfect Circle Monarch (variety), Trooper list 24040
+- 117 Draw Again: Apprentice Monarch (variety), Zombie list 24228
+- 118 Draw More: Bazoo Return (variety), Demise list 23874
+- 119 Natural Draw: Diamond Dude Turbo (variety), Demise list 23882
+- 120 Harpie Deck: Gadget (variety), Trooper list 23952
+- 121 Harpie Deck: Machine Beat (variety), Trooper list 24056
+- 122 Harpie Deck: Macro Stun (variety), Zombie list 24243
+- 123 Rescue Alexis: Warrior (variety), Demise list 46383
+- 124 Justice Harpies: Zombie (variety), Zombie list 88493
+- 125 Mark of Defeat: Perfect Circle Monarch (variety), Trooper list 23962
+- 126 Wound of Defeat: Baboon Burn (theme 0.28), Trooper list 60964
+- 127 Plague of Defeat: Trooper Hero (variety), Trooper list 23926
+- 128 Rescue Alexis: Monarch (variety), Trooper list 24197
+- 129 Hunks of Justice: Trooper Monarch (variety), Trooper list 3427
+- 130 Cmon Master: Machine Beat (variety), Trooper list 24041
+- 131 Please Master: Perfect Circle Monarch (variety), Trooper list 74659
+- 132 Sorry Master: Drain Burn (variety), Zombie list 24291
+- 133 Fusion Magic: Machine Beat (variety), Trooper list 3419
+- 134 Energy Shock: Perfect Circle Monarch (variety), Trooper list 67504
+- 135 Energy Impact: Trooper Hero (variety), Trooper list 23927
+- 136 Energy Strike: Zombie (variety), Zombie list 24282
+- 137 Revival Tribute: Monarch (variety), Trooper list 23938
+- 138 Starting to Duel: Stall Burn (theme 0.38), Trooper list 24126
+- 139 Learning to Duel: Stall Burn (theme 0.44), Trooper list 23958
+- 140 A New Duelist: Stall Burn (theme 0.41), Trooper list 24174
+- 141 D.D.G.: Trooper Monarch (variety), Trooper list 3428
+- 142 Toon D.D.G.: Six Samurai (variety), Trooper list 67522
+- 143 Doom D.D.G.: Perfect Circle Monarch (variety), Trooper list 25312
+- 144 Lords Edict A: Machine Beat (variety), Trooper list 74664
+- 145 Lords Edict AA: Trooper Hero (variety), Trooper list 3424
+- 146 Lords Edict AAA: Perfect Circle Monarch (variety), Trooper list 23924
+- 147 Academy Election: Gadget (variety), Trooper list 24168
+- 148 Class Action A: Machine Beat (variety), Trooper list 67499
+- 149 Class Action B: Monarch (variety), Trooper list 23941
+- 150 Class Action C: Trooper Monarch (variety), Trooper list 3431
+- 151 Take Over Bid: Perfect Circle Monarch (variety), Trooper list 23925
+- 152 Fairy Exam: Zombie (variety), Zombie list 24241
+- 153 Fairy Treatment: Trooper Hero (variety), Trooper list 3429
+- 154 Fairy Operation: Zombie (theme 0.45), Zombie list 24287
+- 155 Recipe of Love: Machine Beat (variety), Trooper list 3422
+- 156 Risk it All: Drain Burn (variety), Zombie list 24271
+- 157 Sink or Swim: Perfect Circle Monarch (variety), Trooper list 74651
+- 158 Hit or Miss: Monarch (variety), Trooper list 23948
+- 159 Second Chance: Trooper Monarch (variety), Trooper list 24192
+- 160 Royal Guard: Gravekeeper (theme 0.28), Zombie list 88482
+- 161 Royal Axe: Gravekeeper (theme 0.43), Zombie list 88482
+- 162 Royal Fury: Gravekeeper (theme 0.38), Zombie list 88482
+- 163 Royal Trial: Gravekeeper (theme 0.33), Zombie list 88482
+- 164 Shadow Duelist: Machine Beat (variety), Trooper list 24183
+- 165 Titan Next: Perfect Circle Monarch (variety), Trooper list 74657
+- 166 Titan Final: Baboon Burn (variety), Trooper list 47266
+- 167 Titan Revenge: Bazoo Return (variety), Demise list 23903
+- 168 Para Gate 1: Diamond Dude Turbo (variety), Demise list 23915
+- 169 Para Gate 2: Earth Beat (variety), Demise list 74523
+- 170 Para Gate 3: Diamond Dude Turbo (theme 0.29), Demise list 23875
+- 171 Para Gate 4: Trooper Burn (variety), Trooper list 24173
+- 172 Dox Gate 1: Trooper Hero (variety), Trooper list 24195
+- 173 Dox Gate 2: Perfect Circle Monarch (variety), Trooper list 67516
+- 174 Dox Gate 3: Machine Beat (variety), Trooper list 24184
+- 175 Dox Gate 4: Zombie (variety), Zombie list 24288
+- 176 Taking Control 1: Monarch (variety), Demise list 23899
+- 177 Taking Control 2: Trooper Monarch (variety), Trooper list 24194
+- 178 Taking Control 3: Gadget (variety), Trooper list 23982
+- 179 Duel Lesson 1: Chain Burn (theme 0.28), Trooper list 23955
+- 180 Duel Lesson 2: Perfect Circle Monarch (variety), Trooper list 67520
+- 181 Duel Lesson 3: Trooper Hero (variety), Trooper list 24196
+- 182 The Legends 1: Machine Beat (variety), Trooper list 24185
+- 183 The Legends 2: Six Samurai (variety), Trooper list 47273
+- 184 The Legends 3: Perfect Circle Monarch (variety), Trooper list 3420
+- 185 Hold Ambition 1: Drain Burn (variety), Zombie list 24272
+- 186 Hold Ambition 2: Machine Beat (variety), Trooper list 24169
+- 187 Hold Ambition 3: Monarch (variety), Demise list 23902
+- 188 Voltanis 1: Trooper Monarch (variety), Trooper list 24170
+- 189 Voltanis 2: Trooper Hero (variety), Trooper list 24172
+- 190 Voltanis 3: Perfect Circle Monarch (variety), Trooper list 3423
+- 191 Great Ritual 1: Apprentice Monarch (variety), Trooper list 23930
+- 192 Great Ritual 2: Macro Stun (variety), Trooper list 74665
+- 193 Great Ritual 3: Stall Burn (variety), Trooper list 23936
+- 194 Back to Basics 1: Warrior (variety), Demise list 23881
+- 195 Back to Basics 2: Zombie (variety), Zombie list 24268
+- 196 Back to Basics 3: Machine Beat (variety), Trooper list 24125
+- 197 Mushroom Man 1: Perfect Circle Monarch (variety), Trooper list 24144
+- 198 Mushroom Man 2: Trooper Hero (variety), Trooper list 24178
+- 199 Mushroom Man 3: Monarch (variety), Demise list 23885
+- 200 Mushroom Man 4: Trooper Monarch (variety), Trooper list 24175
+- 201 Heroine Battle 1: Perfect Circle Monarch (variety), Trooper list 24044
+- 202 Heroine Battle 2: Machine Beat (variety), Trooper list 24057
+- 203 Heroine Battle 3: Gadget (variety), Demise list 23887
+- 204 Always Vanilla 1: Perfect Circle Monarch (variety), Trooper list 24046
+- 205 Always Vanilla 2: Zombie (variety), Zombie list 24213
+- 206 Always Vanilla 3: Trooper Hero (variety), Trooper list 24099
+- 207 Great Axe 1: Machine Beat (variety), Trooper list 24190
+- 208 Great Axe 2: Drain Burn (variety), Zombie list 24274
+- 209 Great Axe 3: Monarch (variety), Demise list 23886
+- 210 Queen Perfume 1: Trooper Monarch (variety), Trooper list 24100
+- 211 Queen Perfume 2: Perfect Circle Monarch (variety), Trooper list 23980
+- 212 Queen Perfume 3: Bazoo Return (variety), Demise list 23879
+- 213 Exiled Forever 1: Diamond Dude Turbo (variety), Demise list 23904
+- 214 Exiled Forever 2: Machine Beat (variety), Trooper list 24101
+- 215 Exiled Forever 3: Perfect Circle Monarch (variety), Trooper list 3430
+- 216 Royal Suite 1: Trooper Hero (variety), Trooper list 24109
+- 217 Royal Suite 2: Six Samurai (variety), Trooper list 24043
+- 218 Royal Suite 3: Machine Beat (variety), Trooper list 24102
+- 219 Bone Tower 1: Monarch (variety), Demise list 23877
+- 220 Bone Tower 2: Trooper Monarch (variety), Trooper list 23994
+- 221 Bone Tower 3: Perfect Circle Monarch (variety), Trooper list 24171
+- 222 Unknown Chaos 1: Zombie (variety), Zombie list 24227
+- 223 Unknown Chaos 2: Trooper Hero (variety), Trooper list 23995
+- 224 Unknown Chaos 3: Perfect Circle Monarch (variety), Trooper list 24105
+- 225 Goe Goes Words 1: Machine Beat (variety), Trooper list 24103
+- 226 Goe Goes Words 2: Gadget (variety), Demise list 23878
+- 227 Goe Goes Words 3: Drain Burn (variety), Trooper list 3416
+- 228 Machine King 1: Monarch (variety), Demise list 23918
+- 229 Machine King 2: Trooper Monarch (variety), Trooper list 24000
+- 230 Machine King 3: Perfect Circle Monarch (variety), Trooper list 23999
+- 231 Royal Purple 1: Machine Beat (variety), Trooper list 23998
+- 232 Royal Purple 2: Trooper Hero (variety), Trooper list 23997
+- 233 Royal Purple 3: Perfect Circle Monarch (variety), Trooper list 24023
+- 234 Solar Assault 1: Zombie (variety), Zombie list 24229
+- 235 Solar Assault 2: Machine Beat (variety), Demise list 69596
+- 236 Solar Assault 3: Monarch (variety), Demise list 23919
+- 237 Being Released 1: Trooper Monarch (variety), Demise list 23884
+- 238 Being Released 2: Perfect Circle Monarch (variety), Demise list 46381
+- 239 Being Released 3: Relinquished (theme 0.30), Demise list 46374
+- 240 The Criosphinx 1: Drain Burn (theme 0.27), Trooper list 2145
+- 241 The Criosphinx 2: Drain Burn (theme 0.27), Trooper list 25306
+- 242 The Criosphinx 3: Trooper Hero (variety), Demise list 23916
+- 243 The Labyrinth 1: Machine Beat (variety), Demise list 46377
+- 244 The Labyrinth 2: Perfect Circle Monarch (variety), Demise list 46384
+- 245 The Labyrinth 3: Apprentice Monarch (variety), Zombie list 24283
+- 246 Masked Army 1: Baboon Burn (variety), Zombie list 48190
+- 247 Masked Army 2: Bazoo Return (variety), Zombie list 88472
+- 248 Masked Army 3: Diamond Dude Turbo (variety), Zombie list 24212
+- 249 The Metals 1: Drain Burn (variety), Zombie list 24231
+- 250 The Metals 2: Earth Beat (variety), Trooper list 23953
+- 251 The Metals 3: Gadget (variety), Zombie list 24269
+- 252 Goblin Kingdom 1: Machine Beat (variety), Zombie list 24218
+- 253 Goblin Kingdom 2: Macro Stun (variety), Zombie list 45799
+- 254 Goblin Kingdom 3: Monarch (variety), Demise list 23905
+- 255 Time To Unite 1: Perfect Circle Monarch (variety), Zombie list 24205
+- 256 Time To Unite 2: Six Samurai (variety), Demise list 69598
+- 257 Time To Unite 3: Stall Burn (variety), Trooper list 24126
+- 258 Time To Unite 4: Trooper Burn (variety), Trooper list 2381
+- 259 Six Samurai 1: Six Samurai (theme 0.28), Demise list 46386
+- 260 Six Samurai 2: Six Samurai (theme 0.36), Demise list 23888
+- 261 Six Samurai 3: Six Samurai (theme 0.39), Zombie list 48185
+- 262 Queens Era 1: Trooper Hero (variety), Trooper list 24115
+- 263 Queens Era 2: Trooper Monarch (variety), Trooper list 74654
+- 264 Queens Era 3: Warrior (variety), Demise list 80548
+- 265 Dragon Warrior 1: Zombie (variety), Zombie list 24276
+- 266 Dragon Warrior 2: Perfect Circle Monarch (variety), Zombie list 88494
+- 267 Dragon Warrior 3: Machine Beat (variety), Trooper list 38471
+- 268 Revolution 1: Trooper Hero (variety), Trooper list 23961
+- 269 Revolution 2: Perfect Circle Monarch (variety), Zombie list 45801
+- 270 Revolution 3: Monarch (variety), Demise list 23910
+- 271 Summer Melody 1: Trooper Monarch (variety), Trooper list 24179
+- 272 Summer Melody 2: Machine Beat (variety), Trooper list 25316
+- 273 Summer Melody 3: Zombie (variety), Zombie list 24277
+- 274 Tightrope 1: Perfect Circle Monarch (variety), Zombie list 24232
+- 275 Tightrope 2: Trooper Hero (variety), Trooper list 24182
+- 276 Tightrope 3: Machine Beat (variety), Trooper list 2380
+- 277 Fusion Utopia 1: Perfect Circle Monarch (variety), Zombie list 88485
+- 278 Fusion Utopia 2: Monarch (variety), Demise list 23890
+- 279 Fusion Utopia 3: Trooper Monarch (variety), Trooper list 24047
+- 280 Trinity 1: Drain Burn (variety), Zombie list 24206
+- 281 Trinity 2: Gadget (variety), Zombie list 24275
+- 282 Trinity 3: Machine Beat (variety), Trooper list 24148
+- 283 Trinity 4: Perfect Circle Monarch (variety), Zombie list 48173
+- 284 Body Blast 1: Trooper Hero (variety), Trooper list 24124
+- 285 Body Blast 2: Zombie (variety), Zombie list 48175
+- 286 Body Blast 3: Perfect Circle Monarch (variety), Zombie list 24279
+- 287 Magic Essence 1: Monarch (variety), Zombie list 24244
+- 288 Magic Essence 2: Trooper Monarch (variety), Trooper list 3417
+- 289 Magic Essence 3: Machine Beat (variety), Trooper list 75068
+- 290 Burning Away 1: Six Samurai (variety), Trooper list 67522
+- 291 Burning Away 2: Trooper Hero (variety), Trooper list 23963
+- 292 Burning Away 3: Perfect Circle Monarch (variety), Zombie list 88479
+- 293 Legendary Town 1: Machine Beat (variety), Trooper list 38483
+- 294 Legendary Town 2: Bazoo Return (variety), Zombie list 24289
+- 295 Legendary Town 3: Diamond Dude Turbo (variety), Trooper list 23940
+- 296 The Mausoleum 1: Perfect Circle Monarch (variety), Zombie list 48192
+- 297 The Mausoleum 2: Monarch (variety), Trooper list 24048
+- 298 The Mausoleum 3: Trooper Monarch (variety), Trooper list 24150
+- 299 Brute Power 1: Drain Burn (variety), Zombie list 24278
+- 300 Brute Power 2: Machine Beat (variety), Trooper list 2885
+- 301 Brute Power 3: Trooper Hero (variety), Trooper list 23964
+- 302 Reason to Live 1: Zombie (variety), Zombie list 24238
+- 303 Reason to Live 2: Perfect Circle Monarch (variety), Zombie list 24280
+- 304 Reason to Live 3: Gadget (variety), Zombie list 24216
+- 305 Cycle of Life 1: Machine Beat (variety), Trooper list 24180
+- 306 Cycle of Life 2: Perfect Circle Monarch (variety), Zombie list 24281
+- 307 Cycle of Life 3: Monarch (variety), Trooper list 23954
+- 308 Flying Fairies 1: Trooper Monarch (variety), Trooper list 23923
+- 309 Flying Fairies 2: Trooper Hero (variety), Trooper list 25319
+- 310 Flying Fairies 3: Perfect Circle Monarch (variety), Zombie list 24284
+- 311 Down the Hall 1: Machine Beat (variety), Trooper list 24120
+- 312 Down the Hall 2: Apprentice Monarch (variety), Zombie list 24270
+- 313 Down the Hall 3: Macro Stun (variety), Zombie list 48172
+- 314 Old Turtle 1: Stall Burn (variety), Trooper list 23958
+- 315 Old Turtle 2: Warrior (variety), Demise list 74526
+- 316 Old Turtle 3: Zombie (variety), Zombie list 24207
+- 317 Defiant Ones 1: Perfect Circle Monarch (variety), Zombie list 24285
+- 318 Defiant Ones 2: Trooper Hero (variety), Trooper list 24186
+- 319 Defiant Ones 3: Monarch (variety), Trooper list 24045
+- 320 Pure Offense 1: Trooper Monarch (variety), Trooper list 24042
+- 321 Pure Offense 2: Machine Beat (variety), Trooper list 74653
+- 322 Pure Offense 3: Drain Burn (variety), Zombie list 24210
+- 323 Pure Offense 4: Perfect Circle Monarch (variety), Zombie list 24286
+- 324 The Countdown 1: Six Samurai (variety), Trooper list 47273
+- 325 The Countdown 2: Machine Beat (variety), Trooper list 60975
+- 326 The Countdown 3: Trooper Hero (variety), Trooper list 24166
+- 327 Limited Fun 1: Perfect Circle Monarch (variety), Zombie list 24290
+- 328 Limited Fun 2: Gadget (variety), Zombie list 24217
+- 329 Limited Fun 3: Monarch (variety), Trooper list 23981
+- 330 Dead End 1: Trooper Monarch (variety), Trooper list 67519
+- 331 Dead End 2: Gren Maju Turbo (theme 0.29), Trooper list 43263
+- 332 Dead End 3: Gren Maju Turbo (theme 0.27), Trooper list 43263
+- 333 Rough Lands 1: Zombie (variety), Zombie list 24209
+- 334 Rough Lands 2: Machine Beat (variety), Trooper list 47286
+- 335 Rough Lands 3: Perfect Circle Monarch (variety), Trooper list 75073
+- 336 Burning Flame 1: Baboon Burn (variety), Trooper list 60964
+- 337 Burning Flame 2: Bazoo Return (variety), Trooper list 74650
+- 338 Burning Flame 3: Chain Burn (variety), Trooper list 23942
+- 339 Surging Waves 1: Diamond Dude Turbo (variety), Demise list 23882
+- 340 Surging Waves 2: Earth Beat (variety), Trooper list 24177
+- 341 Surging Waves 3: Trooper Burn (variety), Trooper list 24055
+- 342 Empty Darkness 1: Trooper Hero (variety), Trooper list 24167
+- 343 Empty Darkness 2: Perfect Circle Monarch (variety), Trooper list 67502
+- 344 Empty Darkness 3: Machine Beat (variety), Trooper list 38481
+- 345 Ruling Light 1: Monarch (variety), Trooper list 23957
+- 346 Ruling Light 2: Trooper Monarch (variety), Trooper list 3421
+- 347 Ruling Light 3: Perfect Circle Monarch (variety), Trooper list 47269
+- 348 Vanity Deck 1: Drain Burn (variety), Zombie list 24291
+- 349 Vanity Deck 2: Machine Beat (variety), Trooper list 3418
+- 350 Vanity Deck 3: Trooper Hero (variety), Trooper list 24129
+- 351 Super Strength 1: Zombie (variety), Zombie list 88476
+- 352 Super Strength 2: Perfect Circle Monarch (variety), Trooper list 2890
+- 353 Super Strength 3: Monarch (variety), Trooper list 3426
+- 354 Aliens 1: Trooper Monarch (variety), Trooper list 24097
+- 355 Aliens 2: Machine Beat (variety), Trooper list 24181
+- 356 Aliens 3: Gadget (variety), Trooper list 24039
+- 357 Aliens 4: Perfect Circle Monarch (variety), Trooper list 23922
+- 358 The Storm 1: Trooper Hero (variety), Trooper list 24058
+- 359 The Storm 2: Machine Beat (variety), Trooper list 24164
+- 360 The Storm 3: Perfect Circle Monarch (variety), Trooper list 67497
+- 361 The Storm 4: Six Samurai (variety), Trooper list 24043
+- 362 Bare Strength 1: Rat Toolbox (theme 0.42), Trooper list 23951
+- 363 Bare Strength 2: Rat Toolbox (theme 0.37), Demise list 23921
+- 364 Bare Strength 3: Rat Toolbox (theme 0.38), Trooper list 23951
+- 365 A Bugs World 1: Monarch (variety), Trooper list 24189
+- 366 A Bugs World 2: Trooper Monarch (variety), Trooper list 23956
+- 367 A Bugs World 3: Zombie (variety), Zombie list 88493
+- 368 A Bugs World 4: Trooper Hero (variety), Trooper list 24096
+- 369 Merry Go Round 1: Perfect Circle Monarch (variety), Trooper list 60973
+- 370 Merry Go Round 2: Machine Beat (variety), Trooper list 24165
+- 371 Merry Go Round 3: Drain Burn (variety), Zombie list 24271
+- 372 Merry Go Round 4: Perfect Circle Monarch (variety), Trooper list 25318
+- 373 Raging Wind 1: Machine Beat (variety), Trooper list 24122
+- 374 Raging Wind 2: Monarch (variety), Trooper list 24193
+- 375 Raging Wind 3: Trooper Monarch (variety), Trooper list 23929
+- 376 Emperors Team 1: Monarch (theme 0.36), Trooper list 24197
+- 377 Emperors Team 2: Monarch (theme 0.34), Trooper list 23938
+- 378 Emperors Team 3: Gren Maju Turbo (theme 0.32), Trooper list 43263
+- 379 Emperors Team 4: Monarch (theme 0.31), Trooper list 23941
+- 380 Black Flame 1: Trooper Hero (variety), Trooper list 23965
+- 381 Black Flame 2: Perfect Circle Monarch (variety), Trooper list 24040
+- 382 Black Flame 3: Apprentice Monarch (variety), Zombie list 24228
+- 383 Black Flame 4: Bazoo Return (variety), Demise list 23874
+- 384 Recovery Waltz 1: Diamond Dude Turbo (variety), Demise list 23915
+- 385 Recovery Waltz 2: Gadget (variety), Trooper list 23952
+- 386 Recovery Waltz 3: Machine Beat (variety), Trooper list 24056
+- 387 Recovery Waltz 4: Macro Stun (variety), Zombie list 24243
+- 388 I love T-Rex 1: Stall Burn (variety), Trooper list 24174
+- 389 I love T-Rex 2: Warrior (variety), Demise list 46383
+- 390 I love T-Rex 3: Zombie (variety), Zombie list 24282
+- 391 I love T-Rex 4: Perfect Circle Monarch (variety), Trooper list 23962
+- 392 I love T-Rex 5: Trooper Hero (variety), Trooper list 23926
+- 393 Lost Message 1: Monarch (variety), Trooper list 23948
+- 394 Lost Message 2: Trooper Monarch (variety), Trooper list 3427
+- 395 Lost Message 3: Machine Beat (variety), Trooper list 24041
+- 396 Dark Shogun 1: Perfect Circle Monarch (variety), Trooper list 74659
+- 397 Dark Shogun 2: Drain Burn (variety), Zombie list 24272
+- 398 Dark Shogun 3: Machine Beat (variety), Trooper list 3419
+- 399 Deadly Chain 1: Chain Burn (theme 0.52), Demise list 23901
+- 400 Deadly Chain 2: Chain Burn (theme 0.48), Trooper list 23955
+- 401 Deadly Chain 3: Chain Burn (theme 0.37), Trooper list 23942
+- 402 Go My Angel 1: Perfect Circle Monarch (variety), Trooper list 67504
+- 403 Go My Angel 2: Trooper Hero (variety), Trooper list 23927
+- 404 Go My Angel 3: Zombie (variety), Zombie list 24241
+- 405 Enter the Gate 1: Monarch (variety), Demise list 23899
+- 406 Enter the Gate 2: Trooper Beast (theme 0.26), Trooper list 2144
+- 407 Enter the Gate 3: Trooper Monarch (variety), Trooper list 3428
+- 408 Sand Vessel 1: Six Samurai (variety), Demise list 69598
+- 409 Sand Vessel 2: Perfect Circle Monarch (variety), Trooper list 25312
+- 410 Sand Vessel 3: Machine Beat (variety), Trooper list 74664
+- 411 Undersea Jewel 1: Trooper Hero (variety), Trooper list 3424
+- 412 Undersea Jewel 2: Perfect Circle Monarch (variety), Trooper list 23924
+- 413 Undersea Jewel 3: Gadget (variety), Trooper list 24168
+- 414 Lockdown 1: Machine Beat (variety), Trooper list 67499
+- 415 Lockdown 2: Monarch (variety), Demise list 23902
+- 416 Lockdown 3: Trooper Monarch (variety), Trooper list 3431
+- 417 Super Kaiba 1: Perfect Circle Monarch (variety), Trooper list 23925
+- 418 Super Kaiba 2: Zombie (variety), Zombie list 24287
+- 419 Super Kaiba 3: Trooper Hero (variety), Trooper list 3429
+- 420 Dark World 1: Machine Beat (variety), Trooper list 3422
+- 421 Dark World 2: Drain Burn (variety), Zombie list 24274
+- 422 Dark World 3: Perfect Circle Monarch (variety), Trooper list 74651
+- 423 The Chaos 1: Monarch (variety), Demise list 23885
+- 424 The Chaos 2: Trooper Monarch (variety), Trooper list 24192
+- 425 The Chaos 3: Machine Beat (variety), Trooper list 24183
+- 426 2006 Deck 1: Perfect Circle Monarch (variety), Trooper list 74657
+- 427 2007 Deck 2: Baboon Burn (variety), Trooper list 47266
+- 428 2008 Deck 3: Bazoo Return (variety), Demise list 23903
+- 429 White Fairy 1: Chain Burn (variety), Demise list 23901
+- 430 White Fairy 2: Diamond Dude Turbo (variety), Demise list 23875
+- 431 White Fairy 3: Earth Beat (variety), Demise list 74523

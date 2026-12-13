@@ -1,0 +1,59 @@
+# RCP027 - Chazz it Up
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+5860 Chaos Emperor Dragon - Envoy of the End
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6200 Fusilier Dragon, the Dual-Mode Beast
+6390 Cyber Dragon
+6390 Cyber Dragon
+6879 Snipe Hunter
+6879 Snipe Hunter
+6879 Snipe Hunter
+5526 Spirit Reaper
+6000 Marshmallon
+5811 Ojama Yellow
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+5812 Ojama Black
+4891 Heavy Storm
+6470 Ojamagic
+6470 Ojamagic
+6470 Ojamagic
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5788 Final Countdown
+5788 Final Countdown
+5788 Final Countdown
+4818 Scapegoat
+4821 Card Destruction
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+5276 Fusion Gate
+5276 Fusion Gate
+5539 Metamorphosis
+5539 Metamorphosis
+6054 Level Limit - Area B
+5134 Gravity Bind
+4887 Mirror Force
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+4785 The Last Warrior from Another Planet
+4785 The Last Warrior from Another Planet
+4785 The Last Warrior from Another Planet
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+7179 Ojama Knight
+7179 Ojama Knight
+7179 Ojama Knight
+
+[side]  # 0 cards

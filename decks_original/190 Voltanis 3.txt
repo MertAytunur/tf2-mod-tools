@@ -1,0 +1,50 @@
+# RCP190 - Voltanis 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6696 Voltanis the Adjudicator
+6696 Voltanis the Adjudicator
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+7047 Meltiel, Sage of the Sky
+7052 Gellenduo
+7052 Gellenduo
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7048 Harvest Angel of Wisdom
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+7109 Zeradias, Herald of Heaven
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+5526 Spirit Reaper
+6000 Marshmallon
+4597 Morphing Jar
+4909 Mystical Space Typhoon
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+5982 The Sanctuary in the Sky
+4966 Premature Burial
+4963 Nobleman of Crossout
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+4861 Solemn Judgment
+4861 Solemn Judgment
+6712 Forced Back
+6712 Forced Back
+4804 Negate Attack
+4804 Negate Attack
+4804 Negate Attack
+6217 Divine Wrath
+6217 Divine Wrath
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+4989 Call of the Haunted
+4678 Harpie's Feather Duster
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

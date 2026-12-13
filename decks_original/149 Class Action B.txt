@@ -1,0 +1,57 @@
+# RCP149 - Class Action B
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4718 Meteor Dragon
+4718 Meteor Dragon
+7120 Magna-Slash Dragon
+7120 Magna-Slash Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+5644 Luster Dragon
+6233 Divine Dragon Ragnarok
+4747 Lord of D.
+4747 Lord of D.
+4747 Lord of D.
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+4597 Morphing Jar
+4891 Heavy Storm
+4663 Megamorph
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5345 Stamping Destruction
+5345 Stamping Destruction
+4803 Brain Control
+4803 Brain Control
+4821 Card Destruction
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+6433 Dragon's Mirror
+4966 Premature Burial
+4354 Swords of Revealing Light
+5213 Mage Power
+6268 Swords of Concealing Light
+4837 Polymerization
+4837 Polymerization
+5114 Torrential Tribute
+4887 Mirror Force
+4989 Call of the Haunted
+5347 Dragon's Rage
+5347 Dragon's Rage
+
+[extra]  # 9 cards
+5502 F.G.D.
+5502 F.G.D.
+5502 F.G.D.
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+4719 Meteor B. Dragon
+6265 King Dragun
+6265 King Dragun
+6265 King Dragun
+
+[side]  # 0 cards

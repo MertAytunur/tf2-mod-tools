@@ -1,0 +1,54 @@
+# RCP221 - Bone Tower 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Perfect Circle Monarch, place 9 at SJCPHX07 by Jason Holloway (https://formatlibrary.com/decks/24171, Format Library)
+
+[main]  # 42 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+6753 Destiny Hero - Dasher
+6753 Destiny Hero - Dasher
+7095 Destiny Hero - Disk Commander
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+4758 Jinzo
+5663 Magical Merchant
+4930 Mystic Tomato
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6190 Thestalos the Firestorm Monarch
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+6511 Pot of Avarice
+4966 Premature Burial
+4898 Snatch Steal
+4989 Call of the Haunted
+4667 Crush Card Virus
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 3 cards
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+
+[side]  # 0 cards

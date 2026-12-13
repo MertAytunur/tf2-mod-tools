@@ -1,0 +1,48 @@
+# RCP084 - Raging Cloud
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+7107 Warrior of Atlantis
+5927 Abyss Soldier
+5927 Abyss Soldier
+5927 Abyss Soldier
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+6738 Submarineroid
+6738 Submarineroid
+6738 Submarineroid
+5521 Yomi Ship
+5521 Yomi Ship
+4608 Penguin Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+4481 Sinister Serpent
+4891 Heavy Storm
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+6999 Twister
+6999 Twister
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4966 Premature Burial
+4354 Swords of Revealing Light
+6054 Level Limit - Area B
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+5134 Gravity Bind
+5114 Torrential Tribute
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

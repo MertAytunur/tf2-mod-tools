@@ -1,0 +1,64 @@
+# RCP006 - Awesome Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6313 Elemental Hero Sparkman
+6313 Elemental Hero Sparkman
+6313 Elemental Hero Sparkman
+6784 Elemental Hero Stratos
+6393 Elemental Hero Bubbleman
+6393 Elemental Hero Bubbleman
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6310 Elemental Hero Avian
+6310 Elemental Hero Avian
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+4597 Morphing Jar
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+6511 Pot of Avarice
+4966 Premature Burial
+6431 Fusion Recovery
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+7170 Mirror Gate
+4887 Mirror Force
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+6785 Hero's Bond
+6785 Hero's Bond
+
+[extra]  # 14 cards
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6467 Elemental Hero Shining Flare Wingman
+6487 Elemental Hero Tempest
+6487 Elemental Hero Tempest
+6487 Elemental Hero Tempest
+6643 Elemental Hero Wild Wingman
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6345 Elemental Hero Thunder Giant
+6345 Elemental Hero Thunder Giant
+6344 Elemental Hero Flame Wingman
+6657 Elemental Hero Mariner
+
+[side]  # 0 cards

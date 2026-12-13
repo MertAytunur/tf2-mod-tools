@@ -1,0 +1,64 @@
+# RCP406 - Enter the Gate 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Trooper Beast, place 1 at YRS04 by Dylicious (https://formatlibrary.com/decks/2144, Format Library)
+
+[main]  # 40 cards
+6939 Card Trooper
+6939 Card Trooper
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+4915 Giant Rat
+5831 Gigantes
+5831 Gigantes
+6380 Green Baboon, Defender of the Forest
+5031 Injection Fairy Lily
+4758 Jinzo
+4922 Nimble Momonga
+4922 Nimble Momonga
+4922 Nimble Momonga
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+4054 Sangan
+6879 Snipe Hunter
+6603 Treeborn Frog
+4803 Brain Control
+4803 Brain Control
+4803 Brain Control
+4900 Confiscation
+4910 Giant Trunade
+4891 Heavy Storm
+5129 Limiter Removal
+5498 Machine Duplication
+5498 Machine Duplication
+4909 Mystical Space Typhoon
+6783 Overload Fusion
+4966 Premature Burial
+4898 Snatch Steal
+4989 Call of the Haunted
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+6397 Cyber End Dragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+4049 Karbonala Warrior
+5319 Ryu Senshi
+5319 Ryu Senshi
+6128 Sanwitch
+6128 Sanwitch
+6394 Steam Gyroid
+6394 Steam Gyroid
+
+[side]  # 0 cards

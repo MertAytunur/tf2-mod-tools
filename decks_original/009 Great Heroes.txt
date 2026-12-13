@@ -1,0 +1,66 @@
+# RCP009 - Great Heroes
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6477 Elemental Hero Bladedge
+6477 Elemental Hero Bladedge
+6312 Elemental Hero Clayman
+6312 Elemental Hero Clayman
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+6728 Elemental Hero Woodsman
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6044 King of the Swamp
+6044 King of the Swamp
+6044 King of the Swamp
+6770 Neo-Spacian Grand Mole
+4597 Morphing Jar
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+6511 Pot of Avarice
+4966 Premature Burial
+6431 Fusion Recovery
+6432 Miracle Fusion
+6432 Miracle Fusion
+6432 Miracle Fusion
+4837 Polymerization
+4837 Polymerization
+5118 De-Fusion
+7170 Mirror Gate
+4887 Mirror Force
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 15 cards
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+6731 Elemental Hero Terra Firma
+6643 Elemental Hero Wild Wingman
+6643 Elemental Hero Wild Wingman
+6643 Elemental Hero Wild Wingman
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6488 Elemental Hero Wildedge
+6529 Elemental Hero Mudballman
+6529 Elemental Hero Mudballman
+6529 Elemental Hero Mudballman
+6486 Elemental Hero Rampart Blaster
+6486 Elemental Hero Rampart Blaster
+6486 Elemental Hero Rampart Blaster
+
+[side]  # 0 cards

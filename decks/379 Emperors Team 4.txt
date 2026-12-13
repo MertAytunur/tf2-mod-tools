@@ -1,0 +1,51 @@
+# RCP379 - Emperor's Team 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 9 at SJCPHI07 by Jamaul Smith (https://formatlibrary.com/decks/23941, Format Library)
+
+[main]  # 42 cards
+5650 Apprentice Magician
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5323 Exiled Force
+5323 Exiled Force
+4915 Giant Rat
+4915 Giant Rat
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5031 Injection Fairy Lily
+4597 Morphing Jar
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+5651 Old Vindictive Magician
+4054 Sangan
+5526 Spirit Reaper
+6190 Thestalos the Firestorm Monarch
+6603 Treeborn Frog
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4900 Confiscation
+5162 Creature Swap
+5162 Creature Swap
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+5217 Lightning Vortex
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+4818 Scapegoat
+4857 Soul Release
+4354 Swords of Revealing Light
+4887 Mirror Force
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

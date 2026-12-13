@@ -1,0 +1,50 @@
+# RCP106 - Middle Ages
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6932 Ancient Gear Gadjiltron Dragon
+6315 Ancient Gear Golem
+6315 Ancient Gear Golem
+6316 Ancient Gear Beast
+6316 Ancient Gear Beast
+6841 Ancient Gear Engineer
+6841 Ancient Gear Engineer
+6317 Ancient Gear Soldier
+6317 Ancient Gear Soldier
+6156 Yellow Gadget
+6156 Yellow Gadget
+6934 Boot-Up Soldier - Dread Dynamo
+6934 Boot-Up Soldier - Dread Dynamo
+6934 Boot-Up Soldier - Dread Dynamo
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6151 Green Gadget
+6151 Green Gadget
+6155 Red Gadget
+6155 Red Gadget
+6578 Ancient Gear Castle
+6578 Ancient Gear Castle
+6578 Ancient Gear Castle
+4891 Heavy Storm
+5498 Machine Duplication
+5162 Creature Swap
+5162 Creature Swap
+4663 Megamorph
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6759 Mausoleum of the Emperor
+5212 United We Stand
+5432 Book of Moon
+6511 Pot of Avarice
+4966 Premature Burial
+5129 Limiter Removal
+5675 My Body as a Shield
+6153 Stronghold the Moving Fortress
+4851 Ultimate Offering
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

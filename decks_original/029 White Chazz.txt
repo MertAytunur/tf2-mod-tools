@@ -1,0 +1,50 @@
+# RCP029 - White Chazz
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6540 Armed Dragon LV10
+6540 Armed Dragon LV10
+6107 Armed Dragon LV7
+6107 Armed Dragon LV7
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+6106 Armed Dragon LV5
+5336 The Dragon dwelling in the Cave
+5336 The Dragon dwelling in the Cave
+7198 Lucky Pied Piper
+7198 Lucky Pied Piper
+7198 Lucky Pied Piper
+5334 Spear Dragon
+5334 Spear Dragon
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+6105 Armed Dragon LV3
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+3742 White Veil
+3742 White Veil
+3742 White Veil
+5345 Stamping Destruction
+5345 Stamping Destruction
+5345 Stamping Destruction
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+6133 Level Up!
+6133 Level Up!
+6133 Level Up!
+5544 Raigeki Break
+5544 Raigeki Break
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

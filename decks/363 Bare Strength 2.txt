@@ -1,0 +1,50 @@
+# RCP363 - Bare Strength 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Rat Toolbox, place 5 at SJCANA07 by West Tran (https://formatlibrary.com/decks/23921, Format Library)
+
+[main]  # 41 cards
+5381 Asura Priest
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+5719 D.D. Warrior Lady
+5323 Exiled Force
+5323 Exiled Force
+4915 Giant Rat
+4915 Giant Rat
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5031 Injection Fairy Lily
+5031 Injection Fairy Lily
+4930 Mystic Tomato
+4930 Mystic Tomato
+6770 Neo-Spacian Grand Mole
+5484 Newdoria
+4054 Sangan
+5526 Spirit Reaper
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4900 Confiscation
+5505 Enemy Controller
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+4966 Premature Burial
+4905 Rush Recklessly
+4818 Scapegoat
+4898 Snatch Steal
+4989 Call of the Haunted
+4988 Dust Tornado
+4988 Dust Tornado
+5133 Magic Drain
+5133 Magic Drain
+5133 Magic Drain
+4887 Mirror Force
+5005 Ring of Destruction
+5114 Torrential Tribute
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

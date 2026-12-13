@@ -1,0 +1,50 @@
+# RCP242 - The Criosphinx 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6640 Exxod, Master of The Guard
+6640 Exxod, Master of The Guard
+6322 Criosphinx
+6322 Criosphinx
+6322 Criosphinx
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+5422 Guardian Sphinx
+6330 Guardian Statue
+6330 Guardian Statue
+6330 Guardian Statue
+4915 Giant Rat
+4915 Giant Rat
+4915 Giant Rat
+6254 Golem Sentry
+6254 Golem Sentry
+6254 Golem Sentry
+6331 Medusa Worm
+6331 Medusa Worm
+6331 Medusa Worm
+5120 Nightmare's Steelcage
+5120 Nightmare's Steelcage
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4803 Brain Control
+4803 Brain Control
+4966 Premature Burial
+4354 Swords of Revealing Light
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+5232 Judgment of Anubis
+5441 Curse of Royal
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+5914 Compulsory Evacuation Device
+4863 Seven Tools of the Bandit
+4863 Seven Tools of the Bandit
+5005 Ring of Destruction
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

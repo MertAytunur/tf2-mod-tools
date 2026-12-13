@@ -1,0 +1,49 @@
+# RCP345 - Ruling Light 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Monarch, place 5 at UKNC07 by Marc Durrant (https://formatlibrary.com/decks/23957, Format Library)
+
+[main]  # 40 cards
+5250 Bazoo the Soul-Eater
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+4915 Giant Rat
+4915 Giant Rat
+5511 Gravekeeper's Guard
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+5509 Gravekeeper's Spy
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5031 Injection Fairy Lily
+4758 Jinzo
+6114 Mobius the Frost Monarch
+6114 Mobius the Frost Monarch
+6770 Neo-Spacian Grand Mole
+4054 Sangan
+5526 Spirit Reaper
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5965 Zaborg the Thunder Monarch
+5432 Book of Moon
+4803 Brain Control
+4900 Confiscation
+5505 Enemy Controller
+5505 Enemy Controller
+5505 Enemy Controller
+4891 Heavy Storm
+6511 Pot of Avarice
+4818 Scapegoat
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+4887 Mirror Force
+5005 Ring of Destruction
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

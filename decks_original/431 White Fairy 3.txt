@@ -1,0 +1,48 @@
+# RCP431 - White Fairy 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4812 Graceful Charity
+4963 Nobleman of Crossout
+5905 Smashing Ground
+4909 Mystical Space Typhoon
+4891 Heavy Storm
+4898 Snatch Steal
+4966 Premature Burial
+4803 Brain Control
+4887 Mirror Force
+4989 Call of the Haunted
+4863 Seven Tools of the Bandit
+4862 Magic Jammer
+4862 Magic Jammer
+6711 Synthetic Seraphim
+6711 Synthetic Seraphim
+6712 Forced Back
+6217 Divine Wrath
+4861 Solemn Judgment
+4861 Solemn Judgment
+6710 Miraculous Descent
+6689 Majestic Mech - Goryu
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+6688 Majestic Mech - Ohka
+4786 Dunames Dark Witch
+4786 Dunames Dark Witch
+6705 Celestial Transformation
+6705 Celestial Transformation
+6690 Bountiful Artemis
+6690 Bountiful Artemis
+6694 Layard the Liberator
+6694 Layard the Liberator
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6696 Voltanis the Adjudicator
+5899 Guardian Angel Joan
+5023 Airknight Parshath
+5381 Asura Priest
+5363 Zolga
+6000 Marshmallon
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

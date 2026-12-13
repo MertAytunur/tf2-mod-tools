@@ -1,0 +1,50 @@
+# RCP092 - Volcanic Blast
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7085 Volcanic Doomfire
+7085 Volcanic Doomfire
+7104 Volcanic Hammerer
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7103 Volcanic Slicer
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7243 Volcanic Rocket
+7102 Volcanic Blaster
+7102 Volcanic Blaster
+7083 Volcanic Scattershot
+7083 Volcanic Scattershot
+7083 Volcanic Scattershot
+7082 Volcanic Shell
+7082 Volcanic Shell
+7082 Volcanic Shell
+4891 Heavy Storm
+7089 Wild Fire
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4934 Molten Destruction
+4934 Molten Destruction
+4966 Premature Burial
+4354 Swords of Revealing Light
+5669 Big Bang Shot
+5669 Big Bang Shot
+7086 Blaze Accelerator
+7086 Blaze Accelerator
+7086 Blaze Accelerator
+7088 Tri-Blaze Accelerator
+7088 Tri-Blaze Accelerator
+5114 Torrential Tribute
+4887 Mirror Force
+7010 The Transmigration Prophecy
+5005 Ring of Destruction
+4692 Widespread Ruin
+4692 Widespread Ruin
+4692 Widespread Ruin
+7090 Firewall
+7131 Volcanic Recharge
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

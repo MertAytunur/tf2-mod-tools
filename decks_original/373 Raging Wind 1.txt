@@ -1,0 +1,48 @@
+# RCP373 - Raging Wind 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6984 Destruction Cyclone
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+6893 Combo Master
+5703 Arsenal Summoner
+5828 Chaosrider Gustaph
+5828 Chaosrider Gustaph
+6892 Combo Fighter
+5832 Silpheed
+6593 Chain Thrasher
+6593 Chain Thrasher
+6593 Chain Thrasher
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+4927 Flying Kamakiri #1
+6259 Whirlwind Prodigy
+6885 Barrier Statue of the Stormwinds
+5706 Guardian Elma
+4272 Princess of Tsurugi
+5202 Fairy Guardian
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6046 Special Hurricane
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6999 Twister
+6999 Twister
+4935 Rising Air Current
+4935 Rising Air Current
+4935 Rising Air Current
+4966 Premature Burial
+4910 Giant Trunade
+4988 Dust Tornado
+4988 Dust Tornado
+4988 Dust Tornado
+6442 Spiritual Wind Art - Miyabi
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

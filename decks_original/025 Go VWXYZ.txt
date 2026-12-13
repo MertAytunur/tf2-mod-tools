@@ -1,0 +1,69 @@
+# RCP025 - Go, VWXYZ!
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+5504 X-Head Cannon
+5504 X-Head Cannon
+5504 X-Head Cannon
+6471 V-Tiger Jet
+6471 V-Tiger Jet
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+5555 Z-Metal Tank
+6475 W-Wing Catapult
+6475 W-Wing Catapult
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+5552 Y-Dragon Head
+5811 Ojama Yellow
+5811 Ojama Yellow
+5761 Ojama Green
+5761 Ojama Green
+5812 Ojama Black
+5812 Ojama Black
+6541 Magical Mallet
+4891 Heavy Storm
+6470 Ojamagic
+5839 Ojama Delta Hurricane!!
+4909 Mystical Space Typhoon
+5906 Dimension Fusion
+4936 Luminous Spark
+4936 Luminous Spark
+5602 Frontline Base
+5602 Frontline Base
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4354 Swords of Revealing Light
+4837 Polymerization
+5217 Lightning Vortex
+5129 Limiter Removal
+5738 Ojama Trio
+6521 Roll Out!
+6521 Roll Out!
+5544 Raigeki Break
+5544 Raigeki Break
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 18 cards
+5556 XYZ-Dragon Cannon
+5556 XYZ-Dragon Cannon
+5556 XYZ-Dragon Cannon
+5625 XZ-Tank Cannon
+5625 XZ-Tank Cannon
+5625 XZ-Tank Cannon
+5553 XY-Dragon Cannon
+5553 XY-Dragon Cannon
+5553 XY-Dragon Cannon
+6126 Ojama King
+6126 Ojama King
+6126 Ojama King
+6483 VW-Tiger Catapult
+6483 VW-Tiger Catapult
+6483 VW-Tiger Catapult
+5626 YZ-Tank Dragon
+5626 YZ-Tank Dragon
+5626 YZ-Tank Dragon
+
+[side]  # 0 cards

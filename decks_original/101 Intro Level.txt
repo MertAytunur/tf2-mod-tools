@@ -1,0 +1,50 @@
+# RCP101 - Intro Level
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6920 Goka, the Pyre of Malice
+6920 Goka, the Pyre of Malice
+6920 Goka, the Pyre of Malice
+5414 Dark Dust Spirit
+5378 Great Long Nose
+6937 Abaki
+6937 Abaki
+6937 Abaki
+5878 The Thing in the Crater
+5878 The Thing in the Crater
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+4917 UFO Turtle
+4917 UFO Turtle
+4917 UFO Turtle
+6198 Fox Fire
+6198 Fox Fire
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5430 Book of Life
+5430 Book of Life
+5430 Book of Life
+5212 United We Stand
+4905 Rush Recklessly
+4905 Rush Recklessly
+6511 Pot of Avarice
+4966 Premature Burial
+5213 Mage Power
+6546 Mist Body
+6546 Mist Body
+6441 Spiritual Fire Art - Kurenai
+4887 Mirror Force
+6439 Spiritual Earth Art - Kurogane
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

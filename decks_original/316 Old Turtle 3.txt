@@ -1,0 +1,50 @@
+# RCP316 - Old Turtle 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+7091 The Wicked Avatar
+5835 Black Luster Soldier - Envoy of the Beginning
+4716 Crab Turtle
+4716 Crab Turtle
+6869 Greed Quasar
+5146 Island Turtle
+5146 Island Turtle
+5146 Island Turtle
+4199 Turtle Tiger
+4199 Turtle Tiger
+4199 Turtle Tiger
+6040 Double Coston
+6040 Double Coston
+6040 Double Coston
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+5900 Manju of the Ten Thousand Hands
+6272 Fulfillment of the Contract
+6996 Advanced Ritual Art
+6996 Advanced Ritual Art
+7222 Phalanx Pike
+7222 Phalanx Pike
+5430 Book of Life
+5212 United We Stand
+5632 Fiend's Sanctuary
+4966 Premature Burial
+4910 Giant Trunade
+5669 Big Bang Shot
+5669 Big Bang Shot
+5367 Silent Doom
+4836 Trap Hole
+4836 Trap Hole
+4887 Mirror Force
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+5686 Metal Reflect Slime
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

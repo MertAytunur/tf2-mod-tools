@@ -1,0 +1,48 @@
+# RCP200 - Mushroom Man 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4039 Judge Man
+4534 Togex
+5069 The Legendary Fisherman
+4508 D. Human
+4980 Harpie's Brother
+4630 High Tide Gyojin
+5245 Zombyra the Dark
+6160 Blockman
+4565 Oscillo Hero
+6413 Jerry Beans Man
+4511 Prisman
+4250 Dissolverock
+4919 Karate Man
+4014 Mushroom Man
+4014 Mushroom Man
+4014 Mushroom Man
+7224 Amulet of Ambition
+7224 Amulet of Ambition
+7224 Amulet of Ambition
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+4351 Final Flame
+5151 Rain of Mercy
+4344 Mooyan Curry
+4344 Mooyan Curry
+4344 Mooyan Curry
+6912 Justi-Break
+6912 Justi-Break
+6912 Justi-Break
+5915 A Hero Emerges
+5915 A Hero Emerges
+5915 A Hero Emerges
+4939 Michizure
+4939 Michizure
+4939 Michizure
+7223 Symbols of Duty
+7223 Symbols of Duty
+7223 Symbols of Duty
+5675 My Body as a Shield
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

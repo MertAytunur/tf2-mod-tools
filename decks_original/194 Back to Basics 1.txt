@@ -1,0 +1,48 @@
+# RCP194 - Back to Basics 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4367 Flying Penguin
+4367 Flying Penguin
+4367 Flying Penguin
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+5803 Nightmare Penguin
+4467 Bolt Penguin
+4467 Bolt Penguin
+4467 Bolt Penguin
+4205 Penguin Knight
+4205 Penguin Knight
+4205 Penguin Knight
+4608 Penguin Soldier
+4608 Penguin Soldier
+4608 Penguin Soldier
+4909 Mystical Space Typhoon
+5908 Salvage
+5908 Salvage
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+4910 Giant Trunade
+6520 The League of Uniform Nomenclature
+6520 The League of Uniform Nomenclature
+5111 Tornado Wall
+4886 Waboku
+4886 Waboku
+6412 Mad Lobster
+6412 Mad Lobster
+6412 Mad Lobster
+4589 Weather Report
+4589 Weather Report
+4589 Weather Report
+4136 Weather Control
+4136 Weather Control
+4136 Weather Control
+4354 Swords of Revealing Light
+4941 Driving Snow
+4941 Driving Snow
+4941 Driving Snow
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

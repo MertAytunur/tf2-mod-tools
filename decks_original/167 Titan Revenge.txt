@@ -1,0 +1,48 @@
+# RCP167 - Titan: Revenge
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5778 Skull Archfiend of Lightning
+5778 Skull Archfiend of Lightning
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5777 Terrorking Archfiend
+5773 Shadowknight Archfiend
+5773 Shadowknight Archfiend
+5773 Shadowknight Archfiend
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+5775 Desrook Archfiend
+7110 Archfiend General
+7110 Archfiend General
+7110 Archfiend General
+5776 Infernalqueen Archfiend
+5774 Darkbishop Archfiend
+5791 Pandemonium
+5791 Pandemonium
+5791 Pandemonium
+4898 Snatch Steal
+4310 Axe of Despair
+4310 Axe of Despair
+4310 Axe of Despair
+5786 Falling Down
+5786 Falling Down
+5786 Falling Down
+4909 Mystical Space Typhoon
+6511 Pot of Avarice
+4966 Premature Burial
+5632 Fiend's Sanctuary
+5632 Fiend's Sanctuary
+4905 Rush Recklessly
+4905 Rush Recklessly
+4989 Call of the Haunted
+5114 Torrential Tribute
+4963 Nobleman of Crossout
+5005 Ring of Destruction
+6003 Shield Crush
+6003 Shield Crush
+6003 Shield Crush
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

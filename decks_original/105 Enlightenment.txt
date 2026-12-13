@@ -1,0 +1,48 @@
+# RCP105 - Enlightenment
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6190 Thestalos the Firestorm Monarch
+6239 Granmarg the Rock Monarch
+7211 Desert Twister
+7117 Raiza the Storm Monarch
+7210 Frost and Flame Dragon
+6480 Oxygeddon
+6480 Oxygeddon
+6480 Oxygeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5974 Solar Flare Dragon
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+5961 Legendary Jujitsu Master
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+6003 Shield Crush
+5905 Smashing Ground
+3742 White Veil
+3742 White Veil
+3742 White Veil
+6511 Pot of Avarice
+4966 Premature Burial
+5213 Mage Power
+6441 Spiritual Fire Art - Kurenai
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+6440 Spiritual Water Art - Aoi
+4887 Mirror Force
+6439 Spiritual Earth Art - Kurogane
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+6222 Fuh-Rin-Ka-Zan
+6442 Spiritual Wind Art - Miyabi
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

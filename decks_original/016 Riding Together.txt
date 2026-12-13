@@ -1,0 +1,48 @@
+# RCP016 - Riding Together
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5893 Amphibious Bugroth MK-3
+5893 Amphibious Bugroth MK-3
+5893 Amphibious Bugroth MK-3
+4926 Mother Grizzly
+4926 Mother Grizzly
+4926 Mother Grizzly
+4095 Catapult Turtle
+4095 Catapult Turtle
+4095 Catapult Turtle
+6738 Submarineroid
+6738 Submarineroid
+6738 Submarineroid
+6736 Ambulanceroid
+6736 Ambulanceroid
+6736 Ambulanceroid
+6003 Shield Crush
+6003 Shield Crush
+6003 Shield Crush
+5129 Limiter Removal
+4909 Mystical Space Typhoon
+4966 Premature Burial
+4354 Swords of Revealing Light
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5387 A Legendary Ocean
+5908 Salvage
+5908 Salvage
+6054 Level Limit - Area B
+5537 Terraforming
+5537 Terraforming
+5617 Spell Shield Type-8
+5617 Spell Shield Type-8
+3738 Last Machine Acid Virus
+3738 Last Machine Acid Virus
+5114 Torrential Tribute
+4989 Call of the Haunted
+5134 Gravity Bind
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

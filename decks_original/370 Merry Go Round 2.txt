@@ -1,0 +1,48 @@
+# RCP370 - Merry Go Round 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5222 Dark Necrofear
+6558 Gorz the Emissary of Darkness
+7211 Desert Twister
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+5301 Dark Ruler Ha Des
+4880 Wall of Illusion
+4880 Wall of Illusion
+4880 Wall of Illusion
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+6027 Protector of the Sanctuary
+5037 Slate Warrior
+5037 Slate Warrior
+5037 Slate Warrior
+5484 Newdoria
+5484 Newdoria
+5484 Newdoria
+4921 Giant Germ
+4921 Giant Germ
+4921 Giant Germ
+4108 Mask of Darkness
+4108 Mask of Darkness
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4803 Brain Control
+4966 Premature Burial
+4910 Giant Trunade
+5217 Lightning Vortex
+4667 Crush Card Virus
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+5005 Ring of Destruction
+5310 Bark of Dark Ruler
+5310 Bark of Dark Ruler
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

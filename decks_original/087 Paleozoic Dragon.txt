@@ -1,0 +1,60 @@
+# RCP087 - Paleozoic Dragon
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4082 Krokodilus
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+4754 Stone Statue of the Aztecs
+3744 Efflorescent Knight
+3744 Efflorescent Knight
+3744 Efflorescent Knight
+6330 Guardian Statue
+6330 Guardian Statue
+6886 Barrier Statue of the Drought
+6886 Barrier Statue of the Drought
+6326 Grave Ohja
+6610 Sand Moth
+6610 Sand Moth
+6610 Sand Moth
+6325 Dummy Golem
+4597 Morphing Jar
+6331 Medusa Worm
+6331 Medusa Worm
+5225 The Dark Door
+5225 The Dark Door
+4891 Heavy Storm
+3748 Fossil Fusion
+3748 Fossil Fusion
+3748 Fossil Fusion
+5278 Miracle Dig
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+3747 Time Stream
+3747 Time Stream
+6642 Canyon
+4966 Premature Burial
+4354 Swords of Revealing Light
+5688 Magical Stone Excavation
+6362 Rock Bombardment
+5114 Torrential Tribute
+4988 Dust Tornado
+4988 Dust Tornado
+4989 Call of the Haunted
+
+[extra]  # 12 cards
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7253 Paleozoic Fossil Knight - Skullking
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+7263 Paleozoic Fossil Dragon - Skullgeoth
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3746 Mesozoic Fossil Knight - Skullknight
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+3745 Cenozoic Fossil Knight - Skullger
+
+[side]  # 0 cards

@@ -1,0 +1,48 @@
+# RCP368 - A Bug's World 4
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+6602 Doom Dozer
+6602 Doom Dozer
+6319 Ultimate Insect LV7
+6319 Ultimate Insect LV7
+6238 Ultimate Insect LV5
+6238 Ultimate Insect LV5
+6238 Ultimate Insect LV5
+7199 Grasschopper
+7199 Grasschopper
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6599 Chainsaw Insect
+6178 Ultimate Insect LV3
+6178 Ultimate Insect LV3
+6178 Ultimate Insect LV3
+5040 Electromagnetic Bagworm
+5040 Electromagnetic Bagworm
+4507 Man-Eater Bug
+4507 Man-Eater Bug
+7219 Double Summon
+7219 Double Summon
+4354 Swords of Revealing Light
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4910 Giant Trunade
+5669 Big Bang Shot
+5669 Big Bang Shot
+5669 Big Bang Shot
+5675 My Body as a Shield
+4988 Dust Tornado
+4988 Dust Tornado
+6278 Threatening Roar
+6278 Threatening Roar
+4692 Widespread Ruin
+4692 Widespread Ruin
+4887 Mirror Force
+5005 Ring of Destruction
+5618 Meteorain
+5618 Meteorain
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

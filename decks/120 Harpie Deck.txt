@@ -1,0 +1,54 @@
+# RCP120 - Harpie Deck
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Trooper list: Gadget, place 2 at UKNC07 by Joe Whittaker (https://formatlibrary.com/decks/23952, Format Library)
+
+[main]  # 45 cards
+6390 Cyber Dragon
+6390 Cyber Dragon
+6390 Cyber Dragon
+6387 Drillroid
+6387 Drillroid
+6151 Green Gadget
+6151 Green Gadget
+6151 Green Gadget
+6479 Hydrogeddon
+6479 Hydrogeddon
+6479 Hydrogeddon
+6155 Red Gadget
+6155 Red Gadget
+6155 Red Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+6156 Yellow Gadget
+5505 Enemy Controller
+5505 Enemy Controller
+4835 Fissure
+4835 Fissure
+4835 Fissure
+6130 Hammer Shot
+6130 Hammer Shot
+6130 Hammer Shot
+4891 Heavy Storm
+5129 Limiter Removal
+4963 Nobleman of Crossout
+4964 Nobleman of Extermination
+4964 Nobleman of Extermination
+6511 Pot of Avarice
+4905 Rush Recklessly
+4905 Rush Recklessly
+4905 Rush Recklessly
+5355 Shrink
+5355 Shrink
+5355 Shrink
+5905 Smashing Ground
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5005 Ring of Destruction
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

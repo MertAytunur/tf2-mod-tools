@@ -1,0 +1,51 @@
+# RCP227 - Goe Goe's Words 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 43 cards
+6342 Reshef the Dark Being
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5872 Mad Dog of Darkness
+5704 Nin-Ken Dog
+5704 Nin-Ken Dog
+5704 Nin-Ken Dog
+6185 Sasuke Samurai #4
+6185 Sasuke Samurai #4
+7115 Goe Goe the Gallant Ninja
+7115 Goe Goe the Gallant Ninja
+7115 Goe Goe the Gallant Ninja
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+6111 Ninja Grandmaster Sasuke
+5821 Sasuke Samurai #3
+5972 Lady Ninja Yae
+5972 Lady Ninja Yae
+5412 Sasuke Samurai
+5412 Sasuke Samurai
+4891 Heavy Storm
+5162 Creature Swap
+5162 Creature Swap
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+5330 The Warrior Returning Alive
+5330 The Warrior Returning Alive
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6351 Final Ritual of the Ancients
+5212 United We Stand
+4966 Premature Burial
+4910 Giant Trunade
+5836 Fuhma Shuriken
+5836 Fuhma Shuriken
+6129 Dark Factory of Mass Production
+7136 Secrets of the Gallant
+7136 Secrets of the Gallant
+5114 Torrential Tribute
+6143 Ninjitsu Art of Decoy
+5992 Ninjitsu Art of Transformation
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

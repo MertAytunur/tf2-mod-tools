@@ -1,0 +1,56 @@
+# RCP079 - Show Who's Boss
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+4930 Mystic Tomato
+4930 Mystic Tomato
+4930 Mystic Tomato
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5766 Dark Scorpion - Meanae the Thorn
+5426 Don Zaloog
+5426 Don Zaloog
+5323 Exiled Force
+5323 Exiled Force
+4054 Sangan
+5662 Cliff the Trap Remover
+5526 Spirit Reaper
+6770 Neo-Spacian Grand Mole
+6257 The Dark - Hex-Sealed Fusion
+6257 The Dark - Hex-Sealed Fusion
+5375 Yata-Garasu
+4891 Heavy Storm
+5184 Dark Scorpion - Tragedy of Love
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+4938 Messenger of Peace
+4938 Messenger of Peace
+4938 Messenger of Peace
+5217 Lightning Vortex
+5217 Lightning Vortex
+4876 Robbin' Goblin
+4876 Robbin' Goblin
+6712 Forced Back
+6712 Forced Back
+4667 Crush Card Virus
+4887 Mirror Force
+5404 Drop Off
+5404 Drop Off
+6147 Mind Crush
+4989 Call of the Haunted
+
+[extra]  # 6 cards
+6128 Sanwitch
+6128 Sanwitch
+6128 Sanwitch
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+5528 Reaper on the Nightmare
+
+[side]  # 0 cards

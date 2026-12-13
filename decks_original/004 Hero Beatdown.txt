@@ -1,0 +1,50 @@
+# RCP004 - Hero Beatdown
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+6653 Elemental Hero Neos
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+7195 Elemental Hero Neos Alius
+6784 Elemental Hero Stratos
+6927 Elemental Hero The Heat
+6927 Elemental Hero The Heat
+6927 Elemental Hero The Heat
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+6673 R - Righteous Justice
+6673 R - Righteous Justice
+6672 E - Emergency Call
+6672 E - Emergency Call
+6672 E - Emergency Call
+6674 O - Oversoul
+6674 O - Oversoul
+4909 Mystical Space Typhoon
+5123 Card of Safe Return
+5123 Card of Safe Return
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5212 United We Stand
+5537 Terraforming
+5537 Terraforming
+6511 Pot of Avarice
+4966 Premature Burial
+4910 Giant Trunade
+6785 Hero's Bond
+7004 Skyscraper 2 - Hero City
+7004 Skyscraper 2 - Hero City
+7004 Skyscraper 2 - Hero City
+5217 Lightning Vortex
+5217 Lightning Vortex
+4866 Royal Decree
+4866 Royal Decree
+4866 Royal Decree
+4887 Mirror Force
+5005 Ring of Destruction
+4989 Call of the Haunted
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

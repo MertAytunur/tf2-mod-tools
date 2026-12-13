@@ -1,0 +1,59 @@
+# RCP307 - Cycle of Life 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 42 cards
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+6236 Sacred Phoenix of Nephthys
+5831 Gigantes
+5831 Gigantes
+5831 Gigantes
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5884 Enraged Battle Ox
+5810 Chiron the Mage
+5810 Chiron the Mage
+5810 Chiron the Mage
+6654 Dandylion
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+6237 Hand of Nephthys
+5650 Apprentice Magician
+5650 Apprentice Magician
+5657 Magical Scientist
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+5355 Shrink
+5355 Shrink
+5355 Shrink
+4818 Scapegoat
+4803 Brain Control
+4966 Premature Burial
+4317 Black Pendant
+4317 Black Pendant
+4317 Black Pendant
+5443 Statue of the Wicked
+5738 Ojama Trio
+5396 Blast with Chain
+5396 Blast with Chain
+5396 Blast with Chain
+5114 Torrential Tribute
+5493 Malevolent Catastrophe
+5493 Malevolent Catastrophe
+5444 Dark Coffin
+5444 Dark Coffin
+5444 Dark Coffin
+4989 Call of the Haunted
+
+[extra]  # 9 cards
+4473 Crimson Sunbird
+4473 Crimson Sunbird
+4473 Crimson Sunbird
+4471 Punished Eagle
+4471 Punished Eagle
+4471 Punished Eagle
+4098 Rabid Horseman
+4098 Rabid Horseman
+4098 Rabid Horseman
+
+[side]  # 0 cards

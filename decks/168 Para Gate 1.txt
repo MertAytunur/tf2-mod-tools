@@ -1,0 +1,50 @@
+# RCP168 - Para: Gate 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Diamond Dude Turbo, place 2 at SJCANA07 by Chris Bowling (https://formatlibrary.com/decks/23915, Format Library)
+
+[main]  # 41 cards
+6939 Card Trooper
+6939 Card Trooper
+5880 Dark Magician of Chaos
+6753 Destiny Hero - Dasher
+6660 Destiny Hero - Diamond Dude
+6660 Destiny Hero - Diamond Dude
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6949 Destiny Hero - Malicious
+6784 Elemental Hero Stratos
+4758 Jinzo
+6176 The Creator
+4821 Card Destruction
+6950 Destiny Draw
+6950 Destiny Draw
+6950 Destiny Draw
+5906 Dimension Fusion
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+6458 Divine Sword - Phoenix Blade
+4891 Heavy Storm
+5217 Lightning Vortex
+5217 Lightning Vortex
+5217 Lightning Vortex
+6541 Magical Mallet
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5688 Magical Stone Excavation
+5980 Monster Gate
+5980 Monster Gate
+5980 Monster Gate
+4966 Premature Burial
+5530 Reasoning
+5530 Reasoning
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4898 Snatch Steal
+4354 Swords of Revealing Light
+4887 Mirror Force
+6278 Threatening Roar
+6278 Threatening Roar
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

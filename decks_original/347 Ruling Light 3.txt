@@ -1,0 +1,49 @@
+# RCP347 - Ruling Light 3
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 41 cards
+6176 The Creator
+6176 The Creator
+6986 Radiant Spirit
+5251 Soul of Purity and Light
+5711 Guardian Tryce
+5965 Zaborg the Thunder Monarch
+5719 D.D. Warrior Lady
+5883 Sacred Crane
+5883 Sacred Crane
+5883 Sacred Crane
+6887 Barrier Statue of the Heavens
+6177 The Creator Incarnate
+6177 The Creator Incarnate
+6177 The Creator Incarnate
+7246 Herald of Creation
+7246 Herald of Creation
+7246 Herald of Creation
+5824 Freed the Brave Wanderer
+5824 Freed the Brave Wanderer
+6000 Marshmallon
+4891 Heavy Storm
+4898 Snatch Steal
+4909 Mystical Space Typhoon
+4936 Luminous Spark
+4936 Luminous Spark
+4936 Luminous Spark
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+5729 Twin Swords of Flashing Light - Tryce
+5729 Twin Swords of Flashing Light - Tryce
+4803 Brain Control
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+4966 Premature Burial
+4354 Swords of Revealing Light
+4887 Mirror Force
+5990 Wall of Revealing Light
+5990 Wall of Revealing Light
+4989 Call of the Haunted
+4844 Pot of Greed
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

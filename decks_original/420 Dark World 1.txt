@@ -1,0 +1,48 @@
+# RCP420 - Dark World 1
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+5716 Maju Garzett
+5301 Dark Ruler Ha Des
+6504 Sillva, Warlord of Dark World
+6504 Sillva, Warlord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+6505 Goldd, Wu-Lord of Dark World
+5762 Archfiend Soldier
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6503 Brron, Mad King of Dark World
+6418 Goblin Elite Attack Force
+6418 Goblin Elite Attack Force
+5145 Goblin Attack Force
+5145 Goblin Attack Force
+5037 Slate Warrior
+5037 Slate Warrior
+4108 Mask of Darkness
+7348 Mad Reloader
+7348 Mad Reloader
+7348 Mad Reloader
+4965 The Shallow Grave
+6515 Gateway to Dark World
+6515 Gateway to Dark World
+6512 Dark World Lightning
+6512 Dark World Lightning
+6003 Shield Crush
+6003 Shield Crush
+4821 Card Destruction
+6511 Pot of Avarice
+4910 Giant Trunade
+6516 The Forces of Darkness
+6516 The Forces of Darkness
+4988 Dust Tornado
+5544 Raigeki Break
+5544 Raigeki Break
+6517 Dark Deal
+6517 Dark Deal
+4989 Call of the Haunted
+4965 The Shallow Grave
+5791 Pandemonium
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

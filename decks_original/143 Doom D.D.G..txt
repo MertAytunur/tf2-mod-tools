@@ -1,0 +1,48 @@
+# RCP143 - Doom D.D.G.
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+
+[main]  # 40 cards
+4431 Thunder Dragon
+4431 Thunder Dragon
+4431 Thunder Dragon
+5477 Toon Cannon Soldier
+4597 Morphing Jar
+4965 The Shallow Grave
+4965 The Shallow Grave
+7002 Dark World Dealings
+7002 Dark World Dealings
+7002 Dark World Dealings
+5431 Book of Taiyou
+5431 Book of Taiyou
+4857 Soul Release
+4857 Soul Release
+5432 Book of Moon
+4821 Card Destruction
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+5474 Toon Table of Contents
+4895 Upstart Goblin
+4895 Upstart Goblin
+4895 Upstart Goblin
+5350 Emergency Provisions
+6266 A Feather of the Phoenix
+6266 A Feather of the Phoenix
+5354 Spell Reproduction
+5354 Spell Reproduction
+5354 Spell Reproduction
+5688 Magical Stone Excavation
+6206 Serial Spell
+5360 Exchange of the Spirit
+5210 Jar of Greed
+5210 Jar of Greed
+6280 Good Goblin Housekeeping
+6280 Good Goblin Housekeeping
+5448 Reckless Greed
+5448 Reckless Greed
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+6006 Legacy of Yata-Garasu
+
+[extra]  # 0 cards
+
+[side]  # 0 cards

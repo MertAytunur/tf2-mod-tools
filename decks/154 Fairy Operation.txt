@@ -1,0 +1,51 @@
+# RCP154 - Fairy Operation
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Zombie list: Zombie, place 9 at SJCDUR07 by Mark Johnson (https://formatlibrary.com/decks/24287, Format Library)
+
+[main]  # 40 cards
+5655 Breaker the Magical Warrior
+6939 Card Trooper
+6390 Cyber Dragon
+6390 Cyber Dragon
+4915 Giant Rat
+7340 Il Blud
+7340 Il Blud
+4597 Morphing Jar
+6770 Neo-Spacian Grand Mole
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+5423 Pyramid Turtle
+7117 Raiza the Storm Monarch
+7117 Raiza the Storm Monarch
+5902 Ryu Kokki
+6879 Snipe Hunter
+5526 Spirit Reaper
+7215 Zombie Master
+7215 Zombie Master
+7215 Zombie Master
+5432 Book of Moon
+4803 Brain Control
+4821 Card Destruction
+5123 Card of Safe Return
+5123 Card of Safe Return
+5123 Card of Safe Return
+5162 Creature Swap
+5162 Creature Swap
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4966 Premature Burial
+5355 Shrink
+5355 Shrink
+4989 Call of the Haunted
+4988 Dust Tornado
+5005 Ring of Destruction
+4887 Mirror Force
+6279 Phoenix Wing Wind Blast
+6279 Phoenix Wing Wind Blast
+5114 Torrential Tribute
+
+[extra]  # 2 cards
+6734 Chimeratech Overdragon
+6739 Super Vehicroid Jumbo Drill
+
+[side]  # 0 cards

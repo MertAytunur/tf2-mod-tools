@@ -1,0 +1,64 @@
+# RCP315 - Old Turtle 2
+# Line format:  <card id> <name>   (name is just a comment; you can also write "3x <exact card name>")
+# Demise list: Warrior, place 2 at DUMP07 by PradaG (https://formatlibrary.com/decks/74526, Format Library)
+
+[main]  # 40 cards
+6695 Banisher of the Radiance
+6695 Banisher of the Radiance
+6390 Cyber Dragon
+6390 Cyber Dragon
+5932 D.D. Assailant
+5932 D.D. Assailant
+6332 D.D. Survivor
+5719 D.D. Warrior Lady
+5426 Don Zaloog
+6784 Elemental Hero Stratos
+6478 Elemental Hero Wildheart
+6478 Elemental Hero Wildheart
+5323 Exiled Force
+5245 Zombyra the Dark
+5432 Book of Moon
+4900 Confiscation
+6707 Dimensional Fissure
+6707 Dimensional Fissure
+6672 E - Emergency Call
+4891 Heavy Storm
+4909 Mystical Space Typhoon
+4963 Nobleman of Crossout
+5328 Reinforcement of the Army
+5328 Reinforcement of the Army
+5905 Smashing Ground
+5905 Smashing Ground
+4898 Snatch Steal
+5400 Bottomless Trap Hole
+5400 Bottomless Trap Hole
+4988 Dust Tornado
+4887 Mirror Force
+5005 Ring of Destruction
+5799 Sakuretsu Armor
+5799 Sakuretsu Armor
+4861 Solemn Judgment
+4861 Solemn Judgment
+4861 Solemn Judgment
+5114 Torrential Tribute
+5446 Trap Dustshoot
+5446 Trap Dustshoot
+
+[extra]  # 15 cards
+4223 B. Skull Dragon
+6734 Chimeratech Overdragon
+6397 Cyber End Dragon
+6396 Cyber Twin Dragon
+5302 Dark Balter the Terrible
+6204 Dark Blade the Dragon Knight
+5698 Dark Flare Knight
+5338 Fiend Skull Dragon
+6264 Gatling Dragon
+4395 Giltia the D. Knight
+6126 Ojama King
+5528 Reaper on the Nightmare
+5319 Ryu Senshi
+4785 The Last Warrior from Another Planet
+4619 Twin-Headed Thunder Dragon
+
+[side]  # 0 cards
